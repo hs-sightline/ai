@@ -1,0 +1,51 @@
+# Sightline AI
+
+> 기존 `Seongwon20/sightline`의 `aa29495` 상태에서 서비스를 분리했습니다.
+
+Sightline의 영상·자세·음성 추론을 실행하는 내부 AI 서비스입니다. 기본 포트는
+`8770`이며, 모바일 앱은 이 서비스에 직접 접속하지 않고 `sightline-api`를 통해
+요청합니다.
+
+## 포함 기능
+
+- NanoDet 객체 감지
+- MediaPipe Pose 자세 추정
+- 낙상·장기 체류 후보 규칙
+- SmolVLM2 장면 설명
+- Whisper 음성 인식
+- 영한 번역 및 로컬 음성 출력
+- 기존 실시간 관제 API
+
+현재 첫 분리 단계에서는 기존 기록·카메라 호환 API도 함께 유지합니다. 다음 단계에서
+사용자·시설·사건 기록 저장 책임은 `sightline-api`로 이전할 예정입니다.
+
+## 설치 및 실행
+
+Python 3.12가 필요합니다. 모델 파일은 Git에 포함하지 않습니다.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install torch==2.8.0 torchvision==0.23.0
+python -m pip install -r requirements.txt --no-build-isolation
+python scripts/download_detector.py
+python scripts/download_incidents.py
+python launch.py
+```
+
+전체 장면 설명·음성 기능까지 사용하려면 나머지 다운로드 스크립트도 실행합니다.
+
+```bash
+python scripts/download_speech.py
+python scripts/download_model.py
+python scripts/download_translation.py
+```
+
+모델과 샘플 영상은 대용량이므로 저장소에 커밋하지 않습니다.
+
+## 테스트
+
+```bash
+python -m unittest discover -s tests -q
+```

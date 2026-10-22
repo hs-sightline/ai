@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded models: recreated by setup.ps1
+models/
+samples/*.mp4
+samples/*.avi
+samples/*.mov
+samples/*.mkv
+
+# Local runtime data (detection records, captured scenes)
+data/
+
+# Local caches, logs, emulator images
+.npm-cache/
+tmp/
+*.log
+.env
+
+# IDE (personal settings)
+.idea/
+
+# React Native / Android build outputs (see also mobile/.gitignore, mobile/android/.gitignore)
+mobile/node_modules/
+mobile/.expo/
+mobile/android/.gradle/
+mobile/android/app/.cxx/
+mobile/android/app/build/
+mobile/android/build/
+mobile/android/local.properties
