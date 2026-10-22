@@ -1,0 +1,15 @@
+{
+  "epochs": 2.0,
+  "batch": 8,
+  "lr": 0.0002,
+  "rank": 16,
+  "with_space": 0.25,
+  "out": "adapter",
+  "threads": 0,
+  "limit": 0,
+  "examples": 4794,
+  "steps": 1200,
+  "minutes": 13.1,
+  "base": "unsloth/Llama-3.2-1B-Instruct",
+  "device": "cuda"
+}

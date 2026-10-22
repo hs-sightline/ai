@@ -1,0 +1,570 @@
+{"query": "완료 처리", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 완료", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 완료", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결됨", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "확인 끝", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 완료", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 완료해 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 뜬 거 완료", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 완료 처리", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림 해결됨", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 건 종결", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 건 이제 닫아도 될 것 같아", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료로 바꿔 주면 좋겠어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 끝난 일이니까 완료로 정리해 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 낙상 후보 처리 완료로 해 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "현장 가 봤는데 별일 없어서 완료로 해 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 다 해결됐어요 완료로 넘겨 주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 건 처리 다 됐어 닫자", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "끝났어 이거 완료로", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료로 해 이 건", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 체류 후보 해결됐으니 완료로 바꿔 주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위 알림은 해결됐다고 표시해 줘", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 건 끝난 걸로 해 주세요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 알림 처리 다 끝났어요 닫아 주세요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 장기 체류 후보 해결됐다고 바꿔줄래요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 처리 완료로 바꿔 놓는 게 좋겠어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림은 끝난 걸로 봐도 되겠어요 완료로 해 주세요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 완료로 바꾸는 게 어때", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 기록 처리 완료로 하면 되겠다", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 알림 해결 처리해 줄 수 있어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상태 완료로 바꿔줄 수 있어요 마지막으로 들어온 건", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상황 정리됐으니까 해결 완료로 바꿔 두세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 감지 기록을 조치 완료로 바꿔주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료로 부탁해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "다친 데 없다고 하셔서 이 장기 체류 후보 확인 끝난 걸로 바꿔주면 좋겠어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 끝난 걸로 표시해주세요 목록 첫 줄", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상태를 처리 완료로 바꿔 주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 사건 후보는 처리 완료로 변경 부탁해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 최근 체류 후보 이제 완료로 부탁드려요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 열어 둔 기록 해결된 걸로 처리해주면 좋겠어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "직원이 다녀왔는데 이상 없다고 해서 마지막 알림 완료로 닫는 거 부탁합니다", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 위에 있는 알림을 해결 완료로 해 줘", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "영상 보니까 별문제 없어서 그 건 이제 이상 없음으로 닫아주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결 완료로 하자 두 번째 기록", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 올라온 기록 이제 종결 처리해 줄 수 있어", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 감지 건 처리 끝난 걸로 표시해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "어르신 괜찮으시다고 하니까 이번 건은 완료 상태로 해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 감지된 거 처리 끝난 걸로 좀 표시해주실 수 있나요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그냥 쉬고 계신 거라서 조치 완료 처리해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "일어나서 걸어가셨으니까 이 사건 후보 이상 없음으로 처리해 놔", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 맨 위에 있는 거는 이제 처리 완료로 변경 부탁드려요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 뜬 알림은 상태를 처리 완료로 변경해 둬", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 체류 후보는 처리 끝난 걸로 해줄 수 있어요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "위에서 세 번째 좀 완료로 부탁할게", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 마지막 기록 이제 조치 끝난 걸로 바꿔주시겠어요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그분 자리로 돌아가셨으니까 가장 최근 기록은 조치 끝난 걸로 좀 바꿔", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 화면에 있는 건을 해결된 걸로 해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 건 이제 완료 처리 부탁드려요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 감지 건 상태를 처리 완료로 좀 변경해줄 수 있어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 화면에 있는 건은 조치 끝난 걸로 좀 해주시면 좋겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 알림 조치 끝난 걸로 좀 바꿔줄래", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 알림 완료로 부탁드려요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결 완료로 좀 해 두 번째 거", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "직원이 부축해서 모셔 갔으니까 방금 뜬 알림 상태 완료로 바꿔주실래요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "병실로 모셔다 드렸으니까 이 알림 완료로 부탁합니다", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이미 조치 끝났으니까 두 번째 알림 완료로 부탁해", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그분 자리로 돌아가셨으니까 방금 올라온 기록 종결 처리할까요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "확인 끝난 걸로 바꿔 가장 최근 알림", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 완료해줄래", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최근 낙상 후보 해결 완료로 해 둘까", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 끝난 걸로 좀 바꿔", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "영상 보니까 별문제 없어서 세 번째 기록 조치 완료로 옮깁시다", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 첫 줄은 해결됨으로 해줘", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림 완료 상태로 좀 해주면 좋겠어", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 끝난 걸로 바꿔주실 수 있나요 두 번째 낙상 후보", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "선택한 거 조치 완료 처리할게요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "의자에 앉아 계신 거였으니까 이거 상태를 처리 완료로 변경할게요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위 기록을 조치 완료로 하자", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 줄 조치 끝난 걸로 바꿔 주실 수 있나요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 알림 상태 완료로 바꿔 주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 마지막에 뜬 건 처리 완료로 해 둘까", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 완료로 해 이 감지 기록", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 최근 알림 완료 상태로 좀 해 줄래", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "다친 데 없다고 하셔서 해당 기록 확인 끝난 걸로 처리해주실 수 있나요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 감지 기록 조치 끝난 걸로 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "선택된 알림 이제 조치 완료할게요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 최근 알림은 완료 처리 부탁해", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상태 완료로 바꿔 둘까 첫째 거", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 기록 처리 완료해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최신 기록 해결됨으로 해줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 완료로 닫아주시겠어요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 열어 둔 기록은 확인 끝난 걸로 바꿀까", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 알림 조치 완료해도 될 것 같아요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 최근 체류 후보 확인 끝난 걸로 해도 될 것 같아", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 완료 처리 부탁할게", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "셋째 거 처리 완료로 변경 부탁드려요", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 처리 완료로 변경 부탁해", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 거 완료 처리해 둬", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 거는 이제 처리 완료로 변경 부탁합니다", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위에 있는 낙상 후보 처리 완료로 바꿔 둘까", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 맨 위에 있는 거 이제 확인 끝난 걸로 하고 싶어요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 들어온 알림은 완료 상태로 바꿔줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 잡힌 낙상 후보 완료로 변경해주세요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위에 있는 낙상 후보 이제 확인 끝난 걸로 처리해줘", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 알림은 확인 끝난 걸로 좀 바꿔줄래요", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "둘째 거를 처리 완료로 넘겨", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 낙상 후보 조치 완료로 옮겨줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막으로 들어온 건 해결됨으로 표시해", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "둘째 건 완료 처리 부탁해요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 맨 위에 있는 건 조치 완료로 바꿔주실래요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 최근 기록 완료 상태로 만들어줄래", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료로 변경합시다 이 건", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 완료해주시겠어요 선택한 거", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최근에 들어온 기록 해결된 걸로 좀 해 둘까요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "종결 처리해 줄래요 맨 마지막에 뜬 거", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 기록 완료로 부탁해요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림을 이상 없음으로 닫아요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 거 상태를 처리 완료로 좀 변경해줄 수 있어", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 체류 후보 완료 상태로 해 둘까", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 최근 알림 완료로 닫는 거 부탁드릴게요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 알림 처리 완료해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 마지막 기록을 확인 끝난 걸로 할까요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 감지된 거 문제없음으로 닫아줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 낙상 후보 완료 처리해줘", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 잡힌 낙상 후보 상태를 처리 완료로 변경해줄래", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "간호사가 처리했으니까 이번 건을 완료로 전환해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "화면에 띄운 기록은 처리 완료로 체크해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 건 조치 완료 처리하고 싶어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 기록 완료 처리해줄래요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막으로 들어온 건 이상 없음으로 닫아 줄 수 있어", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 첫 번째를 조치 끝난 걸로 바꿔 놔", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막으로 들어온 건 완료 처리 부탁해요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 해결된 걸로 처리해 놔", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 기록 조치 완료로 표시해주실래요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 침입 알림 조치 완료해 둬", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "눌러 둔 기록 이제 처리 완료해 놔", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 보고 있는 거는 완료로 부탁해요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 감지된 거는 해결됨으로 하고 싶어요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "어르신 괜찮으시다고 하니까 첫 번째 거 완료 처리해줄래", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "종결 처리해 둘까 위에서 세 번째", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결 완료로 좀 해줄래요 이 건", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "둘째 거를 이제 이상 없음으로 닫아주세요", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 사건 후보는 해결됨으로 바꿔주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림 완료 처리 부탁해", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 뜬 알림 이제 완료 상태로 해 둘까", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 건은 해결 완료로 바꿔 두세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 완료로 부탁해", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 침입 알림은 이제 조치 끝난 걸로 바꿉시다", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 알림 완료로 닫는 거 부탁해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 보고 있는 알림을 이상 없음으로 처리해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 완료해주시겠어요 가장 최근 기록", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "조치 끝난 걸로 해주실 수 있나요 방금 뜬 거", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "선택된 알림은 확인 끝난 걸로 바꾸자", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "청소하시는 분이었으니까 선택된 알림은 이상 없음으로 닫아주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 체류 후보 처리 완료해주세요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결 완료로 바꿔주세요 지금 열어 둔 기록", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위 기록 이제 완료 처리 부탁합니다", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 사건 후보 조치 끝난 걸로 바꿀게요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 체류 후보 처리 끝난 걸로 표시하자", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이상 없음으로 닫고 싶어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "위에서 세 번째 이제 해결된 걸로 표시해도 될 것 같아", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 늦게 들어온 알림은 문제없음으로 닫아주세요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 마지막 기록은 처리 완료해", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 거 완료 상태로 만들어 주면 좋겠어", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 알림 문제없음으로 처리할까", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 뜬 알림 종결 처리해도 될 것 같아요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상황 정리됐으니까 목록 첫 줄 완료로 부탁해요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료 처리해 둬 첫 번째 기록", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "두 번째 거 상태를 처리 완료로 바꿔줘", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 체류 후보는 이제 완료 처리합시다", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해당 기록 해결됨으로 표시해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해당 기록 이제 종결 처리해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 알림 해결됨으로 변경해 주면 좋겠어", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "마지막 알림 이제 처리 완료로 변경 부탁해요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 뜬 알림 해결 완료로 해 줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "해결됨으로 해 둬", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 맨 위에 있는 거 조치 완료로 해줄래요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 띄워 놓은 낙상 후보는 완료 처리해 둘까요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "목록 두 번째 줄 완료로 닫는 거 부탁합니다", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그분 자리로 돌아가셨으니까 그 낙상 후보는 이상 없음으로 좀 처리해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 마지막 기록 이제 종결 처리해 줄 수 있어", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 화면에 있는 건 문제없음으로 닫아도 될 것 같아", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "영상 보니까 별문제 없어서 이 알림 완료 상태로 좀 만들자", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "상태 완료로 돌리자", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료로 닫는 거 부탁드려요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 기록을 확인 끝난 걸로 처리해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "경비원이 확인했으니까 세 번째 거 처리 완료해", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 최근 체류 후보 해결됨으로 해요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "보안 요원이 내보냈으니까 최근에 들어온 기록 조치 완료해줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 최근 기록은 해결 완료로 하자", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "일어나서 걸어가셨으니까 가장 최근 거 해결된 걸로 해 주세요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 침입 알림 완료로 전환해줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "완료 처리 부탁합니다 그 기록", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 거는 완료 처리 부탁합니다", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 보고 있는 거 완료로 바꿔줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 보고 있는 거 이제 상태 완료로 돌려 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "처리 완료로 표시해도 될 것 같아요 지금 고른 알림", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 기록 처리 완료로 체크해요", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 기록 처리 완료로 변경 부탁드려요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "눌러 둔 기록 조치 완료해 줄래", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "선택한 기록은 해결된 걸로 좀 처리해주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "제일 마지막 기록 처리 끝난 걸로 해줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "확인해 보니 문제없어서 목록 세 번째 종결 처리해주세요", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 알림 처리 끝난 걸로 표시하자", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "가장 늦게 들어온 알림 이제 이상 없음으로 처리해 주실래요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 알림은 해결 완료로 바꿔주면 좋겠어", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫째 거 이상 없음으로 닫아줄래", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 감지 기록 종결 처리해줄 수 있어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최근에 들어온 기록 종결 처리해줄래", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최근 낙상 후보 해결됨으로 변경해주세요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최신 기록 확인 끝난 걸로 해주면 좋겠어", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 화면에 있는 건 조치 완료로 변경해주시겠어요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 띄워 놓은 낙상 후보 완료로 부탁해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "어르신 괜찮으시다고 하니까 두 번째 거 해결됨으로 바꿔주면 좋겠어", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 고른 알림 이제 처리 완료로 변경 부탁해", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "일어나서 걸어가셨으니까 지금 보고 있는 알림은 상태 완료로 좀 바꿔 주실 수 있나요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫째 거 이제 완료 처리해주시겠어요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "최근 낙상 후보는 상태 완료로 좀 돌려 줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 기록 조치 완료 처리해 놔", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "지금 화면에 있는 건 처리 완료로 변경 부탁드려요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "확인해 보니 문제없어서 제일 위에 있는 알림 처리 완료로 변경 부탁해", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "맨 위 기록 처리 완료로 변경 부탁드려요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이 구역 감지 건 이상 없음으로 좀 처리해도 될 것 같아", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그 건 완료로 변경해 주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 올라온 기록 조치 끝난 걸로 바꿔", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "둘째 거 해결된 걸로 표시해 둘까", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "다친 데 없다고 하셔서 선택한 거 상태를 처리 완료로 변경해주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "위에서 두 번째는 조치 완료해주면 좋겠어", "output": "<maum_6>(event_ref=4, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "첫 번째 알림 문제없음으로 닫을까요", "output": "<maum_6>(event_ref=3, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "그냥 쉬고 계신 거라서 최근에 들어온 기록은 이상 없음으로 닫아줘", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "세 번째 체류 후보 이제 문제없음으로 바꿔 둘까", "output": "<maum_6>(event_ref=5, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "어르신 괜찮으시다고 하니까 이거 확인 끝난 걸로 처리해줄래요", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 올라온 기록 완료 처리해주시겠어요", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "방금 들어온 알림 이제 해결됨으로 바꿔 둬", "output": "<maum_6>(event_ref=2, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "일어나서 걸어가셨으니까 지금 고른 알림을 조치 끝난 걸로 바꿔줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end>", "detail": "상태 변경 · 처리 완료"}
+{"query": "이거 확인 중으로", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫 번째 거 확인 중", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "현장 확인 필요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "세 번째 확인 중으로", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "조치 중", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중으로 돌려 둘까", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "직원이 보러 갔으니까 확인 중으로 바꿔", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 뜬 알림 누가 보러 갔으니 확인 중이라고 해 두세요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 확인하는 중이니까 이거 진행 중으로 해 둬", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 최근 기록 아직 보는 중이에요 확인 중으로 해 주세요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 뜬 거 내가 볼 테니 확인 중으로 바꿔놔", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "직원 출동했어 이거 조치 중으로 바꿔 줘", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 건 확인 중으로 두는 게 좋겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "보고 있는 알림 확인 중으로 바꿔 두면 좋겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 보고 있는 알림 확인하는 중이라고 표시해주세요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 최근 기록 확인 중 표시 부탁할게", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "내가 지금 보고 있으니까 이 사건 후보는 진행 중으로 해도 될 것 같아", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "최근에 들어온 기록 조치 중으로 해주세요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "아직 현장 확인 못 했으니까 그 건 확인하는 중이라고 표시해 줄 수 있어", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 늦게 들어온 알림 확인 중 상태로 만듭시다", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중으로 변경 부탁해 최근에 들어온 기록", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 건 상태를 확인 중으로 변경해줄래", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 첫 줄 보는 중이라고 바꿔 둘까요", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "아직 현장 확인 못 했으니까 이 체류 후보 상태를 확인 중으로 변경해줄 수 있어", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 감지된 거 처리 중으로 해 주시겠어요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "보는 중이라고 표시해주실래요 목록 두 번째", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 낙상 후보 확인 중으로 변경 부탁해요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 진행 중으로 변경해줘 그 건", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중으로 변경 부탁해 목록 첫 줄", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "현장에 사람 보냈으니까 첫째 걸 처리 중으로 표시해", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 두 번째 줄 검토 중으로 해주시면 좋겠어요", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중 표시 부탁해", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "위에서 두 번째 조치하는 중이라고 바꿔주세요", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "그 낙상 후보는 확인 진행 중으로 변경해줄 수 있어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "두 번째 낙상 후보 확인 진행 중으로 바꿔", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 감지 기록은 보는 중으로 좀 바꿔 줄래", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 낙상 후보 확인 중으로 설정해주시겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 맨 위에 있는 건 확인하는 중이라고 해도 될 것 같아", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "현장에 사람 보냈으니까 첫 번째 알림 검토 중으로 할까", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 건 보는 중이라고 표시해줄래요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인 중으로 설정해 놔 목록 두 번째", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 보고 있는 건 검토 중으로 변경해 둘까", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 첫 번째는 처리 중으로 표시할까요", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "마지막 알림을 검토 중으로 변경해 놔", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 올라온 기록은 검토 중으로 변경해도 될 것 같아요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "두 번째 거 확인하는 중이라고 표시해주세요", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "셋째 거 확인 중으로 돌려", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인하는 중이라고 해주시면 좋겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "맨 마지막에 뜬 거 조치 중으로 바꿔", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 늦게 들어온 알림 진행 중으로 변경할래", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 뜬 거는 확인 중 상태로 돌려줄래요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 최근 거는 상태를 확인 중으로 바꿔줄래", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 늦게 들어온 알림 확인 중 표시 부탁할게", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 구역 감지 건 살펴보는 중으로 바꿀게요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 감지된 거 확인하는 중이라고 표시해 줘", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 체류 후보 상태를 확인 중으로 변경하고 싶어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 고른 알림 확인 중 상태로 바꿔 놔", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 사건 후보 확인하는 중이라고 해주시겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "두 번째 알림은 진행 중으로 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 고른 알림 조치 중으로 해 둬", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "제일 마지막 기록은 상태를 확인 중으로 바꿔 놔", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "눌러 둔 기록 보는 중이라고 표시해주시겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 최근 거 확인 중 표시 부탁드려요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "살펴보는 중으로 바꿔 주면 좋겠어 가장 최근 알림", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 첫 줄 확인 중 표시 부탁해", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "보안 요원이 올라가고 있으니까 화면에 띄운 기록은 조치 중으로 바꿔줄래", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 뜬 알림은 확인 중으로 변경 부탁합니다", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "셋째 거 처리 중으로 좀 표시할까요", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫 번째 거 확인 진행 중으로 좀 변경해줘", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "맨 마지막에 뜬 거 확인 중으로 변경 부탁드려요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "두 번째 거는 상태를 확인 중으로 바꿔", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "그 기록은 살펴보는 중으로 좀 표시해도 될 것 같아", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인하는 중이라고 해주시면 좋겠어요 첫 번째 알림", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 두 번째 줄 확인 중 상태로 만들어주세요", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫째 거 보는 중이라고 표시할까요", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫 번째 기록 확인 진행 중으로 변경해도 될 것 같아", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이번 건 현장 확인 필요로 좀 바꿔주시겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "보는 중이라고 표시해줘 제일 최근 알림", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "위에서 두 번째 확인하는 중이라고 표시해 줘", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 띄워 놓은 낙상 후보는 보는 중이라고 표시해주시겠어요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 뜬 거 확인하는 중이라고 하고 싶어요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "방금 잡힌 낙상 후보 조치하는 중이라고 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이번 건 상태를 확인 중으로 변경해줘", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "선택된 알림은 확인 중으로 변경 부탁해", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "마지막 알림 보는 중으로 바꿔 둘까요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "해당 기록 확인하는 중이라고 해줄래", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "제일 위에 있는 알림은 조치 중으로 표시해줄래요", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "가장 늦게 들어온 알림 조치하는 중이라고 표시해주면 좋겠어", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 체류 후보 확인 진행 중으로 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이번 건 살펴보는 중으로 표시할까요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫째 거 보는 중으로 좀 하자", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 첫 줄 확인 중으로 표시해주세요", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "검토 중으로 변경해주세요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "보는 중이라고 표시해줘 세 번째 거", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "간호사가 지금 살펴보고 있으니까 맨 위 기록은 확인하는 중이라고 해", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "조치하는 중이라고 표시해 둘까 세 번째 알림", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "화면에 띄운 기록 조치하는 중이라고 표시할게요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "그 기록은 조치하는 중이라고 표시해도 될 것 같아", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "그 기록을 검토 중으로 바꿔주세요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "간호사가 지금 살펴보고 있으니까 이건 검토 중으로 좀 해도 될 것 같아", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 감지 기록 상태를 확인 중으로 변경해주세요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "제일 마지막 기록은 조치하는 중이라고 표시할까요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "내가 지금 보고 있으니까 목록 두 번째는 확인 진행 중으로 바꿔줄래요", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "목록 두 번째 줄 진행 중으로 변경해줘", "output": "<maum_6>(event_ref=4, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "지금 열어 둔 기록 조치하는 중이라고 바꿔 둬", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "세 번째 알림은 확인하는 중이라고 표시해", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 감지 기록은 확인 중으로 변경하자", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "아직 결론이 안 나서 위에서 세 번째 처리 중으로 표시합시다", "output": "<maum_6>(event_ref=5, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "경비원이 지금 가는 중이니까 가장 늦게 들어온 알림 보는 중으로 해줘", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "확인하는 중이라고 해 줄래 가장 최근 알림", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 체류 후보 진행 중으로 해 둘까요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "최근에 들어온 기록 보는 중으로 해주세요", "output": "<maum_6>(event_ref=2, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 구역 침입 알림 보는 중이라고 표시해줄래", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "첫 번째 거 확인 중으로 변경 부탁해", "output": "<maum_6>(event_ref=3, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 기록 조치 중으로 표시해", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "눌러 둔 기록은 현장 확인 필요로 해주실래요", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "이 건 살펴보는 중으로 바꿔줘", "output": "<maum_6>(event_ref=1, status=2)<maum_end>", "detail": "상태 변경 · 확인 중"}
+{"query": "미확인으로", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이 건 미처리로", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "완료 취소", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 건 아직 안 끝났어 미확인으로 돌려", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "완료로 잘못 눌렀어요 원래대로 되돌려 주세요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이거 완료 아니야 미처리로 되돌려 줘", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이 건 완료 풀고 미확인으로 해 주세요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "세 번째 기록은 아직 미확인이야 되돌려 놔", "output": "<maum_6>(event_ref=5, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이 기록 미확인으로 되돌리는 게 낫겠어", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "지금 보고 있는 걸 처음 상태로 돌려주세요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "맨 위에 있는 낙상 후보 검토 전으로 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "선택한 거는 미처리로 되돌리자", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "잘못 바꿨으니까 첫 번째 알림 미확인으로 되돌려 둘까요", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "세 번째 알림 다시 안 본 걸로 해줘", "output": "<maum_6>(event_ref=5, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 기록 확인 중 표시 취소해줄래요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "첫 번째 기록 미확인으로 변경 부탁할게", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이거 확인 중 표시 풀어 놔", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "미확인 상태로 바꿔주시겠어요 목록 첫 번째", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "가장 최근 거를 처음 상태로 돌릴까요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "첫 번째 기록 미확인으로 해주세요", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 건 완료 취소해 줄래", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "지금 보고 있는 거 완료 처리 풀어줄 수 있어요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "두 번째 기록 미확인으로 변경 부탁할게", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "다시 봐야 할 것 같아서 화면에 띄운 기록 확인 중 표시 풀어 둘까", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 체류 후보 미처리로 해 둘까요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "화면에 띄운 기록 확인 안 한 걸로 바꿔", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 체류 후보 미확인 상태로 돌려주세요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "검토 전으로 바꿔", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "둘째 걸 처음 상태로 되돌려", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "방금 올라온 기록 검토 전으로 바꿔줘", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "아직 현장 못 가 봤으니까 가장 최근 거 안 본 걸로 해주시겠어요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "두 번째 거 확인 안 한 걸로 되돌리고 싶어요", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 기록 확인 안 한 걸로 되돌려주시겠어요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "두 번째 알림 완료 처리 되돌려", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "위에서 세 번째 상태를 미확인으로 되돌려도 될 것 같아", "output": "<maum_6>(event_ref=5, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "실수로 완료 눌렀으니까 두 번째 거 처리 완료 해제해주세요", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "첫째 거는 미확인으로 변경해줘", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "세 번째 기록 확인 중 표시 풀어줄래", "output": "<maum_6>(event_ref=5, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "다시 봐야 할 것 같아서 최근에 들어온 기록 안 본 걸로 해 주실래요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 알림 처리 완료 해제해주시겠어요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "아직 현장 못 가 봤으니까 지금 보고 있는 알림 미확인 상태로 되돌리고 싶어", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "목록 첫 번째 검토 전으로 되돌려줘", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "방금 올라온 기록을 안 본 걸로 돌려", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "방금 뜬 알림 안 본 걸로 돌릴게요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 건 안 본 걸로 해", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "선택한 거 완료 취소해 주시겠어요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "두 번째 낙상 후보 처음 상태로 되돌려", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그 기록을 다시 검토 전으로 돌려줄 수 있어", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이 낙상 후보 미확인으로 변경 부탁드려요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이거 완료 처리 되돌려줄 수 있어", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "완료 처리 풀어주세요 이 체류 후보", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "가장 최근 알림 완료 취소할게요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 마지막 기록 검토 전으로 되돌려주세요", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "상태를 미확인으로 되돌릴까 지금 고른 알림", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "완료 처리 취소하자 방금 들어온 알림", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "그거 미확인 상태로 돌려 둘까요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 체류 후보를 확인 안 한 걸로 되돌려줘", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "두 번째 낙상 후보는 완료 취소해 줄래요", "output": "<maum_6>(event_ref=4, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "선택한 기록 안 본 걸로 해줄래요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 알림은 검토 전으로 바꿔 놔", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "착각해서 닫았으니까 가장 늦게 들어온 알림 처리 완료 취소해", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "아직 현장 못 가 봤으니까 목록 첫 줄 완료 표시 취소해주세요", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "최신 기록 확인 안 한 걸로 바꿔줘", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "눌러 둔 기록 확인 중 표시 취소해 놔", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "방금 올라온 기록은 완료 처리 되돌려", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "이번 건은 미확인 상태로 돌릴게요", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "안 본 걸로 해줄래", "output": "<maum_6>(event_ref=1, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "제일 최근 체류 후보는 완료 표시 취소하고 싶어", "output": "<maum_6>(event_ref=2, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "첫 번째 체류 후보는 안 본 걸로 해 둘까요", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "맨 위에 있는 낙상 후보 처리 완료 취소해 줄 수 있어", "output": "<maum_6>(event_ref=3, status=1)<maum_end>", "detail": "상태 변경 · 미확인"}
+{"query": "상태 변경", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이거 상태 변경", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 기록 상태를 바꾸고 싶은데요", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "검토 상태 변경할래", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이거 상태 바꿔줘", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "지금 보고 있는 건 상태 좀 손봐 줄래", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 알림 상태 바꾸려고 하는데요", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "두 번째 기록 상태를 바꿔야 할 것 같아요", "output": "<maum_6>(event_ref=4, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "첫 번째 거 상태 손봐야겠어", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "방금 들어온 거 상태 변경해 주시겠어요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "세 번째 알림 상태 바꿔 볼까", "output": "<maum_6>(event_ref=5, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이거 상태 다른 걸로 바꿔주세요", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "최근에 들어온 기록은 조치 상태 변경 부탁해", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "첫째 거 상태 변경 부탁합니다", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 알림 조치 상태 변경할까", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "잘못 표시된 것 같아서 가장 최근 알림은 상태 변경해주면 좋겠어", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "세 번째 알림 처리 상태 바꿀게요", "output": "<maum_6>(event_ref=5, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "두 번째 알림은 상태 다른 걸로 바꿔줘", "output": "<maum_6>(event_ref=4, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "첫 번째 기록 처리 상태 변경해주면 좋겠어", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "확인 상태 변경해 주시면 좋겠어요 이 사건 후보", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "최근 낙상 후보 상태 다른 걸로 바꿔주실 수 있나요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "가장 최근 거 조치 상태 변경하고 싶어요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 사건 후보 상태 변경 부탁해", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "가장 최근 알림은 검토 상태 바꿔줄래요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 구역 감지 건 상태 다른 걸로 바꾸자", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "가장 최근 알림 검토 상태 변경하고 싶어", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "확인 상태 바꿔줘 두 번째 기록", "output": "<maum_6>(event_ref=4, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "목록 첫 줄 검토 상태 바꾸고 싶어요", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "제일 최근 체류 후보는 상태 변경하고 싶어요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "잘못 표시된 것 같아서 해당 기록 조치 상태 변경 부탁해", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "둘째 건 상태 변경해 놔", "output": "<maum_6>(event_ref=4, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 장기 체류 후보는 상태 변경 부탁합니다", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이번 건 상태 변경할래", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "잘못 표시된 것 같아서 그 알림 상태 다른 걸로 좀 바꿔도 될 것 같아", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "제일 최근 체류 후보 진행 상태 바꿔주세요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "첫 번째 거 검토 상태 바꿔주실 수 있나요", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "마지막으로 들어온 건은 확인 상태 바꿔줘", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "잘못 표시된 것 같아서 선택한 기록 확인 상태 변경해줘", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이 기록 확인 상태 바꿔주세요", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "목록 두 번째 줄 상태 변경 부탁합니다", "output": "<maum_6>(event_ref=4, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "첫 번째 알림 조치 상태 변경 부탁해", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "최근에 들어온 기록 조치 상태 바꿔주세요", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "가장 최근 거 상태 변경해줄래", "output": "<maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "잘못 표시된 것 같아서 위에서 세 번째는 검토 상태 변경해", "output": "<maum_6>(event_ref=5, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "화면에 띄운 기록 상태 다른 걸로 바꿀까", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "이번 건 조치 상태 변경 부탁드려요", "output": "<maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "목록 첫 번째는 확인 상태 변경해 놔", "output": "<maum_6>(event_ref=3, status=-1)<maum_end>", "detail": "상태 변경 · 상태 미지정"}
+{"query": "미처리 전부 확인 중으로 바꿔 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "오늘 낙상 후보 다 완료 처리해", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "목록에 있는 거 모두 해결됨으로 바꿔 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "체류 후보 일괄로 닫아 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "어제 기록 전부 미확인으로 되돌려", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "첫 번째부터 세 번째까지 완료로 바꿔줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "위에 있는 세 개 다 확인 중으로 해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이번 주 알림 모두 처리 완료로 바꿔 주실래요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "남은 거 한꺼번에 닫아 버려", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이거랑 두 번째 거 둘 다 완료로 해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "확인 중인 기록 전부 완료로 넘겨 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "구역 감지 알림 일괄 처리 완료해", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "완료된 거 전부 미처리로 돌려 놔", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "오늘 거 전부 확인 중으로 바꿔줄래", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "지난 한 시간 기록 다 해결됨으로 처리해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "낙상 후보 전체 상태를 완료로 일괄 변경해", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "목록 전체 다시 미확인으로 돌려 주시겠어요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "방금 뜬 거 포함해서 다 닫아 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "어제 장기 체류 후보 모두 조치 완료로 해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 페이지에 있는 알림 전부 처리 완료로 표시해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "처리 완료된 기록 싹 지워 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 건 완료로 바꾸지 말고 그냥 지워 버려", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "방금 뜬 알림 삭제해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "두 번째 기록 없애 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "해결된 알림은 목록에서 삭제해 주실 수 있나요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "확인 중인 거 지워 버리자", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "세 번째 낙상 후보 기록 삭제할래", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이거 오탐으로 바꿔 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "방금 뜬 거 오탐 상태로 해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "첫 번째 알림 오탐 처리해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 체류 후보는 오탐으로 표시해 주시겠어요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "오탐이라고 상태 바꿔 줄래", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "가장 최근 기록 오탐으로 닫아", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 기록 오탐 체크해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 건 박 주임한테 배정해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "두 번째 알림 야간 근무자한테 넘겨 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 낙상 후보 담당자를 나로 지정해", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "최근 알림 김 간호사 담당으로 해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "첫 번째 기록 담당자 바꿔 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 건 보안팀에 할당해 주실래요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "세 번째 거 처리 담당 이 대리로 지정해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이거 담당자 없음으로 바꿔 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 기록에 조치 결과 적어 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "방금 뜬 알림에 현장 출동했다고 메모해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "두 번째 기록 메모 지워 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "확인 중 사유 입력해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "완료 사유에 보호자 인계라고 써 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 알림 종류를 구역 감지로 바꿔 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "첫 번째 기록 발생 시각 고쳐 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 건 감지 장소 수정해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "이 기록 낙상 후보에서 장기 체류 후보로 변경해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "처리 완료 기준을 바꿔 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "완료로 바꾸면 알림 안 오게 설정해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "확인 중 상태가 오래되면 자동으로 완료되게 해 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "미확인 기록은 자동으로 확인 중으로 넘어가게 설정해", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "지난주 기록 몽땅 완료 처리해 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "목록에 뜬 체류 후보들 다 확인 중으로 돌려 줘", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "오늘 들어온 구역 감지 건 전부 미확인으로 바꿔 주세요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "낙상 후보만 골라서 한 번에 완료로 바꿔", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "위에서 다섯 개 일괄 해결됨으로 해 줄래요", "output": "<maum_5>(reason=4)<maum_end>", "detail": "기록 변경"}
+{"query": "최근 알림 장면 보여주고 확인 중으로 바꿔 줘", "output": "<maum_2>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이거 장면 열어 주고 처리 완료로 바꿔 주세요", "output": "<maum_2>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "첫 번째 기록 전후 장면 띄우고 확인 중으로 해 둬", "output": "<maum_2>(event_ref=3)<maum_end><maum_6>(event_ref=3, status=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "두 번째 알림 근거 장면 보여 주시고 완료 처리해 주세요", "output": "<maum_2>(event_ref=4)<maum_end><maum_6>(event_ref=4, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "세 번째 거 장면 열고 미확인으로 돌려 줘", "output": "<maum_2>(event_ref=5)<maum_end><maum_6>(event_ref=5, status=1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "방금 뜬 낙상 후보 장면 한 번 보고 해결됨으로 바꿀게요", "output": "<maum_2>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이 기록 처리 완료로 바꾸고 장면도 띄워 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "선택한 알림 확인 중으로 해 주고 근거 장면 열어 주세요", "output": "<maum_6>(event_ref=1, status=2)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "가장 최근 기록 미처리로 되돌리고 장면 다시 보여줘", "output": "<maum_6>(event_ref=2, status=1)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "맨 위 기록 영상 보여주고 조치 완료로 바꿔줄래", "output": "<maum_2>(event_ref=3)<maum_end><maum_6>(event_ref=3, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이 체류 후보 앞뒤 장면 보여 주시고 상태도 바꿔 주세요", "output": "<maum_2>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "마지막 알림 화면 띄우고 진행 중으로 표시해", "output": "<maum_2>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "두 번째 거 완료로 닫고 장면 한 번 더 보여 줘", "output": "<maum_6>(event_ref=4, status=3)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "지금 보고 있는 알림 장면 크게 열고 현장 확인 필요로 바꿔 줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "목록 첫 번째 장면 띄워 주시고 문제없음으로 닫아 주실래요", "output": "<maum_2>(event_ref=3)<maum_end><maum_6>(event_ref=3, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이거 근거 영상 보고 나서 완료 취소해 줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "제일 최근 체류 후보 장면 열어 주고 처리 끝난 걸로 해 주세요", "output": "<maum_2>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=3)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "세 번째 알림 확인 중으로 바꾸고 전후 장면 보여 줘", "output": "<maum_6>(event_ref=5, status=2)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이 낙상 후보 장면 보여주고 상태 좀 바꿔줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=-1)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "방금 들어온 알림 장면 띄워 주고 조치 중으로 바꿔 주시겠어요", "output": "<maum_2>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=2)<maum_end>", "detail": "Parallel · 장면+상태"}
+{"query": "이 건 왜 떴는지 알려 주고 처리 완료로 바꿔 줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "가장 최근 알림 판단 근거 읽어 주고 확인 중으로 해 주세요", "output": "<maum_3>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=2)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "첫 번째 기록 분류 이유 설명해 주고 완료로 바꿔줘", "output": "<maum_3>(event_ref=3)<maum_end><maum_6>(event_ref=3, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "두 번째 알림 왜 체류 후보인지 말해 주고 미확인으로 돌려 놔", "output": "<maum_3>(event_ref=4)<maum_end><maum_6>(event_ref=4, status=1)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "세 번째 기록 근거 알려 주시고 해결됨으로 표시해 주세요", "output": "<maum_3>(event_ref=5)<maum_end><maum_6>(event_ref=5, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "이거 완료로 바꾸고 어떤 규칙으로 잡혔는지도 알려 줘", "output": "<maum_6>(event_ref=1, status=3)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "방금 뜬 거 확인 중으로 해 두고 판단 이유 읽어 줘", "output": "<maum_6>(event_ref=2, status=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "선택한 기록 왜 낙상 후보로 나왔는지 설명해 주시고 처리 완료 부탁드려요", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "이 알림 관찰 신호 뭐였는지 알려주고 진행 중으로 바꿔", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=2)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "마지막 기록 분류 근거 듣고 상태 바꾸고 싶어요", "output": "<maum_3>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=-1)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "맨 위 알림 미처리로 되돌리고 왜 떴는지 다시 설명해 줘", "output": "<maum_6>(event_ref=3, status=1)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "그 기록 판단 근거 말해 주고 조치 완료로 해 줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "두 번째 기록 왜 잡혔는지 알려 주시고 확인 중으로 바꿔 주실래요", "output": "<maum_3>(event_ref=4)<maum_end><maum_6>(event_ref=4, status=2)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "이 구역 감지 건 이유 설명해 주고 문제없음으로 닫아 줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "최근 낙상 후보 판단 기준 알려 주고 완료 처리해", "output": "<maum_3>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "첫 번째 알림 확인 중으로 바꾸고 어떤 신호로 판단했는지 알려 주세요", "output": "<maum_6>(event_ref=3, status=2)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "이거 왜 후보가 됐는지 설명 듣고 해결된 걸로 해 줄래", "output": "<maum_3>(event_ref=1)<maum_end><maum_6>(event_ref=1, status=3)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "세 번째 거 분류 규칙 알려 주고 상태 변경해 줘", "output": "<maum_3>(event_ref=5)<maum_end><maum_6>(event_ref=5, status=-1)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "지금 열어 둔 기록 처리 완료로 하고 판단 근거도 읽어 주세요", "output": "<maum_6>(event_ref=1, status=3)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 근거+상태"}
+{"query": "가장 최근 거 불확실한 부분 설명해 주고 현장 확인 필요로 바꿔 줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_6>(event_ref=2, status=2)<maum_end>", "detail": "Parallel · 근거+상태"}

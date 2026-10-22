@@ -1,0 +1,578 @@
+{"query": "일층 복도에 지금 몇 명 있어", "output": "<maum_0>(location=일층 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 로비에 사람 몇 명이나 있어요", "output": "<maum_0>(location=로비, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "삼층 병동 현재 인원 알려줘", "output": "<maum_0>(location=삼층 병동, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "주차장 입구 쪽에 사람 몇 명 보여", "output": "<maum_0>(location=주차장 입구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "휴게실에 지금 몇 분 계세요", "output": "<maum_0>(location=휴게실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "저기 이층 거실에 지금 사람 몇 명인지 알려 주세요", "output": "<maum_0>(location=이층 거실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "엘리베이터 앞에 몇 명 서 있어", "output": "<maum_0>(location=엘리베이터 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지하 일층 주차장 지금 사람 몇이야", "output": "<maum_0>(location=지하 일층 주차장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현관에 지금 몇 명 있는지 궁금한데", "output": "<maum_0>(location=현관, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "음 생활실 인원 좀 세 줘", "output": "<maum_0>(location=생활실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "생산 라인에 지금 작업자 몇 명 있어요", "output": "<maum_0>(location=생산 라인, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "하역장 현재 사람 수 알려줘", "output": "<maum_0>(location=하역장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "운동장에 학생들 지금 몇 명쯤 있어", "output": "<maum_0>(location=운동장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "교문 앞에 지금 몇 명 모여 있어요", "output": "<maum_0>(location=교문 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "상가 일층에 지금 사람 많아", "output": "<maum_0>(location=상가 일층, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "푸드코트 지금 몇 명 정도 앉아 있는지 봐 줘", "output": "<maum_0>(location=푸드코트, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "혹시 간호사실 앞에 지금 몇 명 있나요", "output": "<maum_0>(location=간호사실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "실시간으로 비 동 입구에 사람 몇 명 잡혀", "output": "<maum_0>(location=비 동 입구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "아까부터 신경 쓰이는데 지금 옥상에 사람 몇 명 있는지 확인해줘", "output": "<maum_0>(location=옥상, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "삼번 카메라에 사람 몇 명 찍히고 있어요", "output": "<maum_0>(location=삼번 카메라, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 화장실 앞에 줄 선 사람 몇 명이야", "output": "<maum_0>(location=화장실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "외래 대기실 현재 대기 인원 몇 명입니까", "output": "<maum_0>(location=외래 대기실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "응급실 앞에 지금 사람 몇 명 있는지 알려 줘", "output": "<maum_0>(location=응급실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지게차 통로에 사람 몇 명 있어 지금", "output": "<maum_0>(location=지게차 통로, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "자재 창고 안에 현재 몇 명 들어가 있어요", "output": "<maum_0>(location=자재 창고, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "이층 복도 사람 수", "output": "<maum_0>(location=이층 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "정문에 지금 인원 좀 알려 주실래요", "output": "<maum_0>(location=정문, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "후문에 지금 몇 명 서 있는지 봐줘", "output": "<maum_0>(location=후문, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "물리치료실에 지금 환자분 몇 분 계신가요", "output": "<maum_0>(location=물리치료실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "재활실 사람 몇 명", "output": "<maum_0>(location=재활실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "기숙사 입구에 학생 몇 명 있어 지금", "output": "<maum_0>(location=기숙사 입구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "일학년 복도에 아직 몇 명 남아 있어", "output": "<maum_0>(location=일학년 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "급식실에 지금 학생 몇 명 있는지 알려줘요", "output": "<maum_0>(location=급식실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "분리수거장 지금 몇 명 있어요", "output": "<maum_0>(location=분리수거장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "자전거 보관소 근처에 지금 사람 몇 명 보여요", "output": "<maum_0>(location=자전거 보관소, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "어 커뮤니티 센터 지금 사람 몇 명 있냐", "output": "<maum_0>(location=커뮤니티 센터, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 세탁실에 몇 명 있는지 좀 세 주세요", "output": "<maum_0>(location=세탁실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "매장 입구 실시간 인원 몇 명이에요", "output": "<maum_0>(location=매장 입구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "계산대 앞에 손님 몇 명 서 있어", "output": "<maum_0>(location=계산대 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 동쪽 출입구에 사람 몇 명 지나가고 있어요", "output": "<maum_0>(location=동쪽 출입구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "서쪽 복도에 몇 명이 있는 거야 지금", "output": "<maum_0>(location=서쪽 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "육층 병동 지금 복도에 나와 계신 분 몇 명이에요", "output": "<maum_0>(location=육층 병동, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "중환자실 복도에 사람 몇 명 있어", "output": "<maum_0>(location=중환자실 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "저기 칠층 복도 지금 몇 명인지 확인 좀", "output": "<maum_0>(location=칠층 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "텃밭에 지금 어르신 몇 분 나와 계셔", "output": "<maum_0>(location=텃밭, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "정원에 현재 몇 명 있습니까", "output": "<maum_0>(location=정원, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "헬스장 인원 지금 몇 명이야", "output": "<maum_0>(location=헬스장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "수영장에 지금 사람 몇 명 있어요", "output": "<maum_0>(location=수영장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "택배 보관실 앞에 몇 명 있어", "output": "<maum_0>(location=택배 보관실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "경비실 앞에 지금 모인 사람 몇 명인지 알려 줄래", "output": "<maum_0>(location=경비실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "관리동 로비에 사람 몇 명 있는지 궁금해요", "output": "<maum_0>(location=관리동 로비, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "에이 동 복도 지금 인원수 알려줘", "output": "<maum_0>(location=에이 동 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "백일동 앞에 사람 몇 명 있어", "output": "<maum_0>(location=백일동 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지상 주차장 지금 몇 명 돌아다녀요", "output": "<maum_0>(location=지상 주차장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "주차장 출구에 지금 서 있는 사람 몇이야", "output": "<maum_0>(location=주차장 출구, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "엘리베이터 홀 지금 몇 명 대기 중이에요", "output": "<maum_0>(location=엘리베이터 홀, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "흡연 구역에 지금 몇 명 있어", "output": "<maum_0>(location=흡연 구역, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "보건실 지금 학생 몇 명 와 있어요", "output": "<maum_0>(location=보건실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "강당에 현재 몇 명 모여 있는지 알려 주세요", "output": "<maum_0>(location=강당, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "도서관에 지금 몇 명 앉아 있어", "output": "<maum_0>(location=도서관, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지하 주차장 지금 사람 몇 명 찍혀요", "output": "<maum_0>(location=지하 주차장, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "혹시 목욕실 앞에 대기하시는 분 몇 분인지 아세요", "output": "<maum_0>(location=목욕실 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "이번 카메라 화면에 사람 몇 명 나와", "output": "<maum_0>(location=이번 카메라, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "음 지금 계단 앞에 몇 명 있는지 봐 주세요", "output": "<maum_0>(location=계단 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "어린이집 앞 현재 인원", "output": "<maum_0>(location=어린이집 앞, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "크레인 아래에 지금 사람 몇 명 있어요", "output": "<maum_0>(location=크레인 아래, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "보일러실에 지금 몇 명 들어가 있어", "output": "<maum_0>(location=보일러실, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "교무실 앞 복도에 학생들 몇 명 서 있어요", "output": "<maum_0>(location=교무실 앞 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "삼층 라운지 지금 몇 명이야", "output": "<maum_0>(location=삼층 라운지, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 병원 로비 사람 엄청 많은 거 같은데 몇 명이나 돼요", "output": "<maum_0>(location=병원 로비, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "오늘따라 시끄러운데 지금 삼학년 복도에 학생 몇 명 있는지 알려줘", "output": "<maum_0>(location=삼학년 복도, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 몇 명 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 화면에 사람 몇 명이에요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "사람 몇 명", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "실시간으로 몇 명 잡히고 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 카메라에 사람 몇 명 보여요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "인원 좀 세 줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 수 알려줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 인원 몇 명입니까", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "혹시 지금 화면에 몇 분 계신지 알 수 있을까요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "음 지금 몇 명이나 찍히고 있는지 궁금한데", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "방금 화면 보니까 사람 좀 많던데 지금 몇 명이야", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "몇 명 있는지 확인해 줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "화면 속 사람 수 알려 주세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 있어 몇 명", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "어 지금 거기 몇 명 있냐", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 현재 인원 체크해줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 감지된 사람 몇 명이에요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 보이는 사람 다 해서 몇 명이야", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "사람 수 좀 알려 줄래", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 몇 명 있는지 말씀해 주세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "저기 지금 사람 몇 명 있어요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "실시간 인원수", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 이 카메라에 몇 명 잡혀 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 이 화면 기준으로 몇 명인지 알려줘요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 혼자 있는 거야 아니면 여러 명이야", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 화면에 사람이 한 명 이상 있어요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "사람 아무도 없어 지금", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "몇 명 보이는지 세어 주실래요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 몇이야", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 사람 몇 명 감지되고 있는지 알려 주세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "아까부터 북적이는 것 같은데 지금 정확히 몇 명인지 알려줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 수가 어떻게 돼요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "인원 파악 좀 해 줘 지금", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 두 명 넘게 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 몇 명 찍히는지 봐줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "혹시 지금 사람 많아요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 붐벼", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "실시간 사람 수 보여 줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 화면에서 몇 명이 움직이고 있어요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 인원 현황 알려주세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 몇 명 나와 있는지 좀", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "음 사람 몇 명인지만 빨리 알려 줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 몇 명 계십니까", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 카메라 앞에 몇 명 서 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 있는 사람 수 궁금해요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "어르신들 지금 몇 분 나와 계세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 작업자 몇 명 들어와 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "학생들 지금 몇 명 남아 있어요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "손님 지금 몇 명이야", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "환자분들 지금 몇 분 보이세요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "방금 화면에 몇 명 찍혔어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 많은지 적은지 알려줘", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "현재 이 구간에 사람 몇 명 다녀요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 몇 명 있는지 확인 부탁드려요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "실시간으로 사람 숫자 좀 알려 줄래요", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "지금 사람 몇 명 있는지 봐 줄 수 있어", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "몇 명이에요 지금", "output": "<maum_0>(location=-1, info=1)<maum_end>", "detail": "사람 수"}
+{"query": "일층 복도 지금 상황 어때", "output": "<maum_0>(location=일층 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 로비 분위기 어때요", "output": "<maum_0>(location=로비, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "삼층 병동 현재 상황 요약해줘", "output": "<maum_0>(location=삼층 병동, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "주차장 입구 지금 무슨 일 있어", "output": "<maum_0>(location=주차장 입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "휴게실 지금 뭐 하고 있어", "output": "<maum_0>(location=휴게실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "생활실 지금 이상 없어요", "output": "<maum_0>(location=생활실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 현관 쪽 어떤 상황인지 알려 주세요", "output": "<maum_0>(location=현관, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "엘리베이터 앞 지금 별일 없지", "output": "<maum_0>(location=엘리베이터 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지하 일층 주차장 상태 어때", "output": "<maum_0>(location=지하 일층 주차장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "이층 거실 지금 어르신들 뭐 하고 계세요", "output": "<maum_0>(location=이층 거실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 화장실 앞에 쓰러진 사람 있어", "output": "<maum_0>(location=화장실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "목욕실 앞 지금 넘어진 분 보여요", "output": "<maum_0>(location=목욕실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "생산 라인 현재 상황 좀 알려줘", "output": "<maum_0>(location=생산 라인, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "하역장 지금 어떻게 돌아가고 있어요", "output": "<maum_0>(location=하역장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "운동장 지금 애들 뭐 하고 놀아", "output": "<maum_0>(location=운동장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "교문 앞 지금 특이 사항 있어요", "output": "<maum_0>(location=교문 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "상가 일층 지금 별다른 문제 없나요", "output": "<maum_0>(location=상가 일층, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "푸드코트 지금 어떤 상태야", "output": "<maum_0>(location=푸드코트, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "간호사실 앞 현재 상황 설명해 주세요", "output": "<maum_0>(location=간호사실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "실시간으로 비 동 입구 어떻게 돼 가", "output": "<maum_0>(location=비 동 입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "아까부터 소리가 나던데 지금 옥상 무슨 일 있는지 봐줘", "output": "<maum_0>(location=옥상, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "삼번 카메라 지금 뭐 보여요", "output": "<maum_0>(location=삼번 카메라, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "외래 대기실 지금 분위기 좀 알려 줘", "output": "<maum_0>(location=외래 대기실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "응급실 앞 지금 소란스러워", "output": "<maum_0>(location=응급실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지게차 통로 지금 위험한 상황 없어", "output": "<maum_0>(location=지게차 통로, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "자재 창고 현재 상태 요약 부탁합니다", "output": "<maum_0>(location=자재 창고, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "이층 복도 지금 누가 바닥에 누워 있어요", "output": "<maum_0>(location=이층 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "후문 지금 어때", "output": "<maum_0>(location=후문, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "물리치료실 지금 이상한 움직임 있어요", "output": "<maum_0>(location=물리치료실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "재활실 상황", "output": "<maum_0>(location=재활실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "기숙사 입구 지금 조용해", "output": "<maum_0>(location=기숙사 입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "일학년 복도 지금 애들 싸우고 있는 거 아니야", "output": "<maum_0>(location=일학년 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "급식실 지금 어수선해요", "output": "<maum_0>(location=급식실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "분리수거장 지금 누가 뭐 하고 있어", "output": "<maum_0>(location=분리수거장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "혹시 자전거 보관소에 지금 이상한 사람 서성이고 있어요", "output": "<maum_0>(location=자전거 보관소, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "커뮤니티 센터 실시간 상황 보여 줘", "output": "<maum_0>(location=커뮤니티 센터, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "세탁실 지금 별일 없는지 확인해 주세요", "output": "<maum_0>(location=세탁실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "매장 입구 지금 무슨 일이야", "output": "<maum_0>(location=매장 입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "계산대 앞 현재 상황 어떤가요", "output": "<maum_0>(location=계산대 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "동쪽 출입구 지금 괜찮아", "output": "<maum_0>(location=동쪽 출입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "서쪽 복도에서 지금 쓰러져 있는 사람 보여", "output": "<maum_0>(location=서쪽 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "육층 병동 지금 환자분들 다 괜찮으세요", "output": "<maum_0>(location=육층 병동, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "중환자실 복도 지금 무슨 상황이에요", "output": "<maum_0>(location=중환자실 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "칠층 복도 지금 상황 간단히 말해 줘", "output": "<maum_0>(location=칠층 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "텃밭에 나가신 어르신들 지금 뭐 하셔", "output": "<maum_0>(location=텃밭, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "정원 지금 이상 있습니까", "output": "<maum_0>(location=정원, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "헬스장 지금 쓰러진 사람 없어요", "output": "<maum_0>(location=헬스장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "수영장 지금 상황 요약", "output": "<maum_0>(location=수영장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "택배 보관실 앞에 지금 누가 서성거려", "output": "<maum_0>(location=택배 보관실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "경비실 앞 지금 시끄러운 거 무슨 일인지 알려줘", "output": "<maum_0>(location=경비실 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "관리동 로비 현재 상태 알려 주시겠어요", "output": "<maum_0>(location=관리동 로비, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "에이 동 복도 지금 넘어진 사람 있어", "output": "<maum_0>(location=에이 동 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지상 주차장 지금 무슨 일 생겼어요", "output": "<maum_0>(location=지상 주차장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "주차장 출구 지금 차랑 사람 엉켜 있어", "output": "<maum_0>(location=주차장 출구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "엘리베이터 홀 지금 평소랑 달라요", "output": "<maum_0>(location=엘리베이터 홀, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "보건실 지금 누워 있는 학생 괜찮아 보여", "output": "<maum_0>(location=보건실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "강당 지금 뭐 하는 중이야", "output": "<maum_0>(location=강당, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "도서관 지금 다들 조용히 공부하고 있어요", "output": "<maum_0>(location=도서관, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지하 주차장 지금 수상한 움직임 없어", "output": "<maum_0>(location=지하 주차장, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "이번 카메라 지금 상황 어떻게 보여", "output": "<maum_0>(location=이번 카메라, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "음 계단 앞에서 지금 누가 넘어진 것 같은데 화면 봐 줄래요", "output": "<maum_0>(location=계단 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "어린이집 앞 지금 아이들 괜찮아요", "output": "<maum_0>(location=어린이집 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "크레인 아래 지금 작업 상황 어때", "output": "<maum_0>(location=크레인 아래, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "보일러실 지금 누가 들어가서 뭐 하고 있어요", "output": "<maum_0>(location=보일러실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "삼층 라운지 지금 어르신들 주무시고 계셔", "output": "<maum_0>(location=삼층 라운지, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "병원 로비 지금 혼잡한 상황이에요", "output": "<maum_0>(location=병원 로비, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "삼학년 복도에서 방금 화면에 소란 있던데 지금은 어때", "output": "<maum_0>(location=삼학년 복도, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "기계실 지금 이상 없지", "output": "<maum_0>(location=기계실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "전기실 현재 상황 좀 봐 주세요", "output": "<maum_0>(location=전기실, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "남문 지금 뭔 일 있어", "output": "<maum_0>(location=남문, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "배전반 앞 지금 상황 알려 주실 수 있나요", "output": "<maum_0>(location=배전반 앞, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "옥상 출입구 쪽 지금 이상 징후 있어요", "output": "<maum_0>(location=옥상 출입구, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 상황 어때", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 상태 알려 주세요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 이상 없어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "뭐 하고 있어 지금", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 화면에 쓰러진 사람 있어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 넘어진 사람 보여", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 무슨 일 있어요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "상황 요약해 줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "실시간 상황 요약 부탁드려요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 특이 사항 있나요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 다들 괜찮아", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "음 지금 화면 어떤 상황인지 설명 좀 해 줄래", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 분위기 어떤지 궁금한데", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 위험한 상황 있습니까", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 바닥에 누워 있는 사람 있어요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "방금 화면 보니까 뭔가 이상하던데 지금 무슨 상황이야", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 별일 없지", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 상황 간단하게 알려줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "혹시 지금 화면에 이상한 거 보여요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 누가 쓰러져 있는 거 아니에요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 사람들 뭐 하고 있어요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 장면 요약", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 어떻게 돌아가고 있어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "실시간으로 무슨 일 벌어지고 있는지 알려줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 평소랑 다른 거 있어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "상태 어때", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 다 정상이에요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "저기 지금 무슨 일 났어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 소란스러운 거 같은데 확인해 줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 화면 상황 말해 줘요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "어르신들 지금 잘 계세요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 누가 넘어지려고 하는 거 아니야", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 화면상 이상 징후 없나요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 장면에서 위험해 보이는 거 있어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 조용해요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "아까부터 신경 쓰이는데 지금 화면에 문제 있는 사람 없는지 봐줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 상황 좀", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "실시간 상태 요약해 주실래요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 어때요 괜찮아요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 무슨 상황인지 알 수 있을까요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 다친 사람 있어 보여", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 누가 주저앉아 있는 것 같은데 상황 어때", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "화면 지금 어떤 상황입니까", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 수상한 사람 있어", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 아무 일 없는 거 맞지", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 이상 유무 확인해 주세요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 환자분들 상태 어떠세요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 작업하는 거 문제없어 보여", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 학생들 뭐 하는지 알려 줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 손님들 어떤 상황이야", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "음 지금 상황이 좀 궁금한데요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 상황 브리핑해 줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 넘어진 분 계신가요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 화면 보고 상황 정리해 줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "실시간 화면 요약해줘", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 뭐가 보여", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "현재 장면 어떤지 설명해 주세요", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "지금 쓰러진 분 없죠", "output": "<maum_0>(location=-1, info=2)<maum_end>", "detail": "상황 요약"}
+{"query": "일층 복도 카메라 연결됐어", "output": "<maum_0>(location=일층 복도, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "로비 카메라 지금 화면 나와요", "output": "<maum_0>(location=로비, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "삼층 병동 카메라 끊겼어", "output": "<maum_0>(location=삼층 병동, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "주차장 입구 카메라 작동해", "output": "<maum_0>(location=주차장 입구, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지하 일층 주차장 화면이 안 나오는데 연결 끊긴 거야", "output": "<maum_0>(location=지하 일층 주차장, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "휴게실 카메라 지금 정상 작동하나요", "output": "<maum_0>(location=휴게실, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "혹시 현관 카메라 연결 상태 확인해 주실 수 있어요", "output": "<maum_0>(location=현관, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "생산 라인 카메라 지금 살아 있어", "output": "<maum_0>(location=생산 라인, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "하역장 화면 왜 안 나와", "output": "<maum_0>(location=하역장, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "운동장 카메라 연결 상태 알려줘", "output": "<maum_0>(location=운동장, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "교문 앞 카메라 지금 켜져 있어요", "output": "<maum_0>(location=교문 앞, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "상가 일층 카메라 끊긴 거 아니에요", "output": "<maum_0>(location=상가 일층, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "아까부터 비 동 입구 화면이 멈춰 있는데 연결 확인해 줘", "output": "<maum_0>(location=비 동 입구, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "삼번 카메라 연결됐어요", "output": "<maum_0>(location=삼번 카메라, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "옥상 카메라 지금 신호 들어와", "output": "<maum_0>(location=옥상, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "응급실 앞 카메라 정상이에요", "output": "<maum_0>(location=응급실 앞, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "자재 창고 카메라 먹통이야", "output": "<maum_0>(location=자재 창고, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "이층 복도 실시간 영상 잘 들어오고 있어", "output": "<maum_0>(location=이층 복도, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "후문 카메라 꺼져 있는 거 아니야", "output": "<maum_0>(location=후문, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "기숙사 입구 카메라 연결 상태 어때요", "output": "<maum_0>(location=기숙사 입구, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "계산대 앞 카메라 지금 화면 잘 나옵니까", "output": "<maum_0>(location=계산대 앞, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "동쪽 출입구 카메라 연결 좀 확인해줘", "output": "<maum_0>(location=동쪽 출입구, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "육층 병동 화면이 까맣게 나오는데 카메라 괜찮아요", "output": "<maum_0>(location=육층 병동, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "엘리베이터 홀 카메라 지금 작동 중이야", "output": "<maum_0>(location=엘리베이터 홀, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "이번 카메라 연결 끊겼나요", "output": "<maum_0>(location=이번 카메라, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지하 주차장 카메라 신호 안 잡혀", "output": "<maum_0>(location=지하 주차장, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "기계실 카메라 온라인이야", "output": "<maum_0>(location=기계실, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "강당 카메라 지금 연결돼 있어요", "output": "<maum_0>(location=강당, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "정원 카메라 화면 끊겨요", "output": "<maum_0>(location=정원, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "음 크레인 아래 카메라 영상이 자꾸 끊기는데 지금은 괜찮아", "output": "<maum_0>(location=크레인 아래, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "급식실 카메라 살아 있는지 봐 줘", "output": "<maum_0>(location=급식실, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "분리수거장 카메라 지금 접속돼", "output": "<maum_0>(location=분리수거장, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "텃밭 카메라 화면 나오는지 확인 부탁드립니다", "output": "<maum_0>(location=텃밭, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "중환자실 복도 카메라 연결 상태", "output": "<maum_0>(location=중환자실 복도, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "매장 입구 카메라 지금 영상 들어와요", "output": "<maum_0>(location=매장 입구, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "경비실 앞 카메라 화면이 하나도 안 보이는데 렌즈 가려진 거 아니야", "output": "<maum_0>(location=경비실 앞, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 연결됐어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 화면 나와요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 끊겼어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 작동해", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "현재 카메라 연결 상태 알려 주세요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 영상 잘 들어오고 있어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "화면이 멈춘 것 같은데 연결 끊긴 거 아니에요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 지금 켜져 있어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "실시간 영상 연결 상태 어때", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "혹시 카메라 꺼졌나요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 카메라 정상이야", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "화면이 안 나오는데 왜 그래", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "연결 상태 확인해 줘", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 신호 잡혀요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 다 연결돼 있습니까", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 끊긴 카메라 있어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "음 화면이 까만데 카메라 살아 있는 거 맞아", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "아까부터 영상이 버벅거리는데 지금 연결 괜찮은지 봐줘", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 작동 중인지 알려주세요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 영상 송출되고 있어요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 먹통인가요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "연결 끊긴 거 없죠", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 이 카메라 접속돼 있어", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "화면 왜 이렇게 안 떠", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "카메라 상태 점검해 줘", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "실시간 연결 잘 되고 있어요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "저기 카메라 연결이 자꾸 끊기는 것 같은데 지금은 어때요", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "영상 들어와", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "지금 카메라 오프라인이야", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "모든 카메라 정상 연결됐는지 확인해줘", "output": "<maum_0>(location=-1, info=3)<maum_end>", "detail": "연결 상태"}
+{"query": "일층 복도 지정 구역에 누구 있어", "output": "<maum_0>(location=일층 복도, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "옥상 출입 금지 구역에 사람 들어갔어", "output": "<maum_0>(location=옥상, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지게차 통로 위험 구역 안에 사람 있어요", "output": "<maum_0>(location=지게차 통로, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "기계실 안쪽 금지 구역에 지금 누가 들어가 있어", "output": "<maum_0>(location=기계실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "크레인 아래 작업 반경 안에 사람 있나요", "output": "<maum_0>(location=크레인 아래, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "전기실 지정 구역에 사람 감지되고 있어", "output": "<maum_0>(location=전기실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "보일러실 출입 제한 구역에 지금 사람 있습니까", "output": "<maum_0>(location=보일러실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "주차장 입구 차량 통로 구역에 사람 서 있어", "output": "<maum_0>(location=주차장 입구, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "생산 라인 설비 구역 안에 지금 작업자 들어가 있어요", "output": "<maum_0>(location=생산 라인, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "하역장 위험 구역에 사람 들어갔는지 봐줘", "output": "<maum_0>(location=하역장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "혹시 지금 수영장 출입 금지 구역 안에 누가 있어요", "output": "<maum_0>(location=수영장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "배전반 앞 구역에 사람 있어 지금", "output": "<maum_0>(location=배전반 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "옥상 출입구 지정 구역 안에 누구 들어왔어", "output": "<maum_0>(location=옥상 출입구, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "삼층 병동 출입 통제 구역에 환자분 들어가셨나요", "output": "<maum_0>(location=삼층 병동, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지하 일층 주차장 금지 구역에 사람 있는지 알려 줘", "output": "<maum_0>(location=지하 일층 주차장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "자재 창고 적재 구역 안에 사람 있어", "output": "<maum_0>(location=자재 창고, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "중환자실 복도 제한 구역에 누가 서 있어요", "output": "<maum_0>(location=중환자실 복도, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "후문 출입 금지 구역에 지금 사람 침입했어", "output": "<maum_0>(location=후문, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "엘리베이터 앞 지정 구역에 누구 머물러 있어요", "output": "<maum_0>(location=엘리베이터 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "생활실 지정 구역에 어르신 들어가 계세요", "output": "<maum_0>(location=생활실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "삼번 카메라 구역 안에 사람 있어", "output": "<maum_0>(location=삼번 카메라, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "운동장 출입 금지 구역에 학생 들어갔어요", "output": "<maum_0>(location=운동장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "세탁실 위험 구역 안에 누구 있는지 확인해 주세요", "output": "<maum_0>(location=세탁실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "프레스 기계 앞 금지 구역에 사람 들어갔어", "output": "<maum_0>(location=프레스 기계 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "동쪽 출입구 감시 구역에 지금 누가 들어와 있어요", "output": "<maum_0>(location=동쪽 출입구, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "기숙사 입구 지정 구역 안에 지금 학생 있나", "output": "<maum_0>(location=기숙사 입구, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "음 이층 복도 설정해 둔 구역에 사람 들어갔는지 봐 줄래요", "output": "<maum_0>(location=이층 복도, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "정원 연못 쪽 금지 구역에 어르신 계세요", "output": "<maum_0>(location=정원 연못, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지상 주차장 지정 구역 안에 사람 있습니까", "output": "<maum_0>(location=지상 주차장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "계단 앞 출입 금지 구역에 누가 있어", "output": "<maum_0>(location=계단 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "물리치료실 기구 구역 안에 지금 환자분 들어가 계신가요", "output": "<maum_0>(location=물리치료실, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "상가 일층 영업 끝난 구역 안에 지금 사람 남아 있어", "output": "<maum_0>(location=상가 일층, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "응급실 앞 정차 금지 구역에 사람 서 있어요", "output": "<maum_0>(location=응급실 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "비 동 입구 감지 구역 안에 지금 사람 들어왔어", "output": "<maum_0>(location=비 동 입구, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "강당 무대 구역 안에 지금 누구 올라가 있어", "output": "<maum_0>(location=강당, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지하 주차장 구역 안에 누구 있는지 실시간으로 알려줘", "output": "<maum_0>(location=지하 주차장, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "혹시 텃밭 지정 구역에 어르신 들어가 계신지 볼 수 있을까요", "output": "<maum_0>(location=텃밭, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "이번 카메라 금지 구역에 사람 걸렸어", "output": "<maum_0>(location=이번 카메라, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "저기 칠층 복도 통제 구역에 누구 들어갔는지 확인해 줘", "output": "<maum_0>(location=칠층 복도, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "화장실 앞 지정 구역 안에 지금 오래 서 있는 사람 있어", "output": "<maum_0>(location=화장실 앞, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "구역에 누구 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "출입 금지 구역에 사람 들어갔어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정 구역 안에 사람 있어요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "위험 구역에 지금 누가 있나요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "금지 구역에 사람 들어왔어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 설정된 구역 안에 사람 있는지 알려 줘", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정 구역 점유 상태 알려 주세요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "구역 안에 아직 누가 남아 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "감시 구역에 침입한 사람 있어요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "혹시 지금 제한 구역 안에 누구 있습니까", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "관심 구역에 사람 있어 지금", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "출입 통제 구역 지금 비어 있어요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정해 둔 구역 비었어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 구역 안에 사람 감지되고 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "음 아까 그어 놓은 구역에 지금 누가 있는지 봐줘", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "구역 안 사람 여부 확인해 주세요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 위험 구역 쪽 사람 들어가 있는지 궁금한데", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "금지 구역 안 지금 아무도 없지", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정 구역에 들어간 사람 있나 확인 좀", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 작업 반경 안에 사람 있어요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "출입 금지 구역 지금 괜찮아요 아무도 안 들어갔죠", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 통제 구역 안에 사람 서 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "설정 구역 침범한 사람 있습니까", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "아까부터 신경 쓰이는데 지금 금지 구역에 누가 들어가 있는 거 아니야", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정 구역 안 지금 사람 있어 없어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "실시간으로 구역 안에 사람 있는지 알려 주세요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 감지 구역에 걸린 사람 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "구역 내 사람 있어요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "저기 출입 제한 구역에 지금 사람 있는 것 같은데 봐 줄래", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지금 구역 비어 있나요", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "위험 구역 안으로 누가 들어가고 있어", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "지정 구역에 지금 사람 남아 있습니까", "output": "<maum_0>(location=-1, info=4)<maum_end>", "detail": "구역 점유"}
+{"query": "일층 복도 카메라", "output": "<maum_0>(location=일층 복도, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지금 출입구는", "output": "<maum_0>(location=출입구, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "로비 화면이요", "output": "<maum_0>(location=로비, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지금 주차장 입구", "output": "<maum_0>(location=주차장 입구, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "삼층 병동 실시간", "output": "<maum_0>(location=삼층 병동, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "생활실 보여 줘", "output": "<maum_0>(location=생활실, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "현관 카메라 띄워줘", "output": "<maum_0>(location=현관, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "후문 쪽 지금은요", "output": "<maum_0>(location=후문, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "이층 복도 실시간 화면 보여 주세요", "output": "<maum_0>(location=이층 복도, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지하 일층 주차장 지금", "output": "<maum_0>(location=지하 일층 주차장, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "하역장 카메라 좀", "output": "<maum_0>(location=하역장, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "엘리베이터 앞 실시간으로 볼래요", "output": "<maum_0>(location=엘리베이터 앞, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "옥상 지금 화면 좀 보여줘", "output": "<maum_0>(location=옥상, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "교문 앞 카메라 지금", "output": "<maum_0>(location=교문 앞, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "삼번 카메라 지금", "output": "<maum_0>(location=삼번 카메라, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "운동장 쪽은", "output": "<maum_0>(location=운동장, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "응급실 앞 라이브", "output": "<maum_0>(location=응급실 앞, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "혹시 휴게실 화면 볼 수 있을까요", "output": "<maum_0>(location=휴게실, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "기계실 실시간 영상 부탁해요", "output": "<maum_0>(location=기계실, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지금 카메라", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "실시간 화면", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "현재 화면 보여 주세요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "라이브 화면 띄워 줘", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지금은요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "카메라 화면 좀 볼게요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "실시간으로 보여줘", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "현재 영상", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "라이브 볼 수 있어요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "지금 카메라 좀 보여 주실래요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "실시간 영상 열어줘", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "음 지금 거기는", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "현재 카메라 화면이요", "output": "<maum_0>(location=-1, info=-1)<maum_end>", "detail": "측면 미지정"}
+{"query": "뭘 물어볼 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 말하면 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "할 수 있는 거 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움말", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "명령어 목록 보여줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "예시 들어줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐 물어보면 되는지 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 어떻게 쓰는 거예요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음성으로 뭐 할 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 방법 좀 알려 주실래요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무슨 질문 할 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움말 보여 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 기능 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기능 목록 알려줘요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "처음 써 보는데 뭐부터 하면 돼요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "질문 예시 좀 들어 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 물어봐야 알아들어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 안내 부탁드립니다", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "말로 할 수 있는 명령 뭐 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "헬프", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도와줘 어떻게 쓰는지 모르겠어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이 앱 뭐 하는 거야", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "너 뭐 할 줄 알아", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무슨 말 하면 알아들어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "쓸 수 있는 명령어 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 설명서 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음 뭐라고 말해야 되는지 모르겠는데", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "저기 어떤 식으로 물어보면 되나요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "가능한 질문 목록 보여 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "예를 들어서 어떻게 말하면 되는데", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "처음인데 사용법 좀", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기능 설명해줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음성 명령 안내해 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐 뭐 물어볼 수 있는지 궁금해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "명령어 뭐 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "할 수 있는 일 뭐야", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 걸 확인할 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 가이드 보여줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움말 켜 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 다시 알려 줄래", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "아까 들었는데 까먹었어 뭐라고 말하면 된다고 했지", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "예시 문장 몇 개 알려주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "내가 뭘 물어보면 대답해 줄 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 뭐에 쓰는 기능이에요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "지원하는 질문 종류 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 질문까지 돼요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움이 필요해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법이 뭐예요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 써", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음성으로 조회하는 방법 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "말 거는 방법 좀 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무엇을 도와줄 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무엇을 할 수 있습니까", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "할 수 있는 기능 전부 말해 봐", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기능 소개 좀 해 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "잘 모르겠는데 설명 좀 해 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "처음 사용하는 사람인데 안내 좀 부탁해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "명령어 리스트", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "질문 예시", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 안내", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 말을 알아들을 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "낙상 같은 거 물어보려면 어떻게 말해야 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "감지 기록 보려면 뭐라고 해야 돼요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "카메라 상태 확인하려면 어떻게 말해", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사람 수 물어보는 방법 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "구역 감지 관련해서는 어떻게 물어봐요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "근거 장면 보려면 뭐라고 말하면 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "판단 이유 들으려면 어떻게 물어봐야 하나요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "실시간 상황 물어보려면 어떻게 해", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기록 찾는 법 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 말로 어디까지 할 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "너한테 뭐라고 해야 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "대화 어떻게 시작해", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "혹시 사용 매뉴얼 있나요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "매뉴얼 보여줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "튜토리얼 해 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 설명 들을 수 있을까요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 명령을 지원해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "지원 기능 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "나 이거 처음 써", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 하는 거야 이거", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐라고 말해야 할지 예시 좀 보여 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음성 조회 도움말", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무슨 기능들이 있는지 알려 줄 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "물어볼 수 있는 거 다 말해 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 가능한 질문 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기본 사용법 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "설명서 읽어 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "쓰는 법 가르쳐 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "가르쳐 주세요 어떻게 쓰는지", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "예시 몇 개만 들어 주실래요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이 음성 비서 사용법", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 것들 물어봐도 돼요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "질문하는 방법이 궁금해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무슨 말을 해야 되는지 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움말 좀 부탁해", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "저기 사용법 좀 다시 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "혹시 어떤 질문이 가능한지 알 수 있을까요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어디까지 대답해 줄 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "할 줄 아는 거 뭐 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "지금 뭘 할 수 있는지 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "지금 여기서 어떤 명령 쓸 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "처음 들어왔는데 뭐 하면 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 어떻게 시작해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 순서 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 팁 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "자주 하는 질문 예시 보여줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "추천 질문 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐 물어보면 좋을까", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐라고 물어보면 제일 잘 알아들어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "말하는 요령 좀 알려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "명령어 안내해 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기능 안내 부탁해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 안내 다시 들려줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "다시 설명해 줄래요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 내용 조회할 수 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "조회 가능한 항목 알려 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "무슨 항목 물어볼 수 있는지 궁금한데", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음 이거 어떻게 쓰더라", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 쓰는지 까먹었어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 모르겠어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 도움말 어디서 봐", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움말 메뉴 열어 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "안내 좀 해 주실 수 있나요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "너 무슨 기능 있니", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭐 할 수 있니", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 방법 안내 부탁드려요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "질문 형식 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 식으로 말해야 하는지 예를 들어 주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "음성 명령 예시", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "명령 예시 들어 봐", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 말이 먹혀", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이 앱으로 할 수 있는 거 다 알려 줘요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "관리자용 사용법 알려주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "처음 쓰는 사람용 안내 있어", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "질문 리스트 보여 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭘 말하면 되는 거예요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "예시 질문 들려주세요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떻게 질문하면 기록 찾아 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "도움 기능 켜 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 듣고 싶어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "기능이 뭐가 있는지 모르겠어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "이거 무슨 기능까지 돼", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "어떤 명령이 되는지 궁금해요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용 가능한 명령 다 읽어 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "너 어디까지 할 수 있어요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "쓰는 방법 예시랑 같이 알려 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "뭘 어떻게 물어봐야 할지 감이 안 와요", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}
+{"query": "사용법 요약해 줘", "output": "<maum_4>()<maum_end>", "detail": "사용 안내"}

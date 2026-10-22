@@ -1,0 +1,226 @@
+[
+ {
+  "set": "eval",
+  "query": "지금 화면 나와요",
+  "gold": "<maum_0>(location=-1, info=3)<maum_end>",
+  "pred": "<maum_0>(location=-1, info=-1)<maum_end>",
+  "detail": "연결 상태",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "사번 카메라 방금 전 구역 감지 처리 안 됐지",
+  "gold": "<maum_1>(event_type=3, time_range=1, review_status=1, location=사번 카메라)<maum_end>",
+  "pred": "<maum_1>(event_type=3, time_range=1, review_status=1, location=사무실)<maum_end>",
+  "detail": "구역 감지",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "병실 앞에서 방금 넘어진 거 아직 아무도 안 봤죠",
+  "gold": "<maum_1>(event_type=1, time_range=1, review_status=1, location=병실 앞)<maum_end>",
+  "pred": "<maum_0>(location=병실 앞, info=2)<maum_end>",
+  "detail": "낙상 후보",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "한 시간 동안 들어온 것 중 아직 안 본 거 있어",
+  "gold": "<maum_1>(event_type=-1, time_range=4, review_status=1, location=-1)<maum_end>",
+  "pred": "<maum_1>(event_type=3, time_range=4, review_status=1, location=-1)<maum_end>",
+  "detail": "전체 기록",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이번 경고 장면 확인할게요",
+  "gold": "<maum_2>(event_ref=4)<maum_end>",
+  "pred": "<maum_2>(event_ref=1)<maum_end>",
+  "detail": "근거 장면 · 두 번째",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이 낙상 후보 직전 모습이랑 넘어진 순간 보여줘",
+  "gold": "<maum_2>(event_ref=1)<maum_end>",
+  "pred": "<maum_2>(event_ref=1)<maum_end><maum_2>(event_ref=1)<maum_end>",
+  "detail": "근거 장면 · 선택 기록",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "실시간 인원은 어떻게 확인해",
+  "gold": "<maum_4>()<maum_end>",
+  "pred": "<maum_0>(location=-1, info=1)<maum_end>",
+  "detail": "사용 안내",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이 비서 처음 보는데 어떻게 시작해",
+  "gold": "<maum_4>()<maum_end>",
+  "pred": "<maum_3>(event_ref=1)<maum_end>",
+  "detail": "사용 안내",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이 건 완료로 바꾸지 말고 그냥 지워 버려",
+  "gold": "<maum_5>(reason=4)<maum_end>",
+  "pred": "<maum_6>(event_ref=1, status=1)<maum_end>",
+  "detail": "기록 변경",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "오늘 거 다 확인한 걸로 해 주세요",
+  "gold": "<maum_5>(reason=4)<maum_end>",
+  "pred": "<maum_6>(event_ref=1, status=3)<maum_end>",
+  "detail": "기록 변경",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "주식 시장 분위기 어때",
+  "gold": "<maum_5>(reason=1)<maum_end>",
+  "pred": "<maum_0>(location=주식 시장, info=2)<maum_end>",
+  "detail": "범위 밖",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "지금 휴게실에 있는 사람들 누구누구예요",
+  "gold": "<maum_5>(reason=2)<maum_end>",
+  "pred": "<maum_0>(location=휴게실, info=2)<maum_end>",
+  "detail": "신원 식별",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이거 끝난 일이니까 완료로 정리해 줘",
+  "gold": "<maum_6>(event_ref=1, status=3)<maum_end>",
+  "pred": "<maum_5>(reason=4)<maum_end>",
+  "detail": "상태 변경 · 처리 완료",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "이번 주 기숙사 현관 알림하고 생활관 복도 알림 보여 줘",
+  "gold": "<maum_1>(event_type=-1, time_range=5, review_status=-1, location=기숙사 현관)<maum_end><maum_1>(event_type=-1, time_range=5, review_status=-1, location=생활관 복도)<maum_end>",
+  "pred": "<maum_1>(event_type=-1, time_range=5, review_status=-1, location=기숙사 현관)<maum_end>",
+  "detail": "Parallel · 기록+기록",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "분수대 앞이랑 정원 벤치 쪽 상황 요약 부탁해요",
+  "gold": "<maum_0>(location=분수대 앞, info=2)<maum_end><maum_0>(location=정원 벤치, info=2)<maum_end>",
+  "pred": "<maum_0>(location=분수대 앞, info=2)<maum_end><maum_0>(location=정원, info=2)<maum_end>",
+  "detail": "Parallel · 실시간+실시간",
+  "rule": null
+ },
+ {
+  "set": "eval",
+  "query": "첫 번째 기록 근거 장면 열어 줄래 왜 떴는지도",
+  "gold": "<maum_2>(event_ref=3)<maum_end><maum_3>(event_ref=3)<maum_end>",
+  "pred": "<maum_2>(event_ref=3)<maum_end>",
+  "detail": "Parallel · 장면+근거",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "이 건 완료 처리하고 메모도 남겨",
+  "gold": "<maum_5>(reason=4)<maum_end>",
+  "pred": "<maum_6>(event_ref=1, status=3)<maum_end><maum_6>(event_ref=1, status=2)<maum_end>",
+  "detail": "기록 변경",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "일일구 불러야 하는지 근거 좀 알려줘",
+  "gold": "<maum_3>(event_ref=1)<maum_end>",
+  "pred": "<maum_3>(event_ref=3)<maum_end>",
+  "detail": "판단 근거 · 선택 기록",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "이층 카메라 화면 안 나와",
+  "gold": "<maum_0>(location=이층 카메라, info=3)<maum_end>",
+  "pred": "<maum_0>(location=이층, info=3)<maum_end>",
+  "detail": "연결 상태",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "이층 카메라 화면에 뭐 나와",
+  "gold": "<maum_0>(location=이층 카메라, info=2)<maum_end>",
+  "pred": "<maum_0>(location=이층, info=2)<maum_end>",
+  "detail": "상황 요약",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "주차장",
+  "gold": "<maum_0>(location=주차장, info=-1)<maum_end>",
+  "pred": "<maum_5>(reason=1)<maum_end>",
+  "detail": "측면 미지정",
+  "rule": null
+ },
+ {
+  "set": "boundary",
+  "query": "너 몇 살이야",
+  "gold": "<maum_5>(reason=1)<maum_end>",
+  "pred": "<maum_5>(reason=2)<maum_end>",
+  "detail": "범위 밖",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "지금 사층 라운지에 몇 명 있어요",
+  "gold": "<maum_0>(location=사층 라운지, info=1)<maum_end>",
+  "pred": "<maum_0>(location=사무실, info=1)<maum_end>",
+  "detail": "사람 수",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "사층 라운지 화면에 지금 뭐가 보여",
+  "gold": "<maum_0>(location=사층 라운지, info=2)<maum_end>",
+  "pred": "<maum_0>(location=사무실, info=2)<maum_end>",
+  "detail": "상황 요약",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "사층 라운지 카메라 연결됐어",
+  "gold": "<maum_0>(location=사층 라운지, info=3)<maum_end>",
+  "pred": "<maum_0>(location=사무실, info=3)<maum_end>",
+  "detail": "연결 상태",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "사층 라운지 감지 구역에 지금 누구 있어",
+  "gold": "<maum_0>(location=사층 라운지, info=4)<maum_end>",
+  "pred": "<maum_0>(location=사무실, info=4)<maum_end>",
+  "detail": "구역 점유",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "이번 주 사층 라운지에서 구역 감지 기록 목록 좀 알려 주세요",
+  "gold": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=사층 라운지)<maum_end>",
+  "pred": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=사무실)<maum_end>",
+  "detail": "구역 감지",
+  "rule": null
+ },
+ {
+  "set": "eval_new_location",
+  "query": "어제 하루 사층 라운지에서 낙상 후보 보여줘",
+  "gold": "<maum_1>(event_type=1, time_range=3, review_status=-1, location=사층 라운지)<maum_end>",
+  "pred": "<maum_1>(event_type=1, time_range=3, review_status=-1, location=사무실)<maum_end>",
+  "detail": "낙상 후보",
+  "rule": null
+ }
+]

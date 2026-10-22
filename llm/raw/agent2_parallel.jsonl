@@ -1,0 +1,260 @@
+{"query": "로비랑 후문에 지금 사람 몇 명 있어", "output": "<maum_0>(location=로비, info=1)<maum_end><maum_0>(location=후문, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "이층 복도하고 삼층 복도 인원 좀 세어 줘", "output": "<maum_0>(location=이층 복도, info=1)<maum_end><maum_0>(location=삼층 복도, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "주차장 입구와 엘리베이터 앞에 사람이 몇 명 있는지 알려 주세요", "output": "<maum_0>(location=주차장 입구, info=1)<maum_end><maum_0>(location=엘리베이터 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "휴게실이랑 면회실 사람 수 둘 다 알려줘", "output": "<maum_0>(location=휴게실, info=1)<maum_end><maum_0>(location=면회실, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "대기실 인원하고 접수처 인원 같이 확인해 주실래요", "output": "<maum_0>(location=대기실, info=1)<maum_end><maum_0>(location=접수처, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "강당에 몇 명 있는지 그리고 세미나실에도 몇 명 있는지 봐 줘", "output": "<maum_0>(location=강당, info=1)<maum_end><maum_0>(location=세미나실, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "재활실이랑 물리치료실에 지금 몇 명씩 있어요", "output": "<maum_0>(location=재활실, info=1)<maum_end><maum_0>(location=물리치료실, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "지하 일층 주차장과 지상 주차장 사람 수 비교해서 알려줘", "output": "<maum_0>(location=지하 일층 주차장, info=1)<maum_end><maum_0>(location=지상 주차장, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "흡연 구역 사람 몇 명이고 분리수거장도 몇 명인지 알려 줘", "output": "<maum_0>(location=흡연 구역, info=1)<maum_end><maum_0>(location=분리수거장, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "매점하고 카페 쪽 사람 수 알 수 있을까요", "output": "<maum_0>(location=매점, info=1)<maum_end><maum_0>(location=카페, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "도서관 열람실이랑 상담실 인원 확인하고 싶어", "output": "<maum_0>(location=도서관 열람실, info=1)<maum_end><maum_0>(location=상담실, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "기숙사 현관하고 생활관 복도에 사람 몇 명 있는지 알려 주시겠어요", "output": "<maum_0>(location=기숙사 현관, info=1)<maum_end><maum_0>(location=생활관 복도, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "셔틀 승차장이랑 버스 정류장 앞 사람 몇 명 서 있어", "output": "<maum_0>(location=셔틀 승차장, info=1)<maum_end><maum_0>(location=버스 정류장 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "간호사실 앞과 약제실 앞 인원 좀 알려 줄래", "output": "<maum_0>(location=간호사실 앞, info=1)<maum_end><maum_0>(location=약제실 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "삼층 병동이랑 육층 병동에 사람 몇 명 있는지 확인해 주세요", "output": "<maum_0>(location=삼층 병동, info=1)<maum_end><maum_0>(location=육층 병동, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "안내 데스크하고 회전문 앞 사람 수 세 줘", "output": "<maum_0>(location=안내 데스크, info=1)<maum_end><maum_0>(location=회전문 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "공연장 로비랑 매표소에 몇 명이나 모여 있는지 보여줘", "output": "<maum_0>(location=공연장 로비, info=1)<maum_end><maum_0>(location=매표소, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "전시실 인원 세 주고 연결 통로도 몇 명인지 알려줘", "output": "<maum_0>(location=전시실, info=1)<maum_end><maum_0>(location=연결 통로, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "어린이집 입구랑 수유실 앞 사람 몇 명인지 궁금해요", "output": "<maum_0>(location=어린이집 입구, info=1)<maum_end><maum_0>(location=수유실 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "하역장하고 자재 창고 지금 몇 명 일하고 있어", "output": "<maum_0>(location=하역장, info=1)<maum_end><maum_0>(location=자재 창고, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "중앙 정원이랑 옥외 휴게소 사람 수 같이 알려줘", "output": "<maum_0>(location=중앙 정원, info=1)<maum_end><maum_0>(location=옥외 휴게소, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "탈의실 앞과 샤워실 앞에 사람이 몇 명 있나요", "output": "<maum_0>(location=탈의실 앞, info=1)<maum_end><maum_0>(location=샤워실 앞, info=1)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "정문이랑 주차장 출구 상황 둘 다 요약해 줘", "output": "<maum_0>(location=정문, info=2)<maum_end><maum_0>(location=주차장 출구, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "엘리베이터 앞하고 계단 입구 지금 어떤지 알려 주세요", "output": "<maum_0>(location=엘리베이터 앞, info=2)<maum_end><maum_0>(location=계단 입구, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "일층 화장실 앞이랑 이층 화장실 앞 상황 좀 봐줘", "output": "<maum_0>(location=일층 화장실 앞, info=2)<maum_end><maum_0>(location=이층 화장실 앞, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "옥상 출입문과 테라스 분위기 어떤지 말해줘", "output": "<maum_0>(location=옥상 출입문, info=2)<maum_end><maum_0>(location=테라스, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "관리사무소 앞 상황 알려주고 경로당 쪽도 어떤지 알려줘", "output": "<maum_0>(location=관리사무소 앞, info=2)<maum_end><maum_0>(location=경로당, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "복지관 입구랑 셔틀 승차장 지금 무슨 일 있는지 봐 주실래요", "output": "<maum_0>(location=복지관 입구, info=2)<maum_end><maum_0>(location=셔틀 승차장, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "세탁실이랑 보일러실 지금 상황 요약해 주세요", "output": "<maum_0>(location=세탁실, info=2)<maum_end><maum_0>(location=보일러실, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "강의실 상황하고 교무실 상황 같이 알려줘", "output": "<maum_0>(location=강의실, info=2)<maum_end><maum_0>(location=교무실, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "급식실이랑 조리실 지금 어떤 상태인지 알고 싶어요", "output": "<maum_0>(location=급식실, info=2)<maum_end><maum_0>(location=조리실, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "자전거 보관소와 택배 보관함 앞 지금 어때요", "output": "<maum_0>(location=자전거 보관소, info=2)<maum_end><maum_0>(location=택배 보관함 앞, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "분수대 앞이랑 정원 벤치 쪽 상황 요약 부탁해요", "output": "<maum_0>(location=분수대 앞, info=2)<maum_end><maum_0>(location=정원 벤치, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "헬스장하고 수영장 입구 지금 어떤지 보여 줘", "output": "<maum_0>(location=헬스장, info=2)<maum_end><maum_0>(location=수영장 입구, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "기계실 상황 알려 주고 전기실도 같이 봐줘", "output": "<maum_0>(location=기계실, info=2)<maum_end><maum_0>(location=전기실, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "면회실 앞이랑 엘리베이터 홀 분위기 좀 알려줄래", "output": "<maum_0>(location=면회실 앞, info=2)<maum_end><maum_0>(location=엘리베이터 홀, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "보안 검색대랑 안내 데스크 지금 어떻게 돌아가는지 알려 주세요", "output": "<maum_0>(location=보안 검색대, info=2)<maum_end><maum_0>(location=안내 데스크, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "삼층 휴게실하고 사층 복도 상황 어떤가요", "output": "<maum_0>(location=삼층 휴게실, info=2)<maum_end><maum_0>(location=사층 복도, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "지하 일층 주차장이랑 하역장 지금 상황 정리해 줘", "output": "<maum_0>(location=지하 일층 주차장, info=2)<maum_end><maum_0>(location=하역장, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "브리지 상황이랑 연결 통로 상황 한꺼번에 알려줘", "output": "<maum_0>(location=브리지, info=2)<maum_end><maum_0>(location=연결 통로, info=2)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "로비 카메라랑 후문 카메라 연결 상태 확인해줘", "output": "<maum_0>(location=로비, info=3)<maum_end><maum_0>(location=후문, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "주차장 입구하고 옥상 카메라 잘 연결돼 있는지 알려 주세요", "output": "<maum_0>(location=주차장 입구, info=3)<maum_end><maum_0>(location=옥상, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "삼번 카메라랑 칠번 카메라 연결 끊긴 거 아니지", "output": "<maum_0>(location=삼번 카메라, info=3)<maum_end><maum_0>(location=칠번 카메라, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "서버실이랑 전기실 카메라 연결 괜찮은지 봐줘", "output": "<maum_0>(location=서버실, info=3)<maum_end><maum_0>(location=전기실, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "일번 카메라와 이번 카메라 연결 상태 알려 주실 수 있나요", "output": "<maum_0>(location=일번 카메라, info=3)<maum_end><maum_0>(location=이번 카메라, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "기숙사 현관 카메라하고 생활관 복도 카메라 신호 잘 들어오는지 확인해 주세요", "output": "<maum_0>(location=기숙사 현관, info=3)<maum_end><maum_0>(location=생활관 복도, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "매표소랑 공연장 로비 화면 안 끊기고 나오는지 알려줘", "output": "<maum_0>(location=매표소, info=3)<maum_end><maum_0>(location=공연장 로비, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "중앙 정원 카메라 연결 상태하고 테라스 카메라 연결 상태 같이 봐 줘", "output": "<maum_0>(location=중앙 정원, info=3)<maum_end><maum_0>(location=테라스, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "후문 경비실이랑 하역장 카메라 접속 상태 어떤가요", "output": "<maum_0>(location=후문 경비실, info=3)<maum_end><maum_0>(location=하역장, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "약제실하고 간호사실 카메라 잘 붙어 있는지 확인 부탁드려요", "output": "<maum_0>(location=약제실, info=3)<maum_end><maum_0>(location=간호사실, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "엘리베이터 안 카메라랑 계단 입구 카메라 연결됐는지 알려 줘", "output": "<maum_0>(location=엘리베이터 안, info=3)<maum_end><maum_0>(location=계단 입구, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "오번 카메라 연결 상태 보고 팔번 카메라도 확인해줘", "output": "<maum_0>(location=오번 카메라, info=3)<maum_end><maum_0>(location=팔번 카메라, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "지상 주차장과 자전거 보관소 카메라 신호 끊겼는지 알려주세요", "output": "<maum_0>(location=지상 주차장, info=3)<maum_end><maum_0>(location=자전거 보관소, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "강당 카메라랑 세미나실 카메라 연결 문제없는지 확인하고 싶어", "output": "<maum_0>(location=강당, info=3)<maum_end><maum_0>(location=세미나실, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "분리수거장 카메라랑 흡연 구역 카메라 둘 다 연결돼 있어요", "output": "<maum_0>(location=분리수거장, info=3)<maum_end><maum_0>(location=흡연 구역, info=3)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "기계실이랑 보일러실 지정 구역 안에 사람 들어가 있는지 확인해 줘", "output": "<maum_0>(location=기계실, info=4)<maum_end><maum_0>(location=보일러실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "서버실 구역하고 전기실 구역 안에 누가 있는지 알려 주세요", "output": "<maum_0>(location=서버실, info=4)<maum_end><maum_0>(location=전기실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "하역장 위험 구역이랑 자재 창고 구역에 사람 들어갔는지 봐줘", "output": "<maum_0>(location=하역장, info=4)<maum_end><maum_0>(location=자재 창고, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "수영장 입구 구역 안하고 탈의실 구역 안에 사람 있어", "output": "<maum_0>(location=수영장 입구, info=4)<maum_end><maum_0>(location=탈의실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "옥상 지정 구역이랑 테라스 지정 구역 비어 있는지 알려줄래", "output": "<maum_0>(location=옥상, info=4)<maum_end><maum_0>(location=테라스, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "조리실 구역 안에 사람 있는지 보고 급식실 구역도 확인해 줘", "output": "<maum_0>(location=조리실, info=4)<maum_end><maum_0>(location=급식실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "약제실 구역과 간호사실 구역에 지금 누가 들어가 있나요", "output": "<maum_0>(location=약제실, info=4)<maum_end><maum_0>(location=간호사실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "주차장 출구 쪽 구역이랑 하역장 진입로 구역 안에 사람 있는지 알려줘", "output": "<maum_0>(location=주차장 출구, info=4)<maum_end><maum_0>(location=하역장 진입로, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "공사 현장이랑 자재 창고 앞 지정 구역 안에 사람 있는지 둘 다 확인 부탁해요", "output": "<maum_0>(location=공사 현장, info=4)<maum_end><maum_0>(location=자재 창고 앞, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "변전실이랑 저수조 쪽 구역에 들어간 사람 있어요", "output": "<maum_0>(location=변전실, info=4)<maum_end><maum_0>(location=저수조, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "분수대 주변 구역하고 연못 주변 구역 사람 있는지 알려 줘", "output": "<maum_0>(location=분수대 주변, info=4)<maum_end><maum_0>(location=연못 주변, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "서고 구역이랑 열람실 구역 안에 사람 남아 있는지 확인해주세요", "output": "<maum_0>(location=서고, info=4)<maum_end><maum_0>(location=열람실, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "선로 쪽 구역이랑 승강장 끝 구역에 사람 있는지 봐 줘", "output": "<maum_0>(location=선로, info=4)<maum_end><maum_0>(location=승강장 끝, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "옥상 출입문 구역 안에 사람 있는지 알려주고 비상구 구역도 알려줘", "output": "<maum_0>(location=옥상 출입문, info=4)<maum_end><maum_0>(location=비상구, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "냉동 창고 구역과 출하장 구역에 사람 들어가 있나요", "output": "<maum_0>(location=냉동 창고, info=4)<maum_end><maum_0>(location=출하장, info=4)<maum_end>", "detail": "Parallel · 실시간+실시간"}
+{"query": "어제 낙상 후보랑 장기 체류 기록 보여줘", "output": "<maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘하고 어제 낙상 후보 몇 건인지 알려 주세요", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 구역 감지랑 낙상 후보 찾아주세요", "output": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 동안 체류 알림하고 구역 감지 알림 알려 줘", "output": "<maum_1>(event_type=2, time_range=4, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "검토 전 낙상 후보랑 검토 전 체류 후보 둘 다 보여 주세요", "output": "<maum_1>(event_type=1, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "로비 낙상 기록이랑 후문 낙상 기록 찾아봐", "output": "<maum_1>(event_type=1, time_range=-1, review_status=-1, location=로비)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=-1, location=후문)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "아까 들어온 낙상 알림이랑 오늘 전체 낙상 알림 같이 보여줘", "output": "<maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 알림하고 오늘 알림 각각 몇 건인지 궁금해요", "output": "<maum_1>(event_type=-1, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "주차장 입구 체류 후보랑 구역 감지 기록 보여 줄래", "output": "<maum_1>(event_type=2, time_range=-1, review_status=-1, location=주차장 입구)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=-1, location=주차장 입구)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 조치 완료된 낙상 후보랑 장기 체류 후보 정리해 주세요", "output": "<maum_1>(event_type=1, time_range=5, review_status=2, location=-1)<maum_end><maum_1>(event_type=2, time_range=5, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 검토 안 한 알림이랑 조치 끝난 알림 나눠서 보여줘", "output": "<maum_1>(event_type=-1, time_range=2, review_status=1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "방금 뜬 구역 감지하고 체류 알림 찾아줘", "output": "<maum_1>(event_type=3, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "엘리베이터 앞 낙상 후보와 계단 입구 낙상 후보 알려 주실래요", "output": "<maum_1>(event_type=1, time_range=-1, review_status=-1, location=엘리베이터 앞)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=-1, location=계단 입구)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제랑 이번 주 장기 체류 후보 건수 비교해 줘", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 낙상 후보랑 오늘 낙상 후보 둘 다 봐줘", "output": "<maum_1>(event_type=1, time_range=4, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "삼층 복도에서 오늘 낙상 후보랑 체류 후보 나온 거 있어", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=삼층 복도)<maum_end><maum_1>(event_type=2, time_range=2, review_status=-1, location=삼층 복도)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "미처리 구역 감지 기록이랑 미처리 낙상 기록 찾아 주세요", "output": "<maum_1>(event_type=3, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "화장실 앞 오늘 알림하고 어제 알림 같이 보여 줘", "output": "<maum_1>(event_type=-1, time_range=2, review_status=-1, location=화장실 앞)<maum_end><maum_1>(event_type=-1, time_range=3, review_status=-1, location=화장실 앞)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "휴게실이랑 면회실에서 이번 주 체류 후보 나온 거 찾아줘", "output": "<maum_1>(event_type=2, time_range=5, review_status=-1, location=휴게실)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=면회실)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 넘어짐 의심 기록하고 오래 머문 사람 기록 알려줘", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 구역 침입 감지랑 넘어짐 의심 건 보여주세요", "output": "<maum_1>(event_type=3, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 검토 전 알림이랑 조치 완료 알림 몇 건씩인지 알려줘", "output": "<maum_1>(event_type=-1, time_range=5, review_status=1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=5, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "하역장 구역 감지 기록이랑 자재 창고 구역 감지 기록 확인해 줘", "output": "<maum_1>(event_type=3, time_range=-1, review_status=-1, location=하역장)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=-1, location=자재 창고)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "최근 낙상 후보랑 최근 장기 체류 후보 보여 줄 수 있어요", "output": "<maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 체류 알림이랑 지난 한 시간 체류 알림 따로 알려줘", "output": "<maum_1>(event_type=2, time_range=2, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지하 일층 주차장 낙상하고 체류 기록 어제 거 찾아 주세요", "output": "<maum_1>(event_type=1, time_range=3, review_status=-1, location=지하 일층 주차장)<maum_end><maum_1>(event_type=2, time_range=3, review_status=-1, location=지하 일층 주차장)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "샤워실 앞이랑 탈의실 앞 낙상 후보 검토 전인 것만 보여줘", "output": "<maum_1>(event_type=1, time_range=-1, review_status=1, location=샤워실 앞)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=1, location=탈의실 앞)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "낙상 후보도 보고 싶고 구역 감지 기록도 보고 싶어", "output": "<maum_1>(event_type=1, time_range=-1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 조치 끝난 낙상이랑 오늘 조치 끝난 낙상 같이 알려 주세요", "output": "<maum_1>(event_type=1, time_range=3, review_status=2, location=-1)<maum_end><maum_1>(event_type=1, time_range=2, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 재활실 알림하고 물리치료실 알림 몇 건인지 알려 줘", "output": "<maum_1>(event_type=-1, time_range=5, review_status=-1, location=재활실)<maum_end><maum_1>(event_type=-1, time_range=5, review_status=-1, location=물리치료실)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "체류 후보 중에 검토 전인 거랑 조치 완료된 거 둘 다 찾아줘", "output": "<maum_1>(event_type=2, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "방금 들어온 알림이랑 지난 한 시간 알림 같이 보여줘", "output": "<maum_1>(event_type=-1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "주차장 출구 구역 감지랑 낙상 후보 이번 주 걸로 정리해줘", "output": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=주차장 출구)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=주차장 출구)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "옥상하고 테라스에서 오늘 구역 감지된 기록 있나요", "output": "<maum_1>(event_type=3, time_range=2, review_status=-1, location=옥상)<maum_end><maum_1>(event_type=3, time_range=2, review_status=-1, location=테라스)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 장기 체류 후보랑 어제 구역 감지 기록 둘 다 알려줘", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "낙상 후보 오늘 몇 건이고 이번 주는 몇 건이에요", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "검토 전 체류 알림 보여주고 검토 전 구역 감지 알림도 보여줘", "output": "<maum_1>(event_type=2, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "경로당이랑 복지관 입구 낙상 기록 찾아볼래", "output": "<maum_1>(event_type=1, time_range=-1, review_status=-1, location=경로당)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=-1, location=복지관 입구)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 동안 낙상이랑 구역 감지 있었는지 확인해 주세요", "output": "<maum_1>(event_type=1, time_range=4, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 기숙사 현관 알림하고 생활관 복도 알림 보여 줘", "output": "<maum_1>(event_type=-1, time_range=5, review_status=-1, location=기숙사 현관)<maum_end><maum_1>(event_type=-1, time_range=5, review_status=-1, location=생활관 복도)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "엘리베이터 홀 오늘 체류 후보랑 어제 체류 후보 같이 봐 줄래", "output": "<maum_1>(event_type=2, time_range=2, review_status=-1, location=엘리베이터 홀)<maum_end><maum_1>(event_type=2, time_range=3, review_status=-1, location=엘리베이터 홀)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "조치 완료된 구역 감지 기록이랑 조치 완료된 체류 기록 찾아줘", "output": "<maum_1>(event_type=3, time_range=-1, review_status=2, location=-1)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "아까 낙상 알림이랑 아까 체류 알림 다시 보여 주세요", "output": "<maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제하고 오늘 구역 감지 건수 알려줘", "output": "<maum_1>(event_type=3, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "대기실 낙상 후보랑 접수처 낙상 후보 이번 주 걸로 알려 주시겠어요", "output": "<maum_1>(event_type=1, time_range=5, review_status=-1, location=대기실)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=접수처)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 미처리 낙상 몇 건인지 보고 미처리 체류도 몇 건인지 봐줘", "output": "<maum_1>(event_type=1, time_range=2, review_status=1, location=-1)<maum_end><maum_1>(event_type=2, time_range=2, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "서버실 구역 감지 기록이랑 전기실 구역 감지 기록 어제 걸로 보여줘", "output": "<maum_1>(event_type=3, time_range=3, review_status=-1, location=서버실)<maum_end><maum_1>(event_type=3, time_range=3, review_status=-1, location=전기실)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 알림이랑 어제 알림 전부 보여줘", "output": "<maum_1>(event_type=-1, time_range=5, review_status=-1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "장기 체류 후보랑 구역 감지 기록 검토 안 된 것만 찾아 주세요", "output": "<maum_1>(event_type=2, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "중앙 정원 체류 후보하고 분수대 앞 체류 후보 같이 찾아줘", "output": "<maum_1>(event_type=2, time_range=-1, review_status=-1, location=중앙 정원)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=-1, location=분수대 앞)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "최근 감지 기록이랑 오늘 감지 기록 비교해서 보여줄래", "output": "<maum_1>(event_type=-1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 동안 로비에서 낙상이랑 체류 뜬 거 있어요", "output": "<maum_1>(event_type=1, time_range=4, review_status=-1, location=로비)<maum_end><maum_1>(event_type=2, time_range=4, review_status=-1, location=로비)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "낙상 후보 검토 전인 거 보여주고 조치 완료된 것도 보여 줘", "output": "<maum_1>(event_type=1, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=1, time_range=-1, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 하역장 알림하고 오늘 하역장 알림 몇 건인지 알려 주세요", "output": "<maum_1>(event_type=-1, time_range=3, review_status=-1, location=하역장)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=하역장)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "삼층 병동이랑 육층 병동 낙상 후보 오늘 걸로 찾아 줘", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=삼층 병동)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=육층 병동)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 넘어진 기록이랑 오래 머문 기록 정리해서 알려줘", "output": "<maum_1>(event_type=1, time_range=5, review_status=-1, location=-1)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 낙상 중에 검토 전인 거랑 오늘 낙상 중에 검토 전인 거 알려 주세요", "output": "<maum_1>(event_type=1, time_range=3, review_status=1, location=-1)<maum_end><maum_1>(event_type=1, time_range=2, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "공사 현장 구역 감지 기록하고 변전실 구역 감지 기록 보여 주실래요", "output": "<maum_1>(event_type=3, time_range=-1, review_status=-1, location=공사 현장)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=-1, location=변전실)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 강당 체류 알림이랑 세미나실 체류 알림 찾아봐 줘", "output": "<maum_1>(event_type=2, time_range=2, review_status=-1, location=강당)<maum_end><maum_1>(event_type=2, time_range=2, review_status=-1, location=세미나실)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "방금 들어온 낙상 후보랑 방금 들어온 구역 감지 보여줄래요", "output": "<maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 알림이랑 어제 알림 같이 확인하고 싶어요", "output": "<maum_1>(event_type=-1, time_range=4, review_status=-1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "후문 오늘 낙상 기록하고 정문 오늘 낙상 기록 찾아줄래", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=후문)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=정문)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "검토 전 알림 전체랑 조치 완료 알림 전체 몇 건인지 알려줘", "output": "<maum_1>(event_type=-1, time_range=-1, review_status=1, location=-1)<maum_end><maum_1>(event_type=-1, time_range=-1, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "이번 주 승강장 구역 감지랑 선로 구역 감지 기록 보여 주세요", "output": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=승강장)<maum_end><maum_1>(event_type=3, time_range=5, review_status=-1, location=선로)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "어제 오래 머문 사람 기록이랑 어제 넘어짐 의심 기록 같이 줘", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "매점 앞 체류 알림하고 카페 앞 체류 알림 검토 전인 것만 알려 줘", "output": "<maum_1>(event_type=2, time_range=-1, review_status=1, location=매점 앞)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=1, location=카페 앞)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "오늘 구역 감지 기록이랑 이번 주 구역 감지 기록 둘 다 보여 주시겠어요", "output": "<maum_1>(event_type=3, time_range=2, review_status=-1, location=-1)<maum_end><maum_1>(event_type=3, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "지난 한 시간 사이에 체류 후보랑 낙상 후보 들어온 거 찾아줘", "output": "<maum_1>(event_type=2, time_range=4, review_status=-1, location=-1)<maum_end><maum_1>(event_type=1, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "조치 완료된 낙상 기록이랑 조치 완료된 구역 감지 기록 확인해 주세요", "output": "<maum_1>(event_type=1, time_range=-1, review_status=2, location=-1)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=2, location=-1)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "옥외 휴게소랑 자전거 보관소에서 어제 체류 후보 나왔는지 봐 줘", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=옥외 휴게소)<maum_end><maum_1>(event_type=2, time_range=3, review_status=-1, location=자전거 보관소)<maum_end>", "detail": "Parallel · 기록+기록"}
+{"query": "후문 지금 상황 알려 주고 오늘 후문 알림도 찾아줘", "output": "<maum_0>(location=후문, info=2)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=후문)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "주차장 입구 사람 몇 명인지 보고 어제 낙상 후보도 보여줘", "output": "<maum_0>(location=주차장 입구, info=1)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "오늘 낙상 후보 보여주고 지금 이층 복도 상황도 알려줘", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end><maum_0>(location=이층 복도, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "엘리베이터 앞 지금 어떤지 알려 주시고 이번 주 체류 후보도 찾아 주세요", "output": "<maum_0>(location=엘리베이터 앞, info=2)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "카메라 연결 상태 확인하고 검토 전 알림도 같이 보여 줘", "output": "<maum_0>(location=-1, info=3)<maum_end><maum_1>(event_type=-1, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "휴게실 지금 사람 몇 명 있는지랑 휴게실 오늘 체류 알림 알려줘", "output": "<maum_0>(location=휴게실, info=1)<maum_end><maum_1>(event_type=2, time_range=2, review_status=-1, location=휴게실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "하역장 지정 구역에 사람 있는지 보고 아까 뜬 구역 감지 기록도 보여줘", "output": "<maum_0>(location=하역장, info=4)<maum_end><maum_1>(event_type=3, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "최근 알림 찾아 주고 지금 로비 분위기도 알려 주세요", "output": "<maum_1>(event_type=-1, time_range=1, review_status=-1, location=-1)<maum_end><maum_0>(location=로비, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "면회실 상황 요약해주고 어제 면회실 낙상 기록도 있으면 보여 줘", "output": "<maum_0>(location=면회실, info=2)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=면회실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 화면에 사람 몇 명 있어 그리고 오늘 알림 몇 건이야", "output": "<maum_0>(location=-1, info=1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "옥상 카메라 연결 잘 되는지 보고 옥상 구역 감지 기록도 찾아줘", "output": "<maum_0>(location=옥상, info=3)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=-1, location=옥상)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "검토 전 낙상 후보 보여 주고 지금 대기실 사람 수도 알려 줘", "output": "<maum_1>(event_type=1, time_range=-1, review_status=1, location=-1)<maum_end><maum_0>(location=대기실, info=1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "재활실 지금 어때 그리고 지난 한 시간 알림도 보여주세요", "output": "<maum_0>(location=재활실, info=2)<maum_end><maum_1>(event_type=-1, time_range=4, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "삼층 병동 지금 상황이랑 삼층 병동 오늘 낙상 후보도 알려 주시겠어요", "output": "<maum_0>(location=삼층 병동, info=2)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=삼층 병동)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "서버실 구역 안에 지금 누가 있는지 보고 이번 주 서버실 구역 감지 기록도 알려줘", "output": "<maum_0>(location=서버실, info=4)<maum_end><maum_1>(event_type=3, time_range=5, review_status=-1, location=서버실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "어제 체류 후보 찾아 주시고 지금 정문 상황도 봐 주세요", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end><maum_0>(location=정문, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지하 일층 주차장 사람 몇 명인지 알려 주고 오늘 알림 전체도 찾아줘", "output": "<maum_0>(location=지하 일층 주차장, info=1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 상황 요약해주고 아까 들어온 낙상 알림도 보여 줘", "output": "<maum_0>(location=-1, info=2)<maum_end><maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "조치 완료된 알림 보여주고 지금 카메라 연결 상태도 알려줘", "output": "<maum_1>(event_type=-1, time_range=-1, review_status=2, location=-1)<maum_end><maum_0>(location=-1, info=3)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "흡연 구역 지금 어떤지랑 흡연 구역 이번 주 체류 기록 알고 싶어요", "output": "<maum_0>(location=흡연 구역, info=2)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=흡연 구역)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 구역 안에 사람 있는지 확인하고 오늘 구역 감지 기록도 찾아 주세요", "output": "<maum_0>(location=-1, info=4)<maum_end><maum_1>(event_type=3, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "강당에 지금 몇 명 있는지 그리고 어제 강당 알림도 보여 줄래", "output": "<maum_0>(location=강당, info=1)<maum_end><maum_1>(event_type=-1, time_range=3, review_status=-1, location=강당)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "이번 주 낙상 후보 몇 건인지 알려주고 지금 물리치료실 상황도 봐줘", "output": "<maum_1>(event_type=1, time_range=5, review_status=-1, location=-1)<maum_end><maum_0>(location=물리치료실, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "매표소 카메라 연결 상태 알려 주시고 매표소 최근 알림도 보여주세요", "output": "<maum_0>(location=매표소, info=3)<maum_end><maum_1>(event_type=-1, time_range=1, review_status=-1, location=매표소)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 계단 입구 사람 수 알려주고 오늘 계단 입구 낙상 후보도 찾아줘", "output": "<maum_0>(location=계단 입구, info=1)<maum_end><maum_1>(event_type=1, time_range=2, review_status=-1, location=계단 입구)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "자재 창고 구역에 지금 사람 있어 그리고 검토 전 구역 감지 기록 보여줘", "output": "<maum_0>(location=자재 창고, info=4)<maum_end><maum_1>(event_type=3, time_range=-1, review_status=1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "어제 알림 전부 찾아 주고 지금 후문 경비실 상황도 알려 줘", "output": "<maum_1>(event_type=-1, time_range=3, review_status=-1, location=-1)<maum_end><maum_0>(location=후문 경비실, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 접수처 상황 봐 주고 이번 주 체류 알림도 같이 찾아줘", "output": "<maum_0>(location=접수처, info=2)<maum_end><maum_1>(event_type=2, time_range=5, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "간호사실 앞 사람 몇 명인지 알려 주세요 그리고 오늘 간호사실 앞 알림도요", "output": "<maum_0>(location=간호사실 앞, info=1)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=간호사실 앞)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "방금 뜬 체류 알림 보여주고 지금 엘리베이터 홀 사람 몇 명인지도 알려줘", "output": "<maum_1>(event_type=2, time_range=1, review_status=-1, location=-1)<maum_end><maum_0>(location=엘리베이터 홀, info=1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "탈의실 구역 안에 사람 있는지 보고 지난 한 시간 탈의실 구역 감지 기록도 봐 줘", "output": "<maum_0>(location=탈의실, info=4)<maum_end><maum_1>(event_type=3, time_range=4, review_status=-1, location=탈의실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "로비 카메라 연결 끊긴 거 아닌지 보고 로비 오늘 알림도 확인해 주세요", "output": "<maum_0>(location=로비, info=3)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=로비)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "오늘 조치 안 된 알림 몇 건인지 알려 주고 지금 화면 상황도 요약해 줘", "output": "<maum_1>(event_type=-1, time_range=2, review_status=1, location=-1)<maum_end><maum_0>(location=-1, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 셔틀 승차장 사람 몇 명인지 알려 주시고 어제 체류 후보도 보여주세요", "output": "<maum_0>(location=셔틀 승차장, info=1)<maum_end><maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "카페 상황 알려줘 그리고 카페 이번 주 낙상 후보도 찾아봐", "output": "<maum_0>(location=카페, info=2)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=카페)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "이번 주 구역 감지 기록 보여 주고 지금 변전실 구역 안에 사람 있는지도 알려 줘", "output": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=-1)<maum_end><maum_0>(location=변전실, info=4)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "어린이집 입구 지금 어떤지 보고 오늘 어린이집 입구 알림 있는지도 봐줘", "output": "<maum_0>(location=어린이집 입구, info=2)<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=어린이집 입구)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 사람 몇 명 잡히는지랑 최근 낙상 후보 알려 주세요", "output": "<maum_0>(location=-1, info=1)<maum_end><maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "어제 낙상 기록 찾아 주시고 지금 세탁실 상황도 알려 주실래요", "output": "<maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end><maum_0>(location=세탁실, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "주차장 출구 카메라 신호 잘 들어오는지 확인하고 주차장 출구 알림도 찾아 줘", "output": "<maum_0>(location=주차장 출구, info=3)<maum_end><maum_1>(event_type=-1, time_range=-1, review_status=-1, location=주차장 출구)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 조리실 구역에 사람 들어가 있는지랑 오늘 조리실 구역 감지 기록 보여줘", "output": "<maum_0>(location=조리실, info=4)<maum_end><maum_1>(event_type=3, time_range=2, review_status=-1, location=조리실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "검토 전 체류 후보 보여주고 지금 중앙 정원 사람 몇 명인지도 알려 주세요", "output": "<maum_1>(event_type=2, time_range=-1, review_status=1, location=-1)<maum_end><maum_0>(location=중앙 정원, info=1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "교무실 앞 지금 상황이랑 교무실 앞 어제 알림 같이 봐 줄래요", "output": "<maum_0>(location=교무실 앞, info=2)<maum_end><maum_1>(event_type=-1, time_range=3, review_status=-1, location=교무실 앞)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지난 한 시간 알림 확인하고 지금 정문 사람 수도 세 줘", "output": "<maum_1>(event_type=-1, time_range=4, review_status=-1, location=-1)<maum_end><maum_0>(location=정문, info=1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "편의점 앞 지금 몇 명 있는지 보고 편의점 앞 체류 알림도 찾아줘", "output": "<maum_0>(location=편의점 앞, info=1)<maum_end><maum_1>(event_type=2, time_range=-1, review_status=-1, location=편의점 앞)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 테라스 상황 알려 주고 이번 주 테라스 낙상 후보 있었는지도 알려 줘", "output": "<maum_0>(location=테라스, info=2)<maum_end><maum_1>(event_type=1, time_range=5, review_status=-1, location=테라스)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "이번 주 조치 완료 알림 보여주고 지금 칠번 카메라 연결 상태도 봐줘", "output": "<maum_1>(event_type=-1, time_range=5, review_status=2, location=-1)<maum_end><maum_0>(location=칠번 카메라, info=3)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "냉동 창고 구역 안에 사람 있는지 확인해 주시고 어제 구역 감지 기록도 보여 주세요", "output": "<maum_0>(location=냉동 창고, info=4)<maum_end><maum_1>(event_type=3, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "지금 열람실 사람 몇 명인지랑 오늘 열람실 체류 후보 알려줘", "output": "<maum_0>(location=열람실, info=1)<maum_end><maum_1>(event_type=2, time_range=2, review_status=-1, location=열람실)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "아까 뜬 알림 다시 찾아 주고 지금 보안 검색대 상황도 알려 주세요", "output": "<maum_1>(event_type=-1, time_range=1, review_status=-1, location=-1)<maum_end><maum_0>(location=보안 검색대, info=2)<maum_end>", "detail": "Parallel · 실시간+기록"}
+{"query": "가장 최근 알림 장면 열어주고 왜 떴는지도 설명해 줘", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이 기록 근거 장면 보여줘 그리고 판단 이유도 알려줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 기록 왜 잡혔는지 알려 주고 장면도 열어 줘", "output": "<maum_3>(event_ref=3)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 알림 전후 장면이랑 판단 근거 같이 보여 주세요", "output": "<maum_2>(event_ref=4)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 기록 앞뒤 영상 보여주고 어떤 규칙으로 분류됐는지도 알려줘", "output": "<maum_2>(event_ref=5)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "선택한 기록 왜 낙상 후보로 나왔는지 설명해주시고 해당 장면도 띄워 주세요", "output": "<maum_3>(event_ref=1)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "방금 들어온 알림 판단 근거 읽어 주고 근거 화면도 열어줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이거 장면 열어 주고 왜 떴는지도 알려 줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "제일 최근 기록 근거 장면하고 분류 이유 둘 다 알려 주실래요", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "목록 첫 번째 거 전후 장면 열고 판단 근거도 알려줘", "output": "<maum_2>(event_ref=3)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 기록은 왜 체류 후보야 장면도 같이 보여줘", "output": "<maum_3>(event_ref=4)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 알림 어떤 신호 보고 판단했는지 알려 주시고 그 장면도 열어 주세요", "output": "<maum_3>(event_ref=5)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "지금 보고 있는 기록 장면이랑 이유 같이 보여줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "가장 최근 기록 왜 잡혔는지 궁금한데 장면도 보고 싶어요", "output": "<maum_3>(event_ref=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 알림 근거 영상 띄워 주고 어떤 규칙인지도 말해 줘", "output": "<maum_2>(event_ref=3)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 거 판단 이유 설명해 주고 근거 장면 열어줘", "output": "<maum_3>(event_ref=4)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 기록 장면 열어 볼 수 있을까요 판단 근거도 같이요", "output": "<maum_2>(event_ref=5)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이 알림 왜 떴는지 설명하고 전후 장면도 보여줄래", "output": "<maum_3>(event_ref=1)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "최근에 뜬 알림 근거 장면 보여주고 판단 근거도 읽어줘", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 기록 분류 이유 알려 주시겠어요 그리고 장면도 열어 주세요", "output": "<maum_3>(event_ref=3)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 기록 직전 자세 장면 열어 주고 왜 낙상 후보인지도 알려 줘", "output": "<maum_2>(event_ref=4)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 거 왜 잡혔어 장면도 보여주세요", "output": "<maum_3>(event_ref=5)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "그 기록 근거 화면 열고 판단 이유도 같이 알려 주세요", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "방금 뜬 알림 왜 떴는지 알려 주고 장면도 보여 줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 거 발생 시점 장면 보여주고 근거 설명도 해줘", "output": "<maum_2>(event_ref=3)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 알림 판단 근거 알려 주시고 전후 영상도 보여 주세요", "output": "<maum_3>(event_ref=4)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 기록 근거 장면이랑 관찰 신호 같이 알려줘", "output": "<maum_2>(event_ref=5)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "선택한 알림 장면 띄워 주고 어떤 규칙에 걸렸는지 알려 줘", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "가장 최근 기록 판단 근거 설명해 주시고 장면도 열어 주시겠어요", "output": "<maum_3>(event_ref=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "목록 첫 번째 알림 왜 떴는지랑 장면 둘 다 보여줘", "output": "<maum_3>(event_ref=3)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 거 장면 보고 싶고 왜 분류됐는지도 알고 싶어", "output": "<maum_2>(event_ref=4)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 알림 판단 이유 먼저 알려 주고 그다음에 장면 열어줘", "output": "<maum_3>(event_ref=5)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이 기록 앞뒤 장면 보여 주시고 왜 후보로 잡혔는지 설명 부탁드려요", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "제일 최근 알림 어떤 규칙으로 판단했는지랑 근거 영상 같이 보여줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 기록 근거 장면 열어 줄래 왜 떴는지도", "output": "<maum_2>(event_ref=3)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 기록 왜 떴는지 알려 주실 수 있나요 장면도 함께요", "output": "<maum_3>(event_ref=4)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 거 근거 화면 띄우고 이유도 읽어 줘", "output": "<maum_2>(event_ref=5)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "지금 선택한 거 왜 잡혔는지 알려주고 장면도 열어줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "가장 최근에 들어온 기록 장면하고 판단 근거 확인하고 싶어요", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 알림 판단 근거랑 전후 장면 같이 보여주세요", "output": "<maum_3>(event_ref=3)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 거 장면 열어 보고 판단 근거도 알려 줘", "output": "<maum_2>(event_ref=4)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 기록은 왜 구역 감지로 나왔는지 설명하고 장면도 보여줘", "output": "<maum_3>(event_ref=5)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이 기록 자세 바뀌는 장면 보여 주고 어떤 신호로 판단했는지도 알려 주세요", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "방금 들어온 기록 근거 장면 보면서 판단 이유도 들을 수 있을까요", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "첫 번째 기록 왜 떴는지 설명하고 근거 영상도 틀어 줘", "output": "<maum_3>(event_ref=3)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "두 번째 알림 근거 장면 열고 분류 이유도 같이 읽어줘", "output": "<maum_2>(event_ref=4)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "세 번째 알림 장면 보여주시고 왜 떴는지도 알려 주세요", "output": "<maum_2>(event_ref=5)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "그 알림 판단 근거 설명해 주고 근거 장면 띄워 줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_2>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "제일 최근 거 장면 열고 왜 떴는지 같이 말해 줘", "output": "<maum_2>(event_ref=2)<maum_end><maum_3>(event_ref=2)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "이 기록 근거 장면 열어 보고 판단 근거 설명도 들어 보자", "output": "<maum_2>(event_ref=1)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 장면+근거"}
+{"query": "오늘 낙상 후보 찾아주고 첫 번째 기록 장면도 열어 줘", "output": "<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end><maum_2>(event_ref=3)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "어제 체류 후보 보여주고 첫 번째 거 왜 떴는지도 알려줘", "output": "<maum_1>(event_type=2, time_range=3, review_status=-1, location=-1)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "지금 로비 상황 알려 주고 가장 최근 알림 장면도 열어 주세요", "output": "<maum_0>(location=로비, info=2)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "가장 최근 기록 왜 떴는지 알려 주고 지금 후문 사람 수도 알려 줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_0>(location=후문, info=1)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "첫 번째 기록이랑 두 번째 기록 장면 둘 다 열어줘", "output": "<maum_2>(event_ref=3)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "첫 번째 알림하고 두 번째 알림 왜 떴는지 각각 설명해 주세요", "output": "<maum_3>(event_ref=3)<maum_end><maum_3>(event_ref=4)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "사용법 알려 주고 지금 상황도 요약해줘", "output": "<maum_4>()<maum_end><maum_0>(location=-1, info=2)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "뭘 물어볼 수 있는지 알려 주시고 오늘 알림도 찾아 주세요", "output": "<maum_4>()<maum_end><maum_1>(event_type=-1, time_range=2, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "검토 전 알림 보여주고 두 번째 거 장면 열어주세요", "output": "<maum_1>(event_type=-1, time_range=-1, review_status=1, location=-1)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "이번 주 구역 감지 기록 찾아보고 세 번째 기록 판단 이유도 알려 줘", "output": "<maum_1>(event_type=3, time_range=5, review_status=-1, location=-1)<maum_end><maum_3>(event_ref=5)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "두 번째 기록 장면 보여 주고 세 번째 기록 장면도 보여 주세요", "output": "<maum_2>(event_ref=4)<maum_end><maum_2>(event_ref=5)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "가장 최근 알림하고 이 기록 판단 근거 비교해서 알려줘", "output": "<maum_3>(event_ref=2)<maum_end><maum_3>(event_ref=1)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "이 기록 장면 열어주고 지금 엘리베이터 앞 상황도 알려 줄래", "output": "<maum_2>(event_ref=1)<maum_end><maum_0>(location=엘리베이터 앞, info=2)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "말로 뭘 할 수 있는지 설명해 주고 카메라 연결 상태도 봐줘", "output": "<maum_4>()<maum_end><maum_0>(location=-1, info=3)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "지금 출하장 구역에 사람 있는지 보고 가장 최근 기록 장면 보여 줘", "output": "<maum_0>(location=출하장, info=4)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "방금 들어온 낙상 후보 찾아 주시고 그중 첫 번째 왜 떴는지 알려 주세요", "output": "<maum_1>(event_type=1, time_range=1, review_status=-1, location=-1)<maum_end><maum_3>(event_ref=3)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "세 번째 알림 근거 설명해주고 어제 낙상 후보도 찾아 줘", "output": "<maum_3>(event_ref=5)<maum_end><maum_1>(event_type=1, time_range=3, review_status=-1, location=-1)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "첫 번째 기록 장면 열고 사용 안내도 보여주시겠어요", "output": "<maum_2>(event_ref=3)<maum_end><maum_4>()<maum_end>", "detail": "Parallel · 기타"}
+{"query": "오늘 장기 체류 후보 보여 주시고 가장 최근 건 장면도 열어 주시겠어요", "output": "<maum_1>(event_type=2, time_range=2, review_status=-1, location=-1)<maum_end><maum_2>(event_ref=2)<maum_end>", "detail": "Parallel · 기타"}
+{"query": "이 기록 왜 떴는지 알려 주고 두 번째 기록 장면도 열어줘", "output": "<maum_3>(event_ref=1)<maum_end><maum_2>(event_ref=4)<maum_end>", "detail": "Parallel · 기타"}

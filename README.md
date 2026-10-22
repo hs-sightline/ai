@@ -1,6 +1,7 @@
 # Sightline AI
 
-> 기존 `Seongwon20/sightline`의 `aa29495` 상태에서 서비스를 분리했습니다.
+> 기존 `Seongwon20/sightline`에서 AI 영역을 분리했으며, 원본의 AI 변경 사항을
+> 이 저장소에 이어서 반영합니다.
 
 Sightline의 영상·자세·음성 추론을 실행하는 내부 AI 서비스입니다. 기본 포트는
 `8770`이며, 모바일 앱은 이 서비스에 직접 접속하지 않고 `sightline-api`를 통해
@@ -14,6 +15,7 @@ Sightline의 영상·자세·음성 추론을 실행하는 내부 AI 서비스�
 - SmolVLM2 장면 설명
 - Whisper 음성 인식
 - 영한 번역 및 로컬 음성 출력
+- 한국어 음성 명령을 기능 호출로 변환하는 Llama 3.2 LoRA 학습·평가 자산
 - 기존 실시간 관제 API
 
 현재 첫 분리 단계에서는 기존 기록·카메라 호환 API도 함께 유지합니다. 다음 단계에서
@@ -42,7 +44,9 @@ python scripts/download_model.py
 python scripts/download_translation.py
 ```
 
-모델과 샘플 영상은 대용량이므로 저장소에 커밋하지 않습니다.
+기본 모델과 샘플 영상은 대용량이므로 저장소에 커밋하지 않습니다. `llm/adapter/`의
+LoRA 어댑터만 재현 가능한 학습 결과로 포함합니다. 자세한 내용은
+[`llm/README.md`](llm/README.md)를 참고하세요.
 
 ## 테스트
 

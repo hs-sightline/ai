@@ -1,0 +1,27 @@
+{
+  "backend": "tokenizers",
+  "bos_token": "<|begin_of_text|>",
+  "clean_up_tokenization_spaces": true,
+  "eos_token": "<|eot_id|>",
+  "extra_special_tokens": [
+    "<maum_0>",
+    "<maum_1>",
+    "<maum_2>",
+    "<maum_3>",
+    "<maum_4>",
+    "<maum_5>",
+    "<maum_6>",
+    "<maum_end>"
+  ],
+  "is_local": true,
+  "local_files_only": false,
+  "model_input_names": [
+    "input_ids",
+    "attention_mask"
+  ],
+  "model_max_length": 131072,
+  "pad_token": "<|finetune_right_pad_id|>",
+  "padding_side": "left",
+  "tokenizer_class": "TokenizersBackend",
+  "unk_token": null
+}

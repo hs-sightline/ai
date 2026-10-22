@@ -1,0 +1,154 @@
+{
+ "model": "adapter",
+ "system_prompt": "",
+ "sets": {
+  "eval": {
+   "n": 464,
+   "exact_match": 96.6,
+   "function_acc": 97.6,
+   "arg_acc": 97.1,
+   "format_ok": 100.0,
+   "sec_per_query": 0.05,
+   "per_function": {
+    "<maum_0>": {
+     "n": 52,
+     "exact_match": 98.1,
+     "function_acc": 100.0,
+     "arg_acc": 99.0
+    },
+    "<maum_1>": {
+     "n": 84,
+     "exact_match": 96.4,
+     "function_acc": 98.8,
+     "arg_acc": 98.2
+    },
+    "<maum_2>": {
+     "n": 59,
+     "exact_match": 96.6,
+     "function_acc": 98.3,
+     "arg_acc": 96.6
+    },
+    "<maum_3>": {
+     "n": 59,
+     "exact_match": 100.0,
+     "function_acc": 100.0,
+     "arg_acc": 100.0
+    },
+    "<maum_4>": {
+     "n": 54,
+     "exact_match": 96.3,
+     "function_acc": 96.3,
+     "arg_acc": null
+    },
+    "<maum_5>": {
+     "n": 64,
+     "exact_match": 93.8,
+     "function_acc": 93.8,
+     "arg_acc": 93.8
+    },
+    "<maum_6>": {
+     "n": 58,
+     "exact_match": 98.3,
+     "function_acc": 98.3,
+     "arg_acc": 98.3
+    },
+    "Parallel": {
+     "n": 34,
+     "exact_match": 91.2,
+     "function_acc": 94.1,
+     "arg_acc": 93.3
+    }
+   },
+   "confusion": {
+    "<maum_1>-><maum_0>": 1,
+    "<maum_2>->Parallel": 1,
+    "<maum_4>-><maum_0>": 1,
+    "<maum_4>-><maum_3>": 1,
+    "<maum_5>-><maum_0>": 2,
+    "<maum_5>-><maum_6>": 2,
+    "<maum_6>-><maum_5>": 1,
+    "Parallel-><maum_1>": 1,
+    "Parallel-><maum_2>": 1
+   }
+  },
+  "boundary": {
+   "n": 62,
+   "exact_match": 90.3,
+   "function_acc": 96.8,
+   "arg_acc": 94.3,
+   "format_ok": 100.0,
+   "sec_per_query": 0.05,
+   "per_function": {
+    "<maum_0>": {
+     "n": 8,
+     "exact_match": 62.5,
+     "function_acc": 87.5,
+     "arg_acc": 75.0
+    },
+    "<maum_1>": {
+     "n": 17,
+     "exact_match": 100.0,
+     "function_acc": 100.0,
+     "arg_acc": 100.0
+    },
+    "<maum_2>": {
+     "n": 6,
+     "exact_match": 100.0,
+     "function_acc": 100.0,
+     "arg_acc": 100.0
+    },
+    "<maum_3>": {
+     "n": 7,
+     "exact_match": 85.7,
+     "function_acc": 100.0,
+     "arg_acc": 85.7
+    },
+    "<maum_4>": {
+     "n": 3,
+     "exact_match": 100.0,
+     "function_acc": 100.0,
+     "arg_acc": null
+    },
+    "<maum_5>": {
+     "n": 17,
+     "exact_match": 88.2,
+     "function_acc": 94.1,
+     "arg_acc": 88.2
+    },
+    "<maum_6>": {
+     "n": 4,
+     "exact_match": 100.0,
+     "function_acc": 100.0,
+     "arg_acc": 100.0
+    }
+   },
+   "confusion": {
+    "<maum_0>-><maum_5>": 1,
+    "<maum_5>->Parallel": 1
+   }
+  },
+  "eval_new_location": {
+   "n": 90,
+   "exact_match": 93.3,
+   "function_acc": 100.0,
+   "arg_acc": 97.9,
+   "format_ok": 100.0,
+   "sec_per_query": 0.06,
+   "per_function": {
+    "<maum_0>": {
+     "n": 40,
+     "exact_match": 90.0,
+     "function_acc": 100.0,
+     "arg_acc": 95.0
+    },
+    "<maum_1>": {
+     "n": 50,
+     "exact_match": 96.0,
+     "function_acc": 100.0,
+     "arg_acc": 99.0
+    }
+   },
+   "confusion": {}
+  }
+ }
+}

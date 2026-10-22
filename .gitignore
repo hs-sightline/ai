@@ -30,3 +30,7 @@ mobile/android/app/.cxx/
 mobile/android/app/build/
 mobile/android/build/
 mobile/android/local.properties
+
+# LLM training outputs recreated locally
+llm/colab_result/
+llm/train_stdout.log
