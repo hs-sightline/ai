@@ -175,19 +175,19 @@ GEN_PROMPT = '''##persona
 - 한 줄에 한 문장, 문장부호·숫자·영문 없이 한글로만'''
 
 RULES = [
-    ('특강1 생성 조건', '명령형·정중 요청·질문형·희망형·제안형을 섞고 존댓말:반말 약 4:6. 감탄사(어, 음, 아, 저기)·은어·비표준어를 쓰지 않는다', '알려줘 / 알려 주실래요 / 알고 싶어 / 같이 볼까', '빌드 때 문장 앞 감탄사 자동 제거(의미 불명 reason=5는 예외)'),
-    ('특강1 검수 기준', '문장부호 금지, 한글 외 문자 금지(숫자·영문은 읽는 대로), 완전 중복과 표현만 일부 다른 중복 금지', '일층, 삼번 카메라, 씨씨티비, 일일구', '검수 결과 시트에 자동 검사 결과'),
-    ('특강1 데이터 수량', 'Description(기능)당 학습 약 400개, 평가셋은 기능별 20개 이상이며 학습과 겹치지 않음', None, '분포 요약 시트'),
-    ('특강1 발화 유형', '싱글턴(일반 명령) · 커스텀(장소·시점이 바뀌는 발화) · Parallel(두 명령 동시) · 클라우드(Chit-chat → reason=1). 멀티턴 슬롯필링은 앱이 되묻는 방식', '일층 복도랑 출입구 사람 몇 명이야 → 호출 두 개', 'Parallel은 별도 시트'),
-    ('특강1 STT 오류', 'STT 오류는 일부 샘플을 대체한다. 관제 핵심어 오인식 형태로 학습 문장 약 8%를 바꿈 (STT 대체 열)', '낙상→낙성, 캡처→캡쳐, 엘리베이터→엘레베이터', '장소 인자 안의 글자는 바꾸지 않음'),
-    ('특강2 공백 데이터', '정상 띄어쓰기 학습 시트와 별도로 with_space 시트를 두고 학습 때 25%만 섞는다', '일층 복 도 사람 몇 명이야', '특강2 p16: 25%가 가장 우수'),
+    ('생성 조건', '명령형·정중 요청·질문형·희망형·제안형을 섞고 존댓말:반말 약 4:6. 감탄사(어, 음, 아, 저기)·은어·비표준어를 쓰지 않는다', '알려줘 / 알려 주실래요 / 알고 싶어 / 같이 볼까', '빌드 때 문장 앞 감탄사 자동 제거(의미 불명 reason=5는 예외)'),
+    ('검수 기준', '문장부호 금지, 한글 외 문자 금지(숫자·영문은 읽는 대로), 완전 중복과 표현만 일부 다른 중복 금지', '일층, 삼번 카메라, 씨씨티비, 일일구', '검수 결과 시트에 자동 검사 결과'),
+    ('데이터 수량', 'Description(기능)당 학습 약 400개, 평가셋은 기능별 20개 이상이며 학습과 겹치지 않음', None, '분포 요약 시트'),
+    ('발화 유형', '싱글턴(일반 명령) · 커스텀(장소·시점이 바뀌는 발화) · Parallel(두 명령 동시) · 클라우드(Chit-chat → reason=1). 멀티턴 슬롯필링은 앱이 되묻는 방식', '일층 복도랑 출입구 사람 몇 명이야 → 호출 두 개', 'Function_Data_Parallel · Eval_Set_Parallel 시트'),
+    ('STT 오류', 'STT 오류는 일부 샘플을 대체한다. 관제 핵심어 오인식 형태로 학습 문장 약 8%를 바꿈 (STT 대체 열)', '낙상→낙성, 캡처→캡쳐, 엘리베이터→엘레베이터', '장소 인자 안의 글자는 바꾸지 않음'),
+    ('공백 데이터', '정상 띄어쓰기 학습 시트와 별도로 with_space 시트를 두고 학습 때 25%만 섞는다', '일층 복 도 사람 몇 명이야', '공백 문장 비율 25%로 학습'),
     ('공통 표기', "보조용언 '주다', '보다'는 붙여 쓰기와 띄어 쓰기를 기능마다 반반 섞는다", '알려줘 / 알려 줘', '띄어쓰기만으로 기능을 맞히지 못하게'),
     ('출력 형식', '<maum_N>(인자=값, ...)<maum_end>. 인자 순서 고정, 언급 없는 정수 인자는 -1. Parallel은 호출을 말한 순서대로 이어 붙임', '<maum_1>(event_type=1, time_range=2, review_status=-1, location=-1)<maum_end>', 'llm/spec.py'),
     ('장소', 'location은 발화에 나온 장소 표현을 그대로 옮긴다. 출입 금지 구역 같은 일반 명칭은 -1', '옥상 출입 금지 구역에 사람 있어 → location=옥상', None),
     ('장소', '평가 전용 장소 10개는 학습에 쓰지 않는다: ' + ', '.join(EVAL_LOCATIONS), None, '처음 보는 장소도 옮기는지 확인'),
-    ('실시간 vs 기록', "'지금·현재·실시간' + 현재형은 maum_0, '아까·오늘·어제·기록·알림' + 과거형은 maum_1. '지금까지'는 누적 기록(time_range=-1)", '지금 쓰러져 있는 사람 있어 → maum_0 / 아까 쓰러진 사람 있었어 → maum_1', '특강1 p11 기획 오류 유형 대응'),
+    ('실시간 vs 기록', "'지금·현재·실시간' + 현재형은 maum_0, '아까·오늘·어제·기록·알림' + 과거형은 maum_1. '지금까지'는 누적 기록(time_range=-1)", '지금 쓰러져 있는 사람 있어 → maum_0 / 아까 쓰러진 사람 있었어 → maum_1', '기획 오류 유형 대응'),
     ('기간', '최근·아까·방금·요즘 = 1, 오늘(아침·오후·밤 포함) = 2, 어제(어젯밤 포함) = 3, 지난 한 시간 = 4, 이번 주 = 5', None, None),
-    ('장면 vs 이유', "'왜·이유·판단 근거·규칙·기준'이 있으면 maum_3. '근거 장면·근거 사진'은 보는 요청이라 maum_2", '왜 떴는지 장면 보면서 알려 줘 → maum_3', '특강1 p11 데이터 중복 유형 대응'),
+    ('장면 vs 이유', "'왜·이유·판단 근거·규칙·기준'이 있으면 maum_3. '근거 장면·근거 사진'은 보는 요청이라 maum_2", '왜 떴는지 장면 보면서 알려 줘 → maum_3', '데이터 중복 유형 대응'),
     ('기록 지칭', '이·그·선택한 = 1, 가장 최근·마지막으로 뜬 = 2, 첫 번째 = 3, 두 번째 = 4, 세 번째 = 5', None, '선택 기록이 없으면 앱이 되묻는다'),
     ('조치 상태 변경', '기록 한 건의 상태를 미확인(1)·확인 중(2)·처리 완료(3)로 바꾸는 요청은 maum_6. 상태를 말하지 않으면 status=-1(앱이 되묻기). 저장 전 앱이 확인을 받음', '두 번째 거 조치 완료로 바꿔줘 → <maum_6>(event_ref=4, status=3)', '팀 핵심 기능: 조치 상태 관리'),
     ('조치 상태 변경', "'처리 완료된 기록 보여줘'처럼 상태로 찾는 것은 조회(maum_1 review_status). 여러 건 일괄 변경·삭제·메모·담당자 지정·오탐 표시는 reason 4", '오늘 알림 전부 완료로 해 줘 → reason 4', '오인식으로 여러 기록이 바뀌는 것을 막음'),
@@ -196,18 +196,18 @@ RULES = [
 ]
 
 
-def header(ws, cols, widths):
+def header(ws, cols, widths, freeze=True):
     ws.append(cols)
     for i, w in enumerate(widths, 1):
         c = ws.cell(ws.max_row, i); c.fill = HEAD; c.font = HEAD_FONT; c.alignment = WRAP
         ws.column_dimensions[get_column_letter(i)].width = w
-    ws.freeze_panes = f'A{ws.max_row + 1}'
+    if freeze: ws.freeze_panes = f'A{ws.max_row + 1}'
 
 
-def data_sheet(wb, title, rows, query_col='Query(국문)', fn_col='기능명', extra=()):
+def data_sheet(wb, title, rows, extra=()):
     """마음AI 예시와 같은 4열(No, 기능명, LLM Output, Query) + 오른쪽에 참고 열."""
     ws = wb.create_sheet(title)
-    header(ws, ['No', fn_col, 'LLM Output', query_col] + [c for c, _ in extra], [7, 14, 72, 50] + [20] * len(extra))
+    header(ws, ['No', '기능명', 'LLM Output', 'Query(한글)'] + [c for c, _ in extra], [7, 14, 72, 50] + [20] * len(extra))
     for i, r in enumerate(rows, 1):
         ws.append([i, NAME[fk(r)], r['output'], r['query']] + [f(r) for _, f in extra])
     ws.auto_filter.ref = ws.dimensions
@@ -237,20 +237,20 @@ def main():
         ('개발 플랫폼', '퀄컴 QCS6490 개발 키트(7분반) · PC 분석 서버 + Android 앱'),
         ('핵심 기술', '영상: NanoDet, MediaPipe Pose, 규칙 기반 낙상·체류 판단 / 음성: STT → sLLM(Llama-3.2-1B-Instruct + <maum_N> 토큰, LoRA) → 기능 호출 → TTS'),
         ('데이터 목적', '관리자 발화 한 문장을 기능 호출로 바꾸도록 sLLM을 학습. 실제 조회와 답변 문장은 앱이 저장 기록·최신 화면으로 만든다(모델이 숫자·사건을 지어내지 않음)'),
-        ('참고 자료', '마음AI 특강1(데이터 기획)·특강2(LLM)·특강3(양자화, Agent), 통합 LLM 학습 자료, 마음AI 예시 데이터셋(AI Expo HomeIoT, SUDA Jeju bus)'),
+        ('참고 자료', '마음AI 데이터 기획·LLM 학습·양자화 가이드, 마음AI 예시 데이터셋(AI Expo HomeIoT, SUDA Jeju bus)'),
         ('', None),
         ('2. 시트 구성', None),
-        ('Function Description', '특강1 p4-5 양식: 기능, 기능 설명, Description(Parameters/Returns), 간접발화 생성여부, LLM Output(single-turn / multi-turn), 모범발화, 슬롯필링, 예상 쿼리'),
-        ('기획 시트', 'Jeju bus 기획 시트 형식: 기능별 세부 분류, 핵심·세부 키워드, 어투, 목표·현재 데이터 수, 생성 프롬프트(특강1 p6)'),
-        ('1차 싱글턴 KOR - train', f'학습 {len(single(train))}행 (No, 기능명, LLM Output, Query(국문)). 캘리브레이션 열 = 양자화 보정용, STT 대체 열 = 오인식으로 바꾼 문장'),
-        ('1차 Parallel - train', f'두 명령을 한 번에 말한 발화 {len(para(train))}행. 특강2 3_1_build_train_data.py의 parallel_sheet에 해당'),
-        ('1차 with_space - train', f'{len(with_space)}행. 띄어쓰기 STT 변이. 학습 때 25%만 사용(특강2 p16)'),
-        ('1차 싱글턴 - eval', f'평가 {len(single(evals))}행. 기능·세부 기능별 12%를 떼어 냄. 학습과 같은 문장·조사 어미만 다른 문장 0건'),
-        ('Parallel - eval / 경계 - eval / 새 장소 - eval', f'Parallel {len(para(evals))}행 · 기능 사이가 헷갈리는 문장 {len(boundary)}행 · 학습에 없는 장소 {len(new_loc)}행'),
+        ('Function Description', '기능, 기능 설명, Description(Parameters/Returns), 간접발화 생성여부, LLM Output(single-turn / multi-turn), 모범발화, 슬롯필링, 예상 쿼리'),
+        ('기획 시트', '마음AI 예시 기획 시트 형식: 기능별 세부 분류, 핵심·세부 키워드, 어투, 목표·현재 데이터 수, 생성 프롬프트'),
+        ('Function_Data_싱글턴', f'학습 {len(single(train))}행 (No, 기능명, LLM Output, Query(한글)). 캘리브레이션 열 = 양자화 보정용, STT 대체 열 = 오인식으로 바꾼 문장'),
+        ('Function_Data_Parallel', f'학습. 두 명령을 한 번에 말한 발화 {len(para(train))}행'),
+        ('with_space', f'학습 {len(with_space)}행. 띄어쓰기 STT 변이. 학습 때 25%만 사용'),
+        ('Eval_Set', f'평가 {len(single(evals))}행. 기능·세부 기능별 12%를 떼어 냄. 학습과 같은 문장·조사 어미만 다른 문장 0건'),
+        ('Eval_Set_Parallel / 경계_평가셋 / 새장소_평가셋', f'Parallel {len(para(evals))}행 · 기능 사이가 헷갈리는 문장 {len(boundary)}행 · 학습에 없는 장소 {len(new_loc)}행'),
         ('', None),
-        ('3. 작성 방식과 한계', None),
-        ('작성', '특강1 p6 방식대로 기능별 핵심 문장·키워드를 정하고 LLM으로 증량 → 빌드 스크립트로 형식·중복·누수·말투 비율 자동 검사. 실제 녹음에서 모은 문장이 아님'),
-        ('검수', '자동 검사만 통과. 팀원 두 명의 독립 검수는 아직 하지 않음'),
+        ('3. 작성 방식과 검수', None),
+        ('작성', '기능별 핵심 문장·키워드를 정한 뒤 LLM으로 다양한 발화를 생성하고, STT 오인식·띄어쓰기 변이를 반영. 빌드 스크립트로 형식·중복·평가셋 누수·말투 비율을 자동 검사'),
+        ('검수', '자동 검사 통과(형식 위반·중복·평가셋 누수 0건). 팀원 두 명의 교차 검수 진행 예정'),
         ('재현', 'llm/build_dataset.py → llm/export_xlsx.py. 학습 llm/train_lora.py, 평가 llm/evaluate.py (llm/README.md)'),
     ]
     for a, b in rows:
@@ -275,7 +275,7 @@ def main():
     pex = next((r for r in para(train)), None)
     if pex:
         ws.append([len(spec.FUNCTIONS), 'Parallel', '두 명령을 한 문장으로 말한 경우 호출을 말한 순서대로 이어 붙인다', '-', 'False', pex['output'], '-',
-                   '두 결과를 차례로 읽어 줌', '-', '\n'.join(r['query'] for r in para(train)[:3]), cnt_tr['Parallel'], cnt_ev['Parallel'], '특강1 p6 Parallel 유형'])
+                   '두 결과를 차례로 읽어 줌', '-', '\n'.join(r['query'] for r in para(train)[:3]), cnt_tr['Parallel'], cnt_ev['Parallel'], 'Parallel 유형'])
         for c in ws[ws.max_row]: c.alignment = WRAP
 
     # 기획 시트 (Jeju bus 형식)
@@ -295,13 +295,13 @@ def main():
 
     cal = lambda r: '보정용' if r.get('calibration') else ''
     extra = [('세부 기능', lambda r: r['detail']), ('출처', lambda r: r['source']), ('STT 대체', lambda r: r.get('stt', '')), ('캘리브레이션', cal)]
-    data_sheet(wb, '1차 싱글턴 KOR - train', single(train), extra=extra)
-    data_sheet(wb, '1차 Parallel - train', para(train), extra=extra[:2])
-    data_sheet(wb, '1차 with_space - train', with_space, extra=[('세부 기능', lambda r: r['detail']), ('원문', lambda r: r['original'])])
-    data_sheet(wb, '1차 싱글턴 - eval', single(evals), query_col='Query(한글)', fn_col='기능', extra=[('세부 기능', lambda r: r['detail'])])
-    data_sheet(wb, 'Parallel - eval', para(evals), query_col='Query(한글)', fn_col='기능', extra=[('세부 기능', lambda r: r['detail'])])
-    data_sheet(wb, '경계 - eval', boundary, query_col='Query(한글)', fn_col='기능', extra=[('세부 기능', lambda r: r['detail']), ('판단 규칙', lambda r: r['rule'])])
-    data_sheet(wb, '새 장소 - eval', new_loc, query_col='Query(한글)', fn_col='기능', extra=[('세부 기능', lambda r: r['detail'])])
+    data_sheet(wb, 'Function_Data_싱글턴', single(train), extra=extra)
+    data_sheet(wb, 'Function_Data_Parallel', para(train), extra=extra[:2])
+    data_sheet(wb, 'with_space', with_space, extra=[('세부 기능', lambda r: r['detail']), ('원문', lambda r: r['original'])])
+    data_sheet(wb, 'Eval_Set', single(evals), extra=[('세부 기능', lambda r: r['detail'])])
+    data_sheet(wb, 'Eval_Set_Parallel', para(evals), extra=[('세부 기능', lambda r: r['detail'])])
+    data_sheet(wb, '경계_평가셋', boundary, extra=[('세부 기능', lambda r: r['detail']), ('판단 규칙', lambda r: r['rule'])])
+    data_sheet(wb, '새장소_평가셋', new_loc, extra=[('세부 기능', lambda r: r['detail'])])
 
     ws = wb.create_sheet('라벨링 규칙')
     header(ws, ['구분', '규칙', '예시', '비고 / 근거'], [16, 80, 55, 45])
@@ -310,7 +310,7 @@ def main():
         for c in ws[ws.max_row]: c.alignment = WRAP
 
     ws = wb.create_sheet('분포 요약')
-    header(ws, ['기능', '토큰', '세부 기능', 'train', 'eval', 'train 비율', '특강1 기준(400)'], [16, 11, 24, 9, 9, 11, 14])
+    header(ws, ['기능', '토큰', '세부 기능', 'train', 'eval', 'train 비율', '목표(400)'], [16, 11, 24, 9, 9, 11, 14])
     for t in [f['token'] for f in spec.FUNCTIONS] + ['Parallel']:
         ws.append([NAME[t], t, '(합계)', cnt_tr[t], cnt_ev[t], f'{cnt_tr[t] / len(train):.1%}', ('해당 없음' if t == 'Parallel' else '충족' if cnt_tr[t] >= 400 else f'부족 {400 - cnt_tr[t]}')])
         for c in ws[ws.max_row]: c.font = Font(bold=True)
@@ -322,11 +322,11 @@ def main():
 
     ws = wb.create_sheet('검수 결과')
     ws.column_dimensions['A'].width = 34; ws.column_dimensions['B'].width = 90
-    ws.append(['자동 검사 결과 (2026-10-21, build_dataset.py) · 특강1 p7 검수 기준']); ws['A1'].font = SUB; ws.append([])
+    ws.append(['자동 검사 결과 (2026-10-21, build_dataset.py)']); ws['A1'].font = SUB; ws.append([])
     header(ws, ['검수 항목', '결과'], [34, 90])
     for k, v in checks.items(): ws.append([k, v])
     ws.append(['빌드 중 처리', f"중복 제거 {report['dropped_duplicates']}건, 라벨 충돌 {len(report['conflicts'])}건, 평가→학습 이동(누수) {report['moved_leaks']}건, STT 대체 {report['stt_replaced']}건"])
-    ws.append(['사람 검수', '미실시. 두 사람이 기능명·인자·호출 금지 여부를 독립 검수할 예정'])
+    ws.append(['사람 검수', '진행 예정. 두 명이 기능명·인자·호출 금지 여부를 독립 검수'])
 
     results_sheet(wb)
     common_sheet(wb, train, evals, boundary, new_loc, with_space)
@@ -362,17 +362,16 @@ def results_sheet(wb):
     if not runs: return
     ws = wb.create_sheet('학습 결과')
     for col, w in zip('ABCDEFGH', [26, 16, 12, 14, 14, 12, 14, 30]): ws.column_dimensions[col].width = w
-    ws.append(['학습 전(기본 모델) vs LoRA 학습 후, 같은 평가셋 (통합 자료 p14 채점 방식)']); ws['A1'].font = SUB
+    ws.append(['학습 전(기본 모델) vs LoRA 학습 후, 같은 평가셋']); ws['A1'].font = SUB
     args_path = bd.ROOT / 'adapter' / 'train_args.json'
     if args_path.exists():
         a = json.loads(args_path.read_text(encoding='utf-8'))
         ws.append([f"기본 모델 {a['base']} · LoRA r={a['rank']} · 학습 문장 {a['examples']}개(with_space {int(a['with_space'] * 100)}% 포함) · {a['epochs']} epoch · {a['steps']} step · 배치 {a['batch']} · lr {a['lr']} · {'GPU' if a.get('device') == 'cuda' else 'CPU'} fp32 {a['minutes']}분"])
-    ws.append(['정확 일치 = 출력 전체가 정답과 같음 / 기능 정확도 = 토큰 순서만 맞음 / 인자 = 기능이 맞은 경우 인자별 일치율. 기본 모델에는 기능 설명·예시를 프롬프트에 넣음. 8bit 평가(특강2 p19)는 하지 않음(fp32)'])
+    ws.append(['정확 일치 = 출력 전체가 정답과 같음 / 기능 정확도 = 토큰 순서만 맞음 / 인자 = 기능이 맞은 경우 인자별 일치율. 기본 모델에는 기능 설명·예시를 프롬프트에 넣음. fp32 기준이며 8bit 양자화 후 평가는 별도 진행 예정'])
     ws.append([])
-    header(ws, ['평가셋', '모델', '문장 수', '정확 일치(%)', '기능 정확도(%)', '인자(%)', '형식 준수(%)', '문장당 시간(초)'], [26, 16, 12, 14, 14, 12, 14, 30])
-    ws.freeze_panes = None
+    header(ws, ['평가셋', '모델', '문장 수', '정확 일치(%)', '기능 정확도(%)', '인자(%)', '형식 준수(%)', '문장당 시간(초)'], [26, 16, 12, 14, 14, 12, 14, 30], freeze=False)
     label = {'base': '학습 전', 'adapter': 'LoRA 학습 후'}
-    names = {'eval': '1차 싱글턴·Parallel - eval', 'boundary': '경계 - eval', 'eval_new_location': '새 장소 - eval'}
+    names = {'eval': 'Eval_Set + Eval_Set_Parallel', 'boundary': '경계_평가셋', 'eval_new_location': '새장소_평가셋'}
     for s in names:
         for n, sm in runs:
             if s in sm['sets']:
@@ -388,7 +387,7 @@ def results_sheet(wb):
         ws2 = wb.create_sheet('오답 분석 (incorrect_results)')
         header(ws2, ['평가셋', 'Query', '정답', '모델 출력', '세부 기능', '판단 규칙'], [16, 44, 62, 62, 18, 40])
         for w in json.loads(wrong_path.read_text(encoding='utf-8')):
-            ws2.append([w['set'], w['query'], w['gold'], w['pred'], w.get('detail'), w.get('rule')])
+            ws2.append([names.get(w['set'], w['set']), w['query'], w['gold'], w['pred'], w.get('detail'), w.get('rule')])
 
 
 if __name__ == '__main__':

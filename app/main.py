@@ -25,6 +25,7 @@ from .live import LiveConfig, live
 from .pose import pose_engine
 from .speech import speech
 from .assistant import answer_query, TOOLS
+from .function_call import answer_with_llm, router as llm_router
 from .translation import korean
 from .mobile import create_mobile_router
 
@@ -81,6 +82,7 @@ async def lifespan(app):
     global executor
     executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="local-vision")
     init_db()
+    llm_router.preload()  # 학습한 sLLM을 미리 불러 첫 음성 질문 지연을 줄인다(없으면 규칙 처리)
     yield
     mobile.stop()
     live.stop()
@@ -424,6 +426,7 @@ class AssistantQuery(BaseModel):
     intent: str | None = Field(default=None, max_length=30)
     location: str = Field(default="", max_length=80)
     session_id: str | None = Field(default=None, pattern=r"^[a-f0-9]{32}$")
+    selected_id: str | None = Field(default=None, max_length=64)
 
 
 @app.post("/api/assistant/query")
@@ -440,7 +443,17 @@ def query_assistant(body: AssistantQuery):
                 snapshot = live.snapshot(session_id)
             except HTTPException:
                 pass
-    return answer_query(body.question.strip(), list_analyses()["items"], snapshot, body.intent, body.location)
+    items = list_analyses()["items"]
+    if not body.intent:
+        result = answer_with_llm(body.question.strip(), items, snapshot, body.selected_id)
+        if result:
+            return result
+    return {**answer_query(body.question.strip(), items, snapshot, body.intent, body.location), "engine": "rules"}
+
+
+@app.get("/api/assistant/llm")
+def assistant_llm():
+    return llm_router.info()
 
 
 @app.get("/api/assistant/tools")
