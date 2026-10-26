@@ -17,12 +17,12 @@
 | 개요 | 프로젝트(7-7 멋쟁이토마토), 데이터 목적, 시트 구성, 작성 방식과 한계 |
 | Function Description | 특강1 p4-5 양식. Description(Parameters/Returns), 간접발화 생성여부, LLM Output(single-turn/multi-turn), 모범발화, 슬롯필링, 예상 쿼리 |
 | 기획 시트 | Jeju bus 형식. 세부 분류별 핵심·세부·동사 키워드, 어투, 목표·현재 수량, 생성 프롬프트(특강1 p6) |
-| 1차 싱글턴 KOR - train | 학습 데이터 `No / 기능명 / LLM Output / Query(국문)`. 오른쪽에 세부 기능, 출처, STT 대체, 캘리브레이션(양자화 보정용 500행) |
-| 1차 Parallel - train | 두 명령을 한 문장으로 말한 발화(호출 두 개). 특강2의 `parallel_sheet` |
-| 1차 with_space - train | 띄어쓰기 STT 변이. 학습 때 25%만 섞음(특강2 p16) |
-| 1차 싱글턴 - eval / Parallel - eval | 평가 데이터(학습과 겹치지 않음) |
-| 경계 - eval | 기능 사이가 헷갈리는 문장(실시간 vs 기록, 장면 vs 이유, 조회 vs 삭제·신고·신원) |
-| 새 장소 - eval | 학습에 없는 장소 10개. 장소 이름을 그대로 옮기는지 확인 |
+| Function_Data_싱글턴 | 학습 데이터 `No / 기능명 / LLM Output / Query(한글)`. 오른쪽에 세부 기능, 출처, STT 대체, 캘리브레이션(양자화 보정용 500행) |
+| Function_Data_Parallel | 학습. 두 명령을 한 문장으로 말한 발화(호출 두 개). 특강2의 `parallel_sheet` |
+| with_space | 학습. 띄어쓰기 STT 변이. 학습 때 25%만 섞음(특강2 p16) |
+| Eval_Set / Eval_Set_Parallel | 평가 데이터(학습과 겹치지 않음) |
+| 경계_평가셋 | 기능 사이가 헷갈리는 문장(실시간 vs 기록, 장면 vs 이유, 조회 vs 삭제·신고·신원) |
+| 새장소_평가셋 | 학습에 없는 장소 10개. 장소 이름을 그대로 옮기는지 확인 |
 | 라벨링 규칙 / 분포 요약 / 검수 결과 | 라벨 기준(특강1 조건 포함), 기능별 수량(400개 기준 충족 여부), 자동 검사 결과 |
 | 학습 결과 / 오답 분석 | 학습 전후 비교, `incorrect_results.json` |
 | 통합_전체데이터 | 다른 팀(4팀·6팀)이 쓴 한 시트 양식(출력_JSON 포함) |

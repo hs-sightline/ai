@@ -48,6 +48,11 @@ python scripts/download_translation.py
 LoRA 어댑터만 재현 가능한 학습 결과로 포함합니다. 자세한 내용은
 [`llm/README.md`](llm/README.md)를 참고하세요.
 
+음성 질의(`/api/assistant/query`)는 기본적으로 규칙으로 답합니다. 학습한 sLLM으로 기능 호출을
+고르게 하려면 기본 모델을 저장소 루트의 `models/llama-3.2-1b-instruct`에 받은 뒤 `SIGHTLINE_LLM=1`로
+서버를 실행하세요. 모델이 없거나 출력 형식이 깨지면 규칙 처리로 돌아갑니다. 상태는
+`GET /api/assistant/llm`으로 확인합니다.
+
 ## 테스트
 
 ```bash
