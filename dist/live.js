@@ -40,6 +40,19 @@
     $('live-status').textContent=message; $('live-input-state').textContent='분석 중지';
     clearResults(); controls();
   }
+  // 기본 카메라가 열리지 않으면(NotReadableError: 고장·차단된 내장 카메라 등) 연결된 다른 카메라와 낮은 해상도를 차례로 시도한다.
+  async function openCamera() {
+    const size={width:{ideal:1280},height:{ideal:720}};
+    try {return await navigator.mediaDevices.getUserMedia({video:size,audio:false});}
+    catch(error) {
+      if(error.name!=='NotReadableError'&&error.name!=='OverconstrainedError'&&error.name!=='AbortError')throw error;
+      const cameras=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='videoinput'&&d.deviceId);
+      for(const camera of cameras)for(const video of [{...size,deviceId:{exact:camera.deviceId}},{deviceId:{exact:camera.deviceId}}]) {
+        try {return await navigator.mediaDevices.getUserMedia({video,audio:false});} catch {}
+      }
+      throw error;
+    }
+  }
   async function start() {
     if(liveState.active||liveState.starting)return;
     if($('live-source').value==='file'&&!liveState.file)return toast('재생할 영상 파일을 먼저 선택해 주세요.',true);
@@ -51,7 +64,7 @@
       if(token!==liveState.generation)return;
       if($('live-source').value==='camera') {
         if(!navigator.mediaDevices?.getUserMedia)throw new Error('이 브라우저에서는 카메라를 연결할 수 없습니다. localhost 주소의 Edge 또는 Chrome을 사용해 주세요.');
-        const stream=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:1280},height:{ideal:720}},audio:false});
+        const stream=await openCamera();
         if(token!==liveState.generation){stream.getTracks().forEach(t=>t.stop());return;}
         liveState.stream=stream; video.srcObject=stream; video.controls=false;
         stream.getVideoTracks().forEach(track=>track.addEventListener('ended',()=>{if(liveState.active||liveState.starting)stop(true,'카메라 연결이 끊겼습니다. 연결 후 다시 시작해 주세요.');}));

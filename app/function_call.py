@@ -145,6 +145,8 @@ def reason_text(item):
     ev = incident.get('evidence') or {}; parts = [analysis.get('text', '')]
     if 'hip_drop_body_heights' in ev:
         parts.append(f"골반은 키의 {ev['hip_drop_body_heights']:.0%}, 어깨는 {ev['shoulder_drop_body_heights']:.0%}만큼 내려갔고 수평 자세가 {ev.get('horizontal_seconds', 0)}초 이어졌습니다.")
+    elif 'horizontal_seconds' in ev:
+        parts.append(f"수평 자세가 {ev['horizontal_seconds']}초 이어졌습니다.")
     if 'observed_seconds' in ev:
         parts.append(f"구역 안에서 {ev['observed_seconds']}초 동안 관측됐습니다.")
     parts.append('규칙으로 찾은 후보이므로 실제 상황은 장면을 보고 판단해 주세요.')
