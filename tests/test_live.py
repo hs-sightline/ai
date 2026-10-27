@@ -100,8 +100,18 @@ class RuleTests(unittest.TestCase):
             with self.assertRaises(HTTPException) as old:manager.process(session['id'],jpeg(),1,2,lambda snap:None)
             self.assertEqual(old.exception.status_code,409)
 
-    def test_save_failure_retries_and_event_replays_until_acknowledged(self):
+    def test_zone_occupancy_is_shown_but_not_saved_by_default(self):
         manager=LiveManager();session=manager.start(LiveConfig())
+        fixture={'detections':[person()],'inference_ms':1,'width':160,'height':100}
+        with patch('app.live.detector.detect',return_value=fixture), patch('app.live.time.monotonic',return_value=10) as clock:
+            for seq,(now,source_time) in enumerate([(10,0),(11,1),(12.1,2.1)],1):
+                clock.return_value=now
+                result=manager.process(session['id'],jpeg(),seq,source_time,lambda snap:self.fail('zone saved while recording is off'))
+        self.assertEqual(result['rule']['state'],'detected');self.assertEqual(result['rule']['people_in_zone'],1)
+        self.assertIsNone(result['event']);self.assertEqual(result['events'],[])
+
+    def test_save_failure_retries_and_event_replays_until_acknowledged(self):
+        manager=LiveManager();session=manager.start(LiveConfig(record_zone=True))
         fixture={'detections':[person()],'inference_ms':1,'width':160,'height':100}
         saved={'id':'a'*32}
         with patch('app.live.detector.detect',return_value=fixture), patch('app.live.time.monotonic',return_value=10) as clock:

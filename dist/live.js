@@ -11,10 +11,10 @@
     if (!response.ok) { const e = new Error(typeof data.detail==='string'?data.detail:'입력값을 확인해 주세요.'); e.status=response.status; throw e; }
     return data;
   }
-  function config() { return {source:$('live-source').value,location:$('live-location').value,roi:roiOptions[$('live-roi').value],dwell_seconds:Number($('live-dwell').value),min_people:1,detect_falls:$('live-falls').checked,detect_presence:$('live-presence').checked,presence_seconds:Number($('live-presence-seconds').value)}; }
+  function config() { return {source:$('live-source').value,location:$('live-location').value,roi:roiOptions[$('live-roi').value],dwell_seconds:Number($('live-dwell').value),min_people:1,detect_falls:$('live-falls').checked,detect_presence:$('live-presence').checked,presence_seconds:Number($('live-presence-seconds').value),record_zone:$('live-record-zone').checked}; }
   function controls() {
     const locked = liveState.active || liveState.starting;
-    ['live-source','live-select-file','live-file','live-example-fall','live-example-normal','live-location','live-roi','live-dwell','live-falls','live-presence','live-presence-seconds'].forEach(id=>$(id).disabled=locked);
+    ['live-source','live-select-file','live-file','live-example-fall','live-example-normal','live-location','live-roi','live-dwell','live-falls','live-presence','live-presence-seconds','live-record-zone'].forEach(id=>$(id).disabled=locked);
     $('live-start').disabled=locked;
     $('live-stop').disabled=!locked;
     $('live-start').textContent=liveState.starting?'연결 중…':'분석 시작 →';
@@ -120,10 +120,10 @@
       $('live-people').textContent=`${data.detections.filter(d=>d.class_id===0).length}명`;
       $('live-zone-count').textContent=data.rule.people_in_zone;
       const rule=data.rule;
-      $('live-rule-badge').textContent=({recorded:'기록됨',observing:'감지 중',clear:'사람 없음'})[rule.state];
+      $('live-rule-badge').textContent=({recorded:'기록됨',detected:'감지됨',observing:'감지 중',clear:'사람 없음'})[rule.state];
       $('live-rule-badge').className=rule.latched?'tag amber-tag':rule.state==='observing'?'tag blue':'tag';
       $('live-dwell-bar').style.width=`${Math.min(100,rule.elapsed/config().dwell_seconds*100)}%`;
-      $('live-rule-text').textContent=rule.latched?'이 감지 구간의 장면을 기록했습니다.':rule.state==='observing'?`${rule.elapsed.toFixed(1)}초 / ${config().dwell_seconds}초 연속 감지 중`:'지정 구역에서 사람이 탐지되지 않았습니다.';
+      $('live-rule-text').textContent=rule.state==='detected'?'구역 안에 사람이 있습니다. 구역 감지 기록은 꺼져 있습니다.':rule.latched?'이 감지 구간의 장면을 기록했습니다.':rule.state==='observing'?`${rule.elapsed.toFixed(1)}초 / ${config().dwell_seconds}초 연속 감지 중`:'지정 구역에서 사람이 탐지되지 않았습니다.';
       const receivedEvents=data.events||[];
       const newEvents=receivedEvents.filter(item=>!liveState.events.some(existing=>existing.id===item.id));
       if(receivedEvents.length)liveState.eventAck=receivedEvents.at(-1).id;
