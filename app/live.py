@@ -41,6 +41,8 @@ class LiveConfig(BaseModel):
     detect_falls: bool = True
     detect_presence: bool = True
     presence_seconds: float = Field(default=15, ge=5, le=120, allow_inf_nan=False)
+    # Off by default: in shared corridors every passer-by would become a record and bury real candidates.
+    record_zone: bool = False
 
     @model_validator(mode="after")
     def check_config(self):
@@ -190,6 +192,8 @@ class LiveManager:
                 session["source_time"] = source_time
                 session["last_seen"] = time.monotonic()
                 rule = session["rule"].update(result["detections"], observed_at)
+                if rule["latched"] and not config.record_zone:
+                    rule = {**rule, "state": "detected"}
                 poses, incidents = session["tracker"].update(pose_result["poses"], observed_at)
                 trace = {"at": captured_at, "session": session_id[:8], "seq": seq, "source_time": round(source_time, 3),
                          "people": sum(1 for d in result["detections"] if d.get("class_id") == 0),
@@ -204,7 +208,7 @@ class LiveManager:
                 session["snapshot"] = snapshot
                 session["frames"].append({key: snapshot[key] for key in ("raw", "captured_at", "observed_at", "source_time")})
                 event = None
-                if rule["triggered"]:
+                if rule["triggered"] and config.record_zone:
                     try:
                         event = save_event(snapshot)
                     except Exception:
