@@ -13,6 +13,19 @@ import app.main as server
 from app.live import LiveConfig, LiveManager, OccupancyRule, decode_frame
 
 
+TRACE_TEMP=tempfile.TemporaryDirectory()
+TRACE_PATCH=patch('app.live.TRACE_DIR',Path(TRACE_TEMP.name))
+
+
+def setUpModule():
+    # Keep test frames out of the real field-test trace in data/logs.
+    TRACE_PATCH.start()
+
+
+def tearDownModule():
+    TRACE_PATCH.stop();TRACE_TEMP.cleanup()
+
+
 def person(x=.5, y=.8):
     return {"class_id": 0, "box": [x-.1, .1, x+.1, y], "score": .8, "label": "사람"}
 

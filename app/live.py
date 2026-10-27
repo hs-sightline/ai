@@ -1,5 +1,6 @@
 """Latest-frame detection and area occupancy; no identity tracking or danger classifier."""
 import io
+import json
 import threading
 import time
 import uuid
@@ -15,6 +16,20 @@ from pydantic import BaseModel, Field, model_validator
 from .detector import detector
 from .pose import pose_engine, merge_people
 from .incidents import IncidentTracker
+from .model import ROOT
+
+TRACE_DIR = ROOT / "data" / "logs"
+
+
+def write_trace(row):
+    """Append one frame's pose/rule trace so field tests can be explained afterwards."""
+    try:
+        TRACE_DIR.mkdir(parents=True, exist_ok=True)
+        path = TRACE_DIR / f"live-frames-{row['at'][:10]}.jsonl"
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
 
 
 class LiveConfig(BaseModel):
@@ -161,18 +176,26 @@ class LiveManager:
             with self.lock:
                 session = self.get(session_id)
                 previous = session["source_time"]
+                resets = []
                 if previous is not None and (source_time <= previous or source_time - previous > 1.5):
+                    resets.append(f"gap {source_time - previous:.2f}s")
                     session["rule"].reset()
                     session["tracker"].reset()
                     session["frames"].clear()
                 if session["snapshot"] and observed_at - session["snapshot"]["observed_at"] > 1.5:
                     session["frames"].clear()
                 if pose_error:
+                    resets.append("pose_error")
                     session["tracker"].reset()
                 session["source_time"] = source_time
                 session["last_seen"] = time.monotonic()
                 rule = session["rule"].update(result["detections"], observed_at)
                 poses, incidents = session["tracker"].update(pose_result["poses"], observed_at)
+                trace = {"at": captured_at, "session": session_id[:8], "seq": seq, "source_time": round(source_time, 3),
+                         "people": sum(1 for d in result["detections"] if d.get("class_id") == 0),
+                         "poses": len(pose_result["poses"]), "pose_invalid": pose_result.get("invalid", 0),
+                         "pose_error": pose_error, "resets": resets, "dropped": session["tracker"].dropped,
+                         "tracks": session["tracker"].debug, "events": [e["kind"] for e in incidents]}
                 snapshot = {"raw": raw, "captured_at": captured_at, "observed_at": observed_at,
                             "source_time": source_time, "session_id": session_id,
                             "config": session["config"].model_dump(), "rule": dict(rule),
@@ -194,13 +217,16 @@ class LiveManager:
                     session["pending_events"] = session["pending_events"][-100:]
                 for incident_index, incident in enumerate(incidents):
                     evidence = incident.get("evidence", {})
-                    for name in ("upright_at", "transition_at"):
+                    for name in ("upright_at", "transition_at", "horizontal_at"):
                         if name in evidence:
                             evidence[name.replace("_at", "_source_time")] = round(max(0, source_time + evidence.pop(name) - observed_at), 2)
                     incident_snapshot = {**snapshot, "incident": incident}
                     if incident["kind"] == "fall_candidate":
                         available = list(session["frames"])
-                        targets = [evidence["upright_source_time"], evidence["transition_source_time"], source_time]
+                        if "upright_source_time" in evidence:
+                            targets = [evidence["upright_source_time"], evidence["transition_source_time"], source_time]
+                        else:
+                            targets = [evidence["horizontal_source_time"], source_time]
                         selected = {min(range(len(available)), key=lambda i: abs(available[i]["source_time"] - target)) for target in targets}
                         incident_snapshot["evidence_frames"] = [available[i] for i in sorted(selected)]
                     try:
@@ -212,6 +238,7 @@ class LiveManager:
                     session["pending_events"].append(saved)
                     session["pending_events"] = session["pending_events"][-100:]
                 pending_events = list(session["pending_events"])
+            write_trace(trace)
             return {**result, "seq": seq, "captured_at": captured_at, "source_time": source_time,
                     "rule": rule, "event": event, "events": pending_events, "poses": poses,
                     "pose_ms": pose_result["inference_ms"], "pose_limited": pose_result["limited"], "pose_error": pose_error,

@@ -27,8 +27,29 @@ class IncidentTests(unittest.TestCase):
             _,events=tracker.update([p] if p else [],t);found.extend(events)
         return tracker,found
 
-    def test_starts_lying_down_is_not_a_fall(self):
+    def test_lying_two_seconds_without_seen_fall_is_a_candidate(self):
         _,events=self.run_poses([i*.2 for i in range(20)],[pose(True,.85,.8) for _ in range(20)])
+        falls=[e for e in events if e['kind']=='fall_candidate']
+        self.assertEqual(len(falls),1)
+        self.assertNotIn('transition_at',falls[0]['evidence'])
+        self.assertIn('넘어지는 순간은 확인하지 못했습니다',falls[0]['text'])
+
+    def test_short_pose_dropout_keeps_fall_evidence(self):
+        times=[i*.2 for i in range(6)]+[1.2,1.4]+[2.6,2.8,3.0,3.2,3.4]
+        sequence=[pose() for _ in range(6)]+[pose(True,.85,.75) for _ in range(7)]
+        _,events=self.run_poses(times,sequence)
+        falls=[e for e in events if e['kind']=='fall_candidate']
+        self.assertEqual(len(falls),1)
+        self.assertIn('transition_at',falls[0]['evidence'])
+
+    def test_lying_under_two_seconds_is_not_a_candidate(self):
+        _,events=self.run_poses([i*.2 for i in range(10)],[pose(True,.85,.8) for _ in range(10)])
+        self.assertFalse(any(e['kind']=='fall_candidate' for e in events))
+
+    def test_lying_outside_zone_is_not_a_candidate(self):
+        tracker=IncidentTracker(SimpleNamespace(detect_falls=True,detect_presence=True,presence_seconds=5,roi=[.6,0,1,1]))
+        events=[]
+        for i in range(20):events.extend(tracker.update([pose(True,.85,.8)],i*.2)[1])
         self.assertFalse(any(e['kind']=='fall_candidate' for e in events))
 
     def test_vertical_drop_alone_is_not_a_fall(self):

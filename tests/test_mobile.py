@@ -14,6 +14,19 @@ from app.live import LiveConfig, LiveManager
 from app.mobile import CameraInput, MobileBridge, sample_path, validate_rtsp
 import app.main as server
 
+TRACE_TEMP = tempfile.TemporaryDirectory()
+TRACE_PATCH = patch("app.live.TRACE_DIR", Path(TRACE_TEMP.name))
+
+
+def setUpModule():
+    # Keep test frames out of the real field-test trace in data/logs.
+    TRACE_PATCH.start()
+
+
+def tearDownModule():
+    TRACE_PATCH.stop()
+    TRACE_TEMP.cleanup()
+
 
 class FakeCapture:
     def __init__(self):
