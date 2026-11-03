@@ -1,0 +1,500 @@
+{"query": "주차장인데 친구가 너무 아파해요 일일구 불러 주세요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "아 위급해요 옷이 기계에 말려 들어가요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "사람 좀 불러 주세요 사람 좀 불러 주세요 계단에서 굴렀어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "악 누가 좀 도와줘 저 사람 넘어졌어요 여기예요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "구조 요청 취소합니다 별일 아니에요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아니에요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 신고 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어르신이 넘어져서 못 일어나세요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "미끄러져서 넘어졌어 관리자님 와 주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "야 지금 나오는 노래 뭐야", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "어떡해 연기가 가득해요 구해줘 여기요 여기", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "아니에요 잘못 말했어요 이제 괜찮아요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 농담이야 놀라지 마", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아니에요 불 껐어요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어떡해 저분 팔이 꺾였어 관리자님 와 주세요 여기요 여기", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "지하 일층이에요 기계에서 불이 나 사람 살려", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "사람이 수믈 안 쉬어 누가 좀 도와줘 제발요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core", "stt": "사람이 숨을 안 쉬어 누가 좀 도와줘 제발요"}
+{"query": "저기 물 좀 마시고 할게요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "저기 일이 너무 많아 살려 주세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "음 속보입니다 화재로 근로자 한 명이 다쳤습니다", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "야 쓰러지면 바로 신고해야 돼", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "으윽 살려줘 못 일어나겠어요 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "음 마이크 테스트 살려주세요 하나 둘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "야 손 다칠 수 있으니까 장갑 껴", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "음 장난이야 살려 줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "기계실인데요 연기가 나요 도와줘", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "사람이 다쳤어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "아 죄송해요 이제 괜찮아요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "화장실인데 할아버지가 쓰러지셨어요 제발 도와주세요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "누구 없어요 누구 없어요 엘레베이터에 갇혔어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core", "stt": "누구 없어요 누구 없어요 엘리베이터에 갇혔어"}
+{"query": "사람 좀 불러 주세요 사람 좀 불러 주세요 아저씨 다리가 부러진 것 같아", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "아니에요 이제 괜찮아요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 대피 훈련 시작합니다 침착하게 이동하세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "야 다치면 보건실로 가면 돼요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "사람이 엘리베이터에 갇혔어요 누가 좀 와 줘", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "주차장인데 눈앞이 캄캄해요 사람 살려", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "악 사람 살려 피가 너무 많이 나요 여기요 여기", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "여기요 누가 계단 밑에 쓰러져 있어 도와줄 사람 없어요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "저 방금 건 취소예요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으악 살려줘 계단에서 굴렀어요 여기예요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "저 다친 데 없어요 오실 필요 없어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기요 여기 사람 있어요 문이 안 열려요 갇혔어 여기예요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "악 냉동 창고 문이 안 열려요 일일구 불러 주세요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "거기 아무도 없어요 거기 아무도 없어요 손을 베였어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "아 배터리 좀 살려야 하는데", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아니에요 방금 건 취소예요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으윽 살려줘 빨리 좀요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "야 그 노래 제목이 살려줘였나", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "으악 거기 아무도 없어요 창고 안에 사람이 갇혔어요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "작업자가 피를 흘리고 있어요 구급차 불러 주세요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "누가 짐에 깔렸어요 일일 구 불러 줘", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core", "stt": "누가 짐에 깔렸어요 일일구 불러 줘"}
+{"query": "저기요 여기 사람 쓰러져 있어 여기 좀 와 주세요 여기예요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "여기요 응급 상황이에요 손이 기계에 끼었어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "야 시험 삼아 말해 보는 거예요 도와줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "불길에 막혀서 못 나가겠어요 위급해", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "아 오실 필요 없어요 숨 쉬어져요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어떡해 구굽차 불러 주세요 창고에 불났어 빨리 좀요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core", "stt": "어떡해 구급차 불러 주세요 창고에 불났어 빨리 좀요"}
+{"query": "아 와이파이가 안 돼요 도와줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "연기가 가득해 누가 좀 도와줘", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "아니에요 오실 필요 없어요 숨 쉬어져요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "음 할머니가 예전에 넘어지셨었어", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "누구 없어요 응급 상황이야 다쳤어요 제발요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "아 지게차 지나가요 비켜 주세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "지게차에 부딪혀서 넘어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause"}
+{"query": "으악 거기 아무도 없어요 입에 거품을 물었어", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "여기요 친구가 너무 아파해 위급해요 여기예요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "여기 좀 와 주세요 여기 좀 와 주세요 문이 안 열려요 갇혔어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "화장실인데 옷에 불이 붙었어 사람 살려", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "아 위급해 이 사람 머리에서 피가 나요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "거기 아무도 없어요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "저 저 멀쩡해요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "지하 일층이에요 도와줘", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아 다음 소식입니다 어젯밤 공장에서 큰 불이 났습니다", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "할머니가 넘어지셨어", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "살려줘 살려줘 입에 거품을 물었어요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아니에요 출동 안 하셔도 돼요 다친 데 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 다친 데 없어요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "관리자님 와 줘 관리자님 와 줘 이 사람 머리에서 피가 나요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "아 피곤해 죽겠어", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아악 도와줘 계단에서 미끄러졌는데 못 움직이겠어 여기예요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "지하 일층이에요 다쳤어요 구해 줘", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "허리를 다쳤어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "혼자 일어났어요 출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "이제 괜찮아요 신고 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "근데 문 좀 열어 주세요 손이 없어서", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "누구 없어요 여기 좀 와 주세요 사람이 숨을 안 쉬어 빨리 좀요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "아 아저씨 다리가 부러진 것 같아 거기 아무도 없어요 빨리 좀요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "여기 사람 있어요 여기 사람 있어요 창고에 불났어", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "저 방금 건 취소야", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 불나면 어디로 대피해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "저기 문 좀 열어 주세요 손이 없어서", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "젖은 바닥에 넘어졌어요 누가 좀 도와줘", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "도와줄 사람 없어 도와줄 사람 없어 미끄러져서 넘어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "근데 드라마 다시 보기 틀어 줘", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "음 사다리 좀 잡아 줄래", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누구 없어요 다리에 힘이 안 들어가서 못 일어나 사람 살려", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "저 별일 아니에요 취소해 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "제발 숨이 차서 말을 못 하겠어 누가 좀 와 주세요 빨리요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "화장실인데 누가 짐에 깔렸어요 위급해", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "근데 높은 데 물건 좀 내려 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "야 작년에 여기서 불났었대", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "야 열쇠를 잃어버렸어요 도와 주새요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not", "stt": "야 열쇠를 잃어버렸어요 도와주세요"}
+{"query": "음 불나면 어디로 대피해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아 혼자 일어났어요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "음 서류 정리 좀 도와줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "아니에요 취소해 주세요 연기 다 빠졌어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여기 작업장인데 여기 좀 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "누가 좀 도와주세요 누가 좀 도와주세요 발목을 접질려서 못 걸어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "아악 살려 주세요 제발요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "저 멀쩡해요 출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "지하 일층이에요 뜨거운 물에 데었어요 살려줘", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "저기요 누구 없어 연기 때문에 앞이 안 보여요 여기요 여기", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "저기 높은 데 물건 좀 내려 주세요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "야 시험 삼아 말해 보는 거예요 도와주세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "거기 아무도 없어요 옷에 불이 붙었어 빨리 와 주세요", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "사람이 다쳤어요 여기 사람 있어요 제발요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "제발 구급차 불러 줘 넘어져서 움직일 수가 없어요 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "아이가 넘어져서 안 일어나요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "화장실인데 눈앞이 캄캄해 응급 상황이에요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "의식이 없어", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause"}
+{"query": "아 다친 데 없어요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "제발 선반이 넘어져서 깔렸어요 구급차 불러 주세요 여기요 여기", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "저기 만약에 엘리베이터에 갇히면 어떻게 해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "지게차 지나가요 비켜 주세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아 구해줘 발을 헛디뎌서 굴렀어 여기예요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "창고 안에 사람이 갇혔어", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause"}
+{"query": "아 연기 다 빠졌어요 취소해 줘", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 숨 쉬어져요 오실 필요 없어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으윽 동료 팔이 벨트에 끼었어 응급 상황이에요 빨리 와 주세요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "계단에서 굴렀어 구해 줘 빨리 와 주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "의식이 없어요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause"}
+{"query": "빨리 와 주세요 빨리 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아 알림 꺼 주세요 동료가 깨어났어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "음 바닥 미끄러우니까 조심하세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "문이 안 열려요 갇혔어요 구해 줘", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "저 아까 요청 취소할게요 별일 아니에요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "연기가 나 제발 도와주세요 빨리요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "아저씨 다리가 부러진 것 같아", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "어떡해 제발 도와주세요 물건이 떨어져서 머리를 맞았어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "누가 좀 도와줘 너무 아파요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "죄송합니다 동료가 깨어났어요 신고 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으악 여기 좀 와 주세요 물건이 떨어져서 머리를 맞았어요 빨리 좀요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "저기 소방 훈련 중입니다 실제 상황이 아닙니다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아니에요 취소해 주세요 불 껐어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "야 엘레베이터 고장 났대 계단으로 가자", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not", "stt": "야 엘리베이터 고장 났대 계단으로 가자"}
+{"query": "옥상이에요 여기 좀 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "여보세요 도와주세요 가스 냄새가 나요 여기요 여기", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "음 조명 좀 밝게 해 주세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "저기 도와줘요 슈퍼맨 이 노래 알아", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "만약에 엘리베이터에 갇히면 어떻게 해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "주차장인데 사람 살려", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "여보세요 도와주세요 여기 불이 났어요 여기요 여기", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "눈을 안 떠요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause"}
+{"query": "누구 없어요 여기 좀 와 주세요 갑자기 가슴을 잡고 쓰러졌어 빨리요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "창문 좀 열어 둘까요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누가 넘어졌어요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "아악 제발 도와주세여 숨이 차서 말을 못 하겠어요 빨리 와 주세요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core", "stt": "아악 제발 도와주세요 숨이 차서 말을 못 하겠어요 빨리 와 주세요"}
+{"query": "아 만약에 엘리베이터에 갇히면 어떻게 해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아 바닥 미끄러우니까 조심하세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "으윽 도와줘 작업자가 피를 흘리고 있어", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "으윽 누구 없어 계단에서 굴렀어 빨리요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "근데 웃겨서 숨넘어가겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "발목을 접질려서 못 걸어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "숨이 차서 말을 못 하겠어", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause"}
+{"query": "도와줘 도와줘 의식이 없어요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "숨이 안 쉬어져요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause"}
+{"query": "아니에요 출동 안 하셔도 돼요 저 멀쩡해요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어떡해 살려줘 빨리요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "지하 일층이에요 사다리에서 떨어졌어요 빨리 와 주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "음 불 끄고 나가세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아 죄송해요 알림 꺼 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어떡해 일일 구 불러 줘 다리가 부러진 것 같아 빨리 와 주세요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core", "stt": "어떡해 일일구 불러 줘 다리가 부러진 것 같아 빨리 와 주세요"}
+{"query": "여기 작업장인데 연기가 나 빨리 와 줘", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "근데 넘어지지 않게 조심해", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "저기 국물 맛 좀 살려 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "문이 안 열려요 갇혔어요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause"}
+{"query": "도와주세요 도와주세요 숨을 못 쉬겠어요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "누구 없어요 누구 없어요 여기예요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아 바닥에 스러졌어요 도와줘 빨리요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core", "stt": "아 바닥에 쓰러졌어요 도와줘 빨리요"}
+{"query": "아 여기 좀 와 주세요 선반이 넘어져서 깔렸어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "여기요 신고 좀 해 주세요 누가 넘어졌어 제발요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "아니에요 불 껐어요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 그 노래 제목이 살려줘였나", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "아 이 화분 좀 살려야겠다", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아니에요 아까 요청 취소할게요 불 껐어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "별일 아니에요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "엘레베이터에 갇혔어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause", "stt": "엘리베이터에 갇혔어"}
+{"query": "아 속보입니다 화재로 근로자 한 명이 다쳤습니다", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "피가 너무 많이 나요 살려줘", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "으윽 누가 좀 도와주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "이제 괜찮아요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "제발 관리자님 와 주세요 아저씨 다리가 부러진 것 같아요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "다쳤어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "여기요 응급 상황이야 발을 헛디뎌서 굴렀어 제발요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "주차장인데 아이가 넘어져서 안 일어나요 신고 좀 해 줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "저기 광고 끝나면 뉴스 해요", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "야 옆 공장 사람이 다쳤다더라", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "으악 동료가 손을 크게 다쳤어 여기 좀 와 줘 빨리 좀요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "친구가 너무 아파해", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "아 연기 다 빠졌어요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 프린터가 안 돼요 도와줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "아 죄송해요 출동 안 하셔도 돼요 혼자 일어났어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 피 멈췄어요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "음 유튜브에서 소방관 영상 보는 중이야", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "피가 너무 많이 나", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "아 죄송해요 다친 데 없어요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "응급 상황이에요 응급 상황이에요 문이 안 열려요 갇혔어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "사람 좀 불러 주세요 사람 좀 불러 주세요 사람 좀 불러 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "합선돼서 불꽃이 튀어요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "제발 창고에 불났어요 누가 좀 도와줘 여기요 여기", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "누가 좀 도와주세요 누가 좀 도와주세요 엘리베이터에 갇혔어요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "대피 훈련 시작합니다 침착하게 이동하세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "화장실인데 살려 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "복도 끝이에요 신고 좀 해 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아 혼자 일어났어요 알림 꺼 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "마이크 테스트 살려주세요 하나 둘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "빨리 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아저씨가 계단에서 굴렀어", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "으악 지게차에 부딪혀서 넘어졌어요 살려줘 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "근데 불나면 어디로 대피해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "으윽 사람이 다쳤어 도와줘", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "연기가 가득해", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "저기 불 켜 주세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "여기요 누가 짐에 깔렸어요 누가 좀 와 주세요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "아 시험 삼아 말해 보는 거예요 도와줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아니에요 아까 요청 취소할게요 그냥 넘어질 뻔한 거예요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "이제 괜찮아요 출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "제발 심장이 이상해 신고 좀 해 줘 빨리 좀요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "손 다칠 수 있으니까 장갑 껴", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아 지난주에 누가 쓰러졌었대요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "구해 줘 불길에 막혀서 못 나가겠어 여기예요", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "사람 좀 불러 줘 사람이 연기 속에 있어요 제발요", "output": "<maum_0>(situation=4, who=2)<maum_end>", "detail": "화재·연기·가스 · 다른 사람", "rule": "clause+core"}
+{"query": "높은 데 물건 좀 내려 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "음 프린터가 안 돼요 도와줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "그냥 넘어질 뻔한 거예요 신고 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 옆 공장 사람이 다쳤다더라", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "넘어졌는데 혼자 못 일어나요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause"}
+{"query": "출동 안 하셔도 돼요 그냥 넘어질 뻔한 거예요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "복도 끝이에요 살려줘", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "손가락을 크게 다쳤어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "음 지금 나오는 노래 뭐야", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "여보세요 일일구 불러 줘 발을 헛디뎌서 굴렀어요 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "여기 작업장인데 아저씨가 계단에서 굴렀어요 신고 좀 해 줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "여기 좀 와 줘 여기 좀 와 줘 미끄러져서 넘어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "별일 아니에요 취소해 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "누구 없어요 누구 없어요 얼굴이 하얗게 질려서 숨을 헐떡여요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "음 예전에 손 다친 적 있어", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "으악 여기 사람 있어 창고에 갇혔어요 제발요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "넘어지면 살려 달라고 하면 되는 거야", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "지하 일층이에요 동료 팔이 벨트에 끼었어 일일 구 불러 주세요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core", "stt": "지하 일층이에요 동료 팔이 벨트에 끼었어 일일구 불러 주세요"}
+{"query": "기계에서 불이 나요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "주차장인데 입에 거품을 물었어 응급 상황이야", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "저 피 멈췄어요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "음 만약에 엘레베이터에 갇히면 어떻게 해요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not", "stt": "음 만약에 엘리베이터에 갇히면 어떻게 해요"}
+{"query": "동료가 손을 크게 다쳤어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "저기 마이크 테스트 살려주세요 하나 둘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "도와줄 사람 없어요 도와줄 사람 없어요 피가 너무 많이 나", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "야 창문 좀 열어 둘까요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "기계실인데요 동료가 손을 크게 다쳤어요 도와주세요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "으윽 구해 줘 동료 팔이 벨트에 끼였어요 빨리 좀요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core", "stt": "으윽 구해 줘 동료 팔이 벨트에 끼었어요 빨리 좀요"}
+{"query": "화장실인데 저 사람 너머졌어요 살려줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core", "stt": "화장실인데 저 사람 넘어졌어요 살려줘"}
+{"query": "계단에서 미끄러졌는데 못 움직이겠어요 누가 좀 와 주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "지난주에 누가 쓰러졌었대요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "악 살려줘 넘어졌는데 혼자 못 일어나", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "어떡해 여기 사람 있어요 빨리 좀요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "이 박스 어디로 옮겨요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "만약에 엘레베이터에 갇히면 어떻게 해요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not", "stt": "만약에 엘리베이터에 갇히면 어떻게 해요"}
+{"query": "지하 일층이에요 발을 헛디뎌서 굴렀어요 도와주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "살려줘 선반이 넘어져서 깔렸어요 여기요 여기", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "으윽 누가 좀 와 주세요 화상을 입었어 빨리 좀요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "저분 팔이 꺾였어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "누구 없어요 누가 너머졌어요 사람 좀 불러 주세요 여기요 여기", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core", "stt": "누구 없어요 누가 넘어졌어요 사람 좀 불러 주세요 여기요 여기"}
+{"query": "야 아 피곤해 죽겠어", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "누구 없어요 여기 불이 났어 누가 좀 와 줘 여기예요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "빨리 와 줘 빨리 와 줘 안에 사람이 갇혀 있어", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "어떡해 사람이 다쳤어요 누구 없어", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "여기 작업장인데 불길에 막혀서 못 나가겠어요 도와주세요", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "저기요 살려줘 숨이 차서 말을 못 하겠어요 여기요 여기", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "조명 좀 밝게 해 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아 일이 너무 많아 살려 줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "근데 지난주에 누가 쓰러졌었대요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "저 그냥 넘어질 뻔한 거예요 잘못 말했어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "젖은 바닥에 넘어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause"}
+{"query": "저 불 껐어요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "동료가 손을 크게 다쳤어", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "도와줘요 슈퍼맨 이 노래 알아", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "응급 상황이에요 응급 상황이에요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "근데 광고 끝나면 뉴스 해요", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "저기 유튜브에서 소방관 영상 보는 중이야", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "근데 마이크 테스트 살려주세요 하나 둘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "할아버지가 쓰러지셨어", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "아악 살려줘 안에 사람이 갇혀 있어요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "악 사람 좀 불러 주세요 빨리요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "야 일이 너무 많아 살려 주세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "음 아 피곤해 죽겠어", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아 시험 삼아 말해 보는 거예요 도와주세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "계단에서 미끄러졌는데 못 움직이겠어 여기 좀 와 주세요 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "악 불이야 여기 좀 와 주세요 여기예요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "여보세요 작업자가 바닥에 쓰러져 있어요 도와주세요 여기요 여기", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "아 다리가 끼어서 못 빠져나가요 도와주세여", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core", "stt": "아 다리가 끼어서 못 빠져나가요 도와주세요"}
+{"query": "으악 누가 좀 도와주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "아니에요 아까 요청 취소할게요 별일 아니야", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 혼자 일어났어요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 불 껐어요 방금 건 취소예요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 그냥 넘어질 뻔한 거예요 취소해 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 별일 아니에요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여기 사람 있어 여기 사람 있어 화상을 입었어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "근데 가스 새면 창문부터 열라던데", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "복도 끝이에요 누가 계단 밑에 쓰러져 있어요 구해 줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "근데 할머니가 예전에 넘어지셨었어", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "창고에 불났어", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "으악 누가 계단 밑에 쓰러져 있어 신고 좀 해 주세요 빨리요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "누구 없어요 빨리 와 주세요 저분 팔이 꺾였어 빨리 좀요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "죄송합니다 출동 안 하셔도 돼요 별일 아니야", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으윽 불이야 구굽차 불러 줘 여기예요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core", "stt": "으윽 불이야 구급차 불러 줘 여기예요"}
+{"query": "저기 그 노래 제목이 살려줘였나", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "다쳤어 거기 아무도 없어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "작업자가 피를 흘리고 있어 구해 줘", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "구해주세요 구해주세요 구해주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "창고에 불났어요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 죄송해요 그냥 넘어질 뻔한 거예요 잘못 말했어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아 높은 데 물건 좀 내려 주세요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "제발 뜨거운 물에 데었어요 구굽차 불러 주세요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core", "stt": "제발 뜨거운 물에 데었어요 구급차 불러 주세요"}
+{"query": "어떡해 살려주세요 발이 틈에 끼어서 안 빠져요 빨리 와 주세요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "저 그냥 넘어질 뻔한 거예요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 이제 괜찮아요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "선반이 넘어져서 깔렸어요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause"}
+{"query": "저기 가스 새면 창문부터 열라던데", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아니에요 아까 요청 취소할게요 연기 다 빠졌어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아악 의식이 없어요 여기 좀 와 주세요 빨리 와 주세요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "어떡해 작업자가 기계 사이에 끼였어요 살려 주세요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core", "stt": "어떡해 작업자가 기계 사이에 끼었어요 살려 주세요"}
+{"query": "여기요 살려줘 손을 베였어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "작업자가 피를 흘리고 있어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "복도 끝이에요 의식이 없어 구해줘", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "여기 삼층 계단인데요 다리가 부러진 것 같아 응급 상황이에요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "아 불 껐어요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "숨이 차서 말을 못 하겠어요 여기 좀 와 주세요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "아니에요 잘못 말했어요 피 멈췄어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "신고 좀 해 주세요 신고 좀 해 주세요 지게차에 부딪혀서 넘어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "젖은 바닥에 넘어졌어요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause"}
+{"query": "저기 높은 데 물건 좀 내려 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "근데 바닥 미끄러우니까 조심하세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "아 출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "아니에요 저 멀쩡해요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 방금 건 취소예요 혼자 일어났어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "야 예전에 손 다친 적 있어요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "살려 줘 살려 줘 발을 헛디뎌서 굴렀어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "지하 일층이에요 살려줘", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "여보세요 위급해요 넘어졌는데 혼자 못 일어나요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "악 살려줘 가스 냄새가 나 빨리 와 주세요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "여기요 작업자가 기계 사이에 끼었어요 구굽차 불러 주세요 여기예요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core", "stt": "여기요 작업자가 기계 사이에 끼었어요 구급차 불러 주세요 여기예요"}
+{"query": "아 웃겨서 숨넘어가겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "근데 오늘 택배 몇 개 왔어요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누구 없어요 사람이 경련을 해 도와줄 사람 없어요 빨리 좀요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "어떡해 일일구 불러 주세요 가스 냄새가 나요 빨리 좀요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "손가락을 크게 다쳤어요 신고 좀 해 주세요 제발요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "손을 베였어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "누구 없어요 위급해요 발목을 접질려서 못 걸어 빨리 와 주세요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "여보세요 응급 상황이에요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "음 지난주에 누가 쓰러졌었대요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아악 거기 아무도 없어요 손가락을 크게 다쳤어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "창고 안이에요 구급차 불러 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "사람이 위에서 떨어졌어", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "아 죄송해요 취소해 줘", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 숨 쉬어져요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기 불 끄고 나가세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누구 없어요 응급 상황이에요 선반이 넘어져서 깔렸어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "아 와이파이가 안 돼요 도와주세요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "사람 좀 불러 주세요 사람 좀 불러 주세요 다리에 힘이 안 들어가서 못 일어나", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "지하 일층이에요 구해주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "뜨거운 물에 데었어 일일구 불러 주세요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "저기 프린터가 안 돼요 도와주세요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "아 선반 정리 다 했어요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "근데 월요일이라 숨 막혀 죽겠네", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아 죄송해요 별일 아니에요 취소해 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "구해 줘 창고에 불났어요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "어르신이 넘어져서 못 일어나세요 제발 도와줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "저기 작년에 여기서 불났었대", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "다리가 부러진 것 같아", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "야 광고 끝나면 뉴스 해", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "알림 꺼 주세요 불 껐어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "선반이 넘어져서 깔렸어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause"}
+{"query": "옥상이에요 넘어졌는데 혼자 못 일어나요 응급 상황이야", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "아 누가 좀 와 주세요 빨리요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "누구 없어요 누구 없어요 가스 냄새가 나요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "야 어릴 때 계단에서 굴렀었어", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아 이제 괜찮아요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여보세요 옷이 기계에 말려 들어가요 거기 아무도 없어", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "손이 기계에 끼였어요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause", "stt": "손이 기계에 끼었어요"}
+{"query": "아까 요청 취소할게요 동료가 깨어났어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "야 시험 망해서 살려 줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "아 불 켜 주세요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "근데 소방 훈련 중입니다 실제 상황이 아닙니다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "죄송합니다 혼자 일어났어요 잘못 말했어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "와이파이가 안 돼요 도와줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "음 노래 볼륨 좀 키워 줘", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "근데 이 박스 어디로 옮겨요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "거기 아무도 없어 거기 아무도 없어 창고에 불났어", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "못 일어나겠어요 신고 좀 해 주세요 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "여기 작업장인데 사람 좀 불러 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "근데 만약에 엘레베이터에 갇히면 어떻게 해요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not", "stt": "근데 만약에 엘리베이터에 갇히면 어떻게 해요"}
+{"query": "유튜브에서 소방관 영상 보는 중이야", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "아 높은 데 물건 좀 내려 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "죄송합니다 오실 필요 없어요 혼자 일어났어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "죄송합니다 숨 쉬어져요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기 넘어지면 살려 달라고 하면 되는 거야", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "주차장인데 불 때문에 못 나가요 구급차 불러 줘", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "아까 요청 취소할게요 별일 아니에요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "화장실인데 선반이 넘어져서 깔렸어요 누가 좀 와 주세요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "할머니가 넘어지셨어 살려줘", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "근데 사다리 좀 가져다줄래요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "으윽 누가 좀 도와주세요 사다리에서 떨어졌어요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "별일 아니에요 알림 꺼 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "어지러워서 쓰러질 것 같아요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause"}
+{"query": "여보세요 수믈 못 쉬겠어요 위급해요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core", "stt": "여보세요 숨을 못 쉬겠어요 위급해요"}
+{"query": "근데 옆 공장 사람이 다쳤다더라", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "누가 좀 도와주세요 누가 좀 도와주세요 지게차에 부딪혀서 넘어졌어요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "복도 끝이에요 입에 거품을 물었어 관리자님 와 줘", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "할아버지가 쓰러지셨어요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause"}
+{"query": "어떡해 불 때문에 못 나가요 빨리 와 주세요 여기요 여기", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "여기요 구해주세요 누가 크게 다쳤어요 빨리 와 주세요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "어떡해 살려 주세요 물건이 떨어져서 머리를 맞았어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "신고 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여기 좀 와 주세요 여기 좀 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "저기 사다리 좀 잡아 줄래", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "으윽 누구 없어요 뜨거운 물에 데었어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "사람이 기계에 끼었어요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause"}
+{"query": "구해 줘 구해 줘 여기 사람 쓰러져 있어", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "아 죄송해요 오실 필요 없어요 별일 아니에요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기 시험 삼아 말해 보는 거예요 도와줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "노래 볼륨 좀 키워 줘", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "아악 계단에서 굴렀어 살려 주세요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "저기 카트 좀 밀어 줄래", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "아악 살려 주세요 사다리에서 떨어졌어", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "아니에요 피 멈췄어요 출동 안 하셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "누가 크게 다쳤어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause"}
+{"query": "아니에요 이제 괜찮아요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 불 껐어요 알림 꺼 주세요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "제발 숨이 차서 말을 못 하겠어 누가 좀 와 주세요 빨리 좀요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "아 방금 건 취소예요 불 껐어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기요 손이 기계에 끼었어 사람 살려", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "끼임·갇힘 · 본인", "rule": "clause+core"}
+{"query": "저 오실 필요 없어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "누구 없어요 제발 도와주세요 여기요 여기", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "야 더워서 쓰러지겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "잘못 말했어요 혼자 일어났어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "으윽 일일 구 불러 줘 지게차에 부딪혀서 넘어졌어 빨리 좀요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core", "stt": "으윽 일일구 불러 줘 지게차에 부딪혀서 넘어졌어 빨리 좀요"}
+{"query": "눈을 안 떠요 누가 좀 도와주세요 제발요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "근데 조명 좀 밝게 해 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누가 좀 도와주세요 누가 좀 도와주세요 누가 좀 도와주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "저 불 껐어요 잘못 말했어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여기 좀 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "상황 언급 없음 · 알 수 없음", "rule": "core"}
+{"query": "음 어릴 때 계단에서 굴렀었어", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "야 길 좀 알려 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "악 작업자가 피를 흘리고 있어 도와주세요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "누가 좀 도와줘 누가 좀 도와줘 친구가 너무 아파해", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "저기 주차 좀 봐 주세요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "계단에서 굴렀어요 살려줘 여기요 여기", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "아 나를 살려 줘 너의 사랑으로", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "아 별일 아니에요 구조 요청 취소합니다", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "여보세요 여기 사람 있어 아이가 넘어져서 안 일어나요 빨리 좀요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "아 죄송해요 오실 필요 없어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "근데 카트 좀 밀어 줄래", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "아 죄송해요 피 멈췄어요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "옷에 불이 붙었어 관리자님 와 줘", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause+core"}
+{"query": "음 창문 좀 열어 둘까요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "피 멈췄어요 오실 필요 없어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "누구 없어요 사람 좀 불러 주세요 젖은 바닥에 넘어졌어요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "기계에서 불이 나요 구해 줘", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause+core"}
+{"query": "저기 예전에 손 다친 적 있어요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "아니에요 다친 데 없어요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 저 멀쩡해요 잘못 말했어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저 출동 안 하셔도 돼요 동료가 깨어났어요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "누가 좀 와 줘 누가 좀 와 줘 넘어졌는데 혼자 못 일어나", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "넘어짐·쓰러짐 · 본인", "rule": "clause+core"}
+{"query": "불 때문에 못 나가요", "output": "<maum_0>(situation=4, who=1)<maum_end>", "detail": "화재·연기·가스 · 본인", "rule": "clause"}
+{"query": "화상을 입었어", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause"}
+{"query": "아 죄송해요 알림 꺼 주세요 이제 괜찮아요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "옥상이에요 작업자가 피를 흘리고 있어 도와줄 사람 없어요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "다침·통증 · 다른 사람", "rule": "clause+core"}
+{"query": "아 더워서 쓰러지겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "근데 도와줘요 슈퍼맨 이 노래 알아", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래·방송·영상", "rule": "not"}
+{"query": "야 넘어지면 살려 달라고 하면 되는 거야", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "가스 냄새가 나", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재·연기·가스 · 알 수 없음", "rule": "clause"}
+{"query": "야 넘어지지 않게 조심해", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "음 주차 좀 봐 줘", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not"}
+{"query": "위급해요 위급해요 허리를 다쳤어요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core"}
+{"query": "시험 삼아 말해 보는 거예요 도와주세요", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "작업자가 바닥에 쓰러져 있어요 여기 사람 있어요 빨리요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "넘어짐·쓰러짐 · 다른 사람", "rule": "clause+core"}
+{"query": "저기 웃겨서 숨넘어가겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장·농담·연습", "rule": "not"}
+{"query": "음 프린터가 안 돼요 도와 주새요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "위급하지 않은 도움 요청", "rule": "not", "stt": "음 프린터가 안 돼요 도와주세요"}
+{"query": "죄송합니다 다친 데 없어요 아까 요청 취소할게요", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}
+{"query": "저기요 일일 구 불러 주세요 물건이 떨어져서 머리를 맞았어 빨리요", "output": "<maum_0>(situation=2, who=1)<maum_end>", "detail": "다침·통증 · 본인", "rule": "clause+core", "stt": "저기요 일일구 불러 주세요 물건이 떨어져서 머리를 맞았어 빨리요"}
+{"query": "악 눈앞이 캄캄해요 살려 주세요 빨리요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "여기요 심장이 이상해요 일일구 불러 줘 여기요 여기", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡·의식 이상 · 본인", "rule": "clause+core"}
+{"query": "음 쓰러지면 바로 신고해야 돼", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일·가정·남 이야기", "rule": "not"}
+{"query": "근데 불 켜 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "일상·작업 대화", "rule": "not"}
+{"query": "누구 없어요 사람이 엘리베이터에 갇혔어 도와줘 제발요", "output": "<maum_0>(situation=3, who=2)<maum_end>", "detail": "끼임·갇힘 · 다른 사람", "rule": "clause+core"}
+{"query": "화장실인데 사람이 경련을 해 응급 상황이에요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "호흡·의식 이상 · 다른 사람", "rule": "clause+core"}
+{"query": "잘못 말했어", "output": "<maum_1>()<maum_end>", "detail": "요청 취소", "rule": "cancel"}

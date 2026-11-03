@@ -12,13 +12,12 @@ from collections import Counter, defaultdict
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-import spec
-from prompting import BASE_MODEL, BASE_SYSTEM, ROOT, TRAIN_SYSTEM, load_finetuned, load_jsonl, prompt
+from prompting import BASE_MODEL, BASE_SYSTEM, ROOT, TRAIN_SYSTEM, load_finetuned, load_jsonl, prompt, spec
 
 p = argparse.ArgumentParser()
 p.add_argument('--adapter', default='')
 p.add_argument('--base', action='store_true')
-p.add_argument('--sets', nargs='+', default=['eval', 'boundary', 'eval_new_location'])
+p.add_argument('--sets', nargs='+', default=['eval', 'boundary', 'eval_new_location'], help='help_request는 eval boundary')
 p.add_argument('--batch', type=int, default=16)
 p.add_argument('--name', default='')
 p.add_argument('--limit', type=int, default=0)
