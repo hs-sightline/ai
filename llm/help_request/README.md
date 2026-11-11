@@ -38,14 +38,18 @@ python help_request/make_colab_bundle.py # Colab 노트북 + 업로드 zip
 | `dataset/calibration.jsonl` | 양자화 보정용 500문장 |
 | `dataset/recording.jsonl` | 팀원 5명 × 28 = 140문장 녹음 목록(평가·경계셋에서 고름) |
 
-## 직접 학습해서 확인하기 (선택, Colab GPU)
+## 학습 · 병합해서 마음AI에 제출하기 (Colab GPU)
 
-보드에는 마음AI 모델을 쓰므로 학습은 필수가 아닙니다. 데이터가 학습 가능한지, 경계 문장을 구분하는지 미리 보고 싶을 때만 합니다. 노트북 PC에서는 돌리지 않습니다.
+마음AI가 팀 모델을 양자화하려면 LoRA 어댑터가 아니라 **원본 모델에 병합한 모델**이 필요합니다(2026-11-11 안내). 노트북이 학습부터 병합까지 합니다. 노트북 PC에서는 돌리지 않습니다.
 
 1. `help_request/colab/Sightline_구조요청_LoRA_Colab.ipynb`를 Colab에서 엽니다(파일 → 노트북 업로드).
 2. 런타임 → 런타임 유형 변경 → T4 GPU.
 3. 셀을 위에서부터 실행하고, 두 번째 셀에서 `help_request/colab/sightline_help_colab.zip`을 올립니다.
-4. 마지막 셀이 `sightline_help_result.zip`(엑셀 + LoRA + 채점 결과)을 내려받습니다. 엑셀에 「학습 결과」 시트가 추가됩니다.
+4. 병합 셀이 `merge_lora.py`로 `help_request/merged/`(bfloat16 safetensors 약 2.5GB + 토크나이저 + `MODEL_INFO.md`)를 만들고, `evaluate.py --model merged`로 다시 채점합니다. 어댑터와 점수가 같아야 합니다.
+5. 공유드라이브 셀이 병합본을 구글 드라이브로 복사합니다. `UPLOAD_DIR`을 업로드 폴더로 바꿔서 실행합니다.
+6. 마지막 셀이 `sightline_help_result.zip`(엑셀 + LoRA + 채점 결과)을 내려받습니다. 엑셀에 「학습 결과」 시트가 추가됩니다.
+
+2026-11-11 Colab T4 결과: 학습 2,523문장(with_space 25% 포함) · 2 epoch · 6.7분. 평가 442문장 정확 일치 78.7%(기능 98.4%, 인자 86.0%), 경계 30문장 86.7%. 학습 전 기본 모델은 6.1% / 10.0%. 병합본 점수는 어댑터와 같습니다. 오답은 대부분 인자입니다(본인 ↔ 다른 사람, "일어날 수가 없어요"의 넘어짐 ↔ 호흡·의식).
 
 학습·평가 스크립트는 기존 `llm/train_lora.py`, `llm/evaluate.py`를 그대로 쓰고, 환경 변수 `SIGHTLINE_TASK=help_request`로 이 폴더의 명세와 데이터를 고릅니다.
 
@@ -53,4 +57,4 @@ python help_request/make_colab_bundle.py # Colab 노트북 + 업로드 zip
 
 - 실제 현장 녹음에서 모은 문장이 아닙니다. 조합으로 생성했고 자동 검사만 통과했으며 사람 검수는 아직입니다.
 - 녹음 목록 140문장으로 실제 발화와 STT 결과(Whisper, SUDA)를 모아 오인식 형태와 반례를 보강해야 합니다.
-- 마음AI가 이 데이터를 어떤 형식으로 받는지(자기 모델 학습용인지, 설정용인지)는 확인 전입니다.
+- 마음AI 제출 형식: 병합 모델 + 학습 데이터(CSV 또는 JSON). `dataset/*.jsonl`을 JSON 배열로 바꿔 함께 냅니다.

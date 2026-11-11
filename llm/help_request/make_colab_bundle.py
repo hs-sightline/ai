@@ -15,12 +15,14 @@ OUT = ROOT / 'colab'
 OUT.mkdir(exist_ok=True)
 
 cells = [
-    ('markdown', '# Sightline 구조 요청 기능 호출 LoRA 학습 (Colab GPU)\n\n'
-                 '마음AI에 넘기기 전에 데이터가 학습 가능한지 확인하는 용도입니다. 보드에는 마음AI SUDA 모델을 씁니다.\n\n'
+    ('markdown', '# Sightline 구조 요청 기능 호출 LoRA 학습 · 병합 (Colab GPU)\n\n'
+                 'LoRA로 학습하고, 마음AI 양자화용으로 LoRA를 원본 모델에 병합한 모델 폴더까지 만듭니다.\n\n'
                  '1. 메뉴 **런타임 → 런타임 유형 변경 → T4 GPU** 선택\n'
                  '2. 위에서부터 셀을 차례로 실행 (두 번째 셀에서 `sightline_help_colab.zip` 업로드)\n'
-                 '3. 마지막 셀이 `sightline_help_result.zip`(엑셀 + LoRA 가중치 + 채점 결과)을 내려받음\n\n'
-                 'T4 기준 학습 약 5~10분, 채점 약 3분.'),
+                 '3. 병합 셀이 `help_request/merged/`를 만들고, 병합본을 다시 채점해 어댑터와 점수가 같은지 확인\n'
+                 '4. 구글 드라이브 셀에서 `UPLOAD_DIR`을 팀 업로드 폴더로 바꾼 뒤 실행하면 병합본이 공유드라이브로 복사됨\n'
+                 '5. 마지막 셀이 `sightline_help_result.zip`(엑셀 + LoRA 가중치 + 채점 결과)을 내려받음\n\n'
+                 'T4 기준 학습 약 5~10분, 채점 약 3분, 병합 · 재채점 약 3분.'),
     ('code', '!nvidia-smi --query-gpu=name,memory.total --format=csv'),
     ('code', "from google.colab import files\nimport zipfile, os\nup = files.upload()  # sightline_help_colab.zip 선택\n"
              "zipfile.ZipFile(next(iter(up))).extractall('/content')\nos.listdir('/content/llm/help_request')"),
@@ -34,6 +36,21 @@ cells = [
     ('code', "!python help_request/export_xlsx.py\nimport json\nfor n in ['base', 'adapter']:\n"
              "    s = json.load(open(f'help_request/results/{n}/summary.json', encoding='utf-8'))\n"
              "    for k, v in s['sets'].items():\n        print(n, k, '정확 일치', v['exact_match'], '기능', v['function_acc'], '인자', v['arg_acc'])"),
+    ('code', "# LoRA를 원본 모델에 병합 → help_request/merged (bfloat16 safetensors + 토크나이저 + MODEL_INFO.md)\n"
+             "!python merge_lora.py --adapter adapter --out merged\n"
+             "# 병합본을 다시 채점: 어댑터와 정확 일치가 거의 같아야 올린다\n"
+             "!python evaluate.py --model merged --batch 32 --sets eval boundary\n"
+             "for n in ['adapter', 'merged']:\n"
+             "    s = json.load(open(f'help_request/results/{n}/summary.json', encoding='utf-8'))\n"
+             "    print(n, {k: v['exact_match'] for k, v in s['sets'].items()})\n"
+             "!ls -la help_request/merged"),
+    ('code', "# 공유드라이브로 병합본 복사. UPLOAD_DIR을 마음AI가 안내한 팀 폴더로 바꾼 뒤 실행\n"
+             "from google.colab import drive\nimport shutil\ndrive.mount('/content/drive')\n"
+             "!ls '/content/drive/Shared drives'  # 공유드라이브 이름 확인\n"
+             "UPLOAD_DIR = '/content/drive/Shared drives/<공유드라이브 이름>/<팀 폴더>'\n"
+             "dst = os.path.join(UPLOAD_DIR, '7-7_멋쟁이토마토_sightline_help_request_llama3.2-1b_merged')\n"
+             "shutil.copytree('/content/llm/help_request/merged', dst, dirs_exist_ok=True)\n"
+             "print(dst); print(os.listdir(dst))"),
     ('code', "%cd /content/llm/help_request\n!zip -qr /content/sightline_help_result.zip Sightline_구조요청_데이터셋.xlsx adapter results\n"
              "files.download('/content/sightline_help_result.zip')"),
 ]
@@ -46,7 +63,7 @@ nb = {'cells': [{'cell_type': t, 'metadata': {}, 'source': src.splitlines(True),
 
 zip_path = OUT / 'sightline_help_colab.zip'
 with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as z:
-    for f in ['prompting.py', 'train_lora.py', 'evaluate.py', 'spec.py']:
+    for f in ['prompting.py', 'train_lora.py', 'evaluate.py', 'merge_lora.py', 'spec.py']:
         z.write(LLM / f, f'llm/{f}')
     for f in glob.glob(str(ROOT / '*.py')) + glob.glob(str(ROOT / 'dataset' / '*')):
         z.write(f, 'llm/help_request/' + Path(f).relative_to(ROOT).as_posix())
