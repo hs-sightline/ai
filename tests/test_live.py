@@ -173,3 +173,52 @@ class LiveApiTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+
+
+def lying_pose(horizontal=True):
+    points=[[.4,.5,.9] for _ in range(33)];points[27]=[.38,.9,.9];points[28]=[.42,.9,.9]
+    return {'box':[.28,.1,.52,.95],'landmarks':points,'confidence':.9,'features':{'angle':80 if horizontal else 5,'hip_y':.85 if horizontal else .5,
+        'shoulder_y':.8 if horizontal else .2,'height':.8,'width_ratio':2 if horizontal else .4,'upright':not horizontal,'horizontal':horizontal}}
+
+
+class FallFollowupTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();root=Path(self.temp.name)
+        self.patches=[patch.object(server,'DATA',root),patch.object(server,'MEDIA',root/'media'),patch.object(server,'DB',root/'test.db')]
+        for p in self.patches:p.start()
+        server.init_db()
+
+    def tearDown(self):
+        for p in self.patches:p.stop()
+        self.temp.cleanup()
+
+    def run_frames(self,manager,session,frames):
+        detections={'detections':[person()],'inference_ms':1,'width':160,'height':100}
+        with patch('app.live.detector.detect',return_value=detections), patch('app.live.time.monotonic') as clock, \
+             patch('app.live.pose_engine.extract') as extract:
+            for seq,(t,lying) in enumerate(frames,1):
+                clock.return_value=100+t
+                extract.return_value={'poses':[lying_pose(lying)],'inference_ms':1,'limited':False,'invalid':0}
+                manager.process(session['id'],jpeg(),seq,t,server.save_live_snapshot)
+
+    def fall_records(self):
+        with server.connection() as conn:rows=conn.execute('SELECT * FROM analyses').fetchall()
+        return [r for r in map(server.record,rows) if r['analysis'].get('event_kind')=='fall_candidate']
+
+    def test_photo_after_detection_is_added_with_status(self):
+        manager=LiveManager();session=manager.start(LiveConfig())
+        frames=[(i*.2,True) for i in range(11)]+[(2.2+i*.2,False) for i in range(26)]
+        self.run_frames(manager,session,frames)
+        [item]=self.fall_records();analysis=item['analysis']
+        self.assertEqual([f.get('label') for f in analysis['frames']],['눕기 시작','감지 시점','감지 5초 후'])
+        self.assertEqual(analysis['followup']['status'],'captured')
+        self.assertIn('감지 5초 뒤: 상체를 세운 자세입니다.',analysis['text'])
+        self.assertTrue((server.MEDIA/item['id']/'frame-2.jpg').exists())
+
+    def test_stopping_before_follow_up_is_recorded(self):
+        manager=LiveManager();session=manager.start(LiveConfig())
+        self.run_frames(manager,session,[(i*.2,True) for i in range(12)])
+        manager.stop(session['id'])
+        [item]=self.fall_records()
+        self.assertEqual(item['analysis']['followup']['status'],'missing')
+        self.assertEqual(len(item['analysis']['frames']),2)

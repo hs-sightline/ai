@@ -85,7 +85,7 @@ def open_capture(camera, root):
         source = validate_rtsp(camera["source"])
         # FFmpeg implements these at open time; fail explicitly if unavailable.
         cap = cv2.VideoCapture(source, cv2.CAP_FFMPEG, [
-            cv2.CAP_PROP_OPEN_TIMEOUT_MSEC, 3000,
+            cv2.CAP_PROP_OPEN_TIMEOUT_MSEC, 10000,
             cv2.CAP_PROP_READ_TIMEOUT_MSEC, 2000,
         ])
     if not cap.isOpened():

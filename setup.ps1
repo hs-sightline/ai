@@ -23,4 +23,6 @@ if ($LASTEXITCODE -ne 0) { throw 'Speech model download failed; check your netwo
 if ($LASTEXITCODE -ne 0) { throw 'Model download failed; check your network and try again.' }
 & '.\.venv\Scripts\python.exe' scripts\download_translation.py
 if ($LASTEXITCODE -ne 0) { throw 'Korean translation model download failed; check your network and try again.' }
+& '.\.venv\Scripts\python.exe' scripts\download_llm.py
+if ($LASTEXITCODE -ne 0) { throw 'Function-call LLM base model download failed; check your network and try again.' }
 Write-Host 'Ready. Double-click start.cmd.'

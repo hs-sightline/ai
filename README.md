@@ -42,6 +42,7 @@ python launch.py
 python scripts/download_speech.py
 python scripts/download_model.py
 python scripts/download_translation.py
+python scripts/download_llm.py   # sLLM 기본 모델(Llama-3.2-1B-Instruct, 약 2.5GB)
 ```
 
 기본 모델과 샘플 영상은 대용량이므로 저장소에 커밋하지 않습니다. `llm/adapter/`의
@@ -49,7 +50,7 @@ LoRA 어댑터만 재현 가능한 학습 결과로 포함합니다. 자세한 �
 [`llm/README.md`](llm/README.md)를 참고하세요.
 
 음성 질의(`/api/assistant/query`)는 기본적으로 규칙으로 답합니다. 학습한 sLLM으로 기능 호출을
-고르게 하려면 기본 모델을 저장소 루트의 `models/llama-3.2-1b-instruct`에 받은 뒤 `SIGHTLINE_LLM=1`로
+고르게 하려면 `scripts/download_llm.py`로 기본 모델을 `models/llama-3.2-1b-instruct`에 받은 뒤 `SIGHTLINE_LLM=1`로
 서버를 실행하세요. 모델이 없거나 출력 형식이 깨지면 규칙 처리로 돌아갑니다. 상태는
 `GET /api/assistant/llm`으로 확인합니다.
 
