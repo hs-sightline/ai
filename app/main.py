@@ -317,7 +317,31 @@ def home():
 app.mount("/static", StaticFiles(directory=DIST), name="static")
 
 
+def attach_live_followup(record_id, frame):
+    """Append the photo taken a few seconds after a fall candidate, or note that analysis ended first."""
+    latest = get_record(record_id)["analysis"]
+    if frame is None:
+        followup = {"status": "missing", "text": "분석이 먼저 끝나 감지 이후 장면은 없습니다."}
+    else:
+        seconds = frame["seconds_after"]
+        name = f"frame-{len(latest['frames'])}.jpg"
+        (MEDIA / record_id / name).write_bytes(frame["raw"])
+        latest["frames"].append({"timestamp": frame["source_time"], "name": name, "captured_at": frame["captured_at"],
+                                 "label": f"감지 {seconds:g}초 후"})
+        latest["frame_count"] = len(latest["frames"])
+        latest["size"] = latest.get("size", 0) + len(frame["raw"])
+        followup = {"status": "captured", "seconds_after": seconds, "text": f"감지 {seconds:g}초 뒤: {frame['status']}"}
+    latest["followup"] = followup
+    latest["text"] = f"{latest['text']} {followup['text']}"
+    with connection() as conn:
+        conn.execute("UPDATE analyses SET payload=?, updated_at=? WHERE id=?",
+                     (json.dumps(latest, ensure_ascii=False), now(), record_id))
+    return get_record(record_id)
+
+
 def save_live_snapshot(snapshot, description=None):
+    if "followup_for" in snapshot:
+        return attach_live_followup(snapshot["followup_for"], snapshot["frame"])
     record_id = uuid.uuid4().hex
     folder = MEDIA / record_id
     folder.mkdir(parents=True)
@@ -331,7 +355,8 @@ def save_live_snapshot(snapshot, description=None):
         f"연속 감지되었습니다. 기록 시점 구역 내 탐지 인원: {rule['people_in_zone']}명. "
         "탐지 박스의 하단 중심점을 기준으로 합니다. 동일 인물의 체류 시간이나 위험 상황을 판정한 결과는 아닙니다.")
     evidence_frames = snapshot.get("evidence_frames") or [snapshot]
-    frames = [{"timestamp": frame["source_time"], "name": f"frame-{index}.jpg", "captured_at": frame["captured_at"]}
+    frames = [{"timestamp": frame["source_time"], "name": f"frame-{index}.jpg", "captured_at": frame["captured_at"],
+               **({"label": frame["label"]} if frame.get("label") else {})}
               for index, frame in enumerate(evidence_frames)]
     live_metadata = {key: snapshot[key] for key in ("session_id", "captured_at", "source_time", "config", "rule", "detections")}
     live_metadata.update(poses=snapshot.get("poses", []), incident=incident)

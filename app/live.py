@@ -32,6 +32,32 @@ def write_trace(row):
         pass
 
 
+# A fall record gets one more photo this long after detection, so a reviewer can see whether the person got up.
+FOLLOWUP_SECONDS = 5.0
+
+
+def followup_status(track_id, poses, people):
+    pose = next((p for p in poses if p.get("track_id") == track_id), None)
+    if pose is None:
+        if people:
+            return "화면에 사람이 있지만 같은 사람인지 확인하지 못했습니다."
+        return "사람이 보이지 않습니다."
+    features = pose["features"]
+    if features["horizontal"]:
+        return "여전히 바닥에 누운 자세입니다."
+    if features["upright"]:
+        return "상체를 세운 자세입니다."
+    return "자세가 바뀌는 중입니다."
+
+
+def attach_followup(item, frame):
+    """Add the after-detection photo (or note its absence); never let this break live analysis."""
+    try:
+        item["save_event"]({"followup_for": item["record_id"], "frame": frame})
+    except Exception:
+        pass
+
+
 class LiveConfig(BaseModel):
     source: str = "camera"
     location: str = Field(default="1층 공용 통로", max_length=80)
@@ -125,10 +151,14 @@ class LiveManager:
         with self.lock:
             if self.session and time.monotonic() - self.session["last_seen"] < 5:
                 raise HTTPException(409, "다른 화면에서 관제 중입니다. 해당 화면의 관제를 중지해 주세요.")
+            missed = self.session["followups"] if self.session else []
             self.session = {"id": uuid.uuid4().hex, "config": config, "rule": OccupancyRule(config),
                             "tracker": IncidentTracker(config), "frames": deque(maxlen=30),
-                            "seq": -1, "last_seen": time.monotonic(), "source_time": None, "snapshot": None, "pending_events": []}
-            return {"id": self.session["id"], "config": config.model_dump(), "detector": detector.info()}
+                            "seq": -1, "last_seen": time.monotonic(), "source_time": None, "snapshot": None, "pending_events": [], "followups": []}
+            started = {"id": self.session["id"], "config": config.model_dump(), "detector": detector.info()}
+        for item in missed:
+            attach_followup(item, None)
+        return started
 
     def get(self, session_id):
         if not self.session or self.session["id"] != session_id:
@@ -136,9 +166,13 @@ class LiveManager:
         return self.session
 
     def stop(self, session_id=None):
+        missed = []
         with self.lock:
             if session_id is None or (self.session and self.session["id"] == session_id):
+                missed = self.session["followups"] if self.session else []
                 self.session = None
+        for item in missed:
+            attach_followup(item, None)
         return {"stopped": True}
 
     def snapshot(self, session_id):
@@ -179,6 +213,9 @@ class LiveManager:
                 session = self.get(session_id)
                 previous = session["source_time"]
                 resets = []
+                missed = []
+                if previous is not None and source_time <= previous:
+                    missed, session["followups"] = session["followups"], []
                 if previous is not None and (source_time <= previous or source_time - previous > 1.5):
                     resets.append(f"gap {source_time - previous:.2f}s")
                     session["rule"].reset()
@@ -207,6 +244,12 @@ class LiveManager:
                             "inference_ms": round(result["inference_ms"] + pose_result["inference_ms"], 1)}
                 session["snapshot"] = snapshot
                 session["frames"].append({key: snapshot[key] for key in ("raw", "captured_at", "observed_at", "source_time")})
+                due = [item for item in session["followups"] if source_time - item["detected_at"] >= FOLLOWUP_SECONDS]
+                session["followups"] = [item for item in session["followups"] if item not in due]
+                people = trace["people"]
+                due = [(item, {"raw": raw, "captured_at": captured_at, "source_time": source_time,
+                               "seconds_after": round(source_time - item["detected_at"], 1),
+                               "status": followup_status(item["track_id"], poses, people)}) for item in due]
                 event = None
                 if rule["triggered"] and config.record_zone:
                     try:
@@ -228,11 +271,14 @@ class LiveManager:
                     if incident["kind"] == "fall_candidate":
                         available = list(session["frames"])
                         if "upright_source_time" in evidence:
-                            targets = [evidence["upright_source_time"], evidence["transition_source_time"], source_time]
+                            targets = [(evidence["upright_source_time"], "서 있음"), (evidence["transition_source_time"], "넘어짐"),
+                                       (source_time, "감지 시점")]
                         else:
-                            targets = [evidence["horizontal_source_time"], source_time]
-                        selected = {min(range(len(available)), key=lambda i: abs(available[i]["source_time"] - target)) for target in targets}
-                        incident_snapshot["evidence_frames"] = [available[i] for i in sorted(selected)]
+                            targets = [(evidence["horizontal_source_time"], "눕기 시작"), (source_time, "감지 시점")]
+                        # Later labels win when two targets land on the same frame, so the detection frame keeps its name.
+                        selected = {min(range(len(available)), key=lambda i: abs(available[i]["source_time"] - target)): label
+                                    for target, label in targets}
+                        incident_snapshot["evidence_frames"] = [{**available[i], "label": selected[i]} for i in sorted(selected)]
                     try:
                         saved = save_event(incident_snapshot)
                     except Exception:
@@ -241,7 +287,14 @@ class LiveManager:
                         raise
                     session["pending_events"].append(saved)
                     session["pending_events"] = session["pending_events"][-100:]
+                    if incident["kind"] == "fall_candidate":
+                        session["followups"].append({"record_id": saved["id"], "track_id": incident.get("track_id"),
+                                                     "detected_at": source_time, "save_event": save_event})
                 pending_events = list(session["pending_events"])
+            for item in missed:
+                attach_followup(item, None)
+            for item, frame in due:
+                attach_followup(item, frame)
             write_trace(trace)
             return {**result, "seq": seq, "captured_at": captured_at, "source_time": source_time,
                     "rule": rule, "event": event, "events": pending_events, "poses": poses,
