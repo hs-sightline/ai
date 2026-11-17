@@ -87,6 +87,10 @@ SYSTEM_PROMPT = (
     '<maum_0> 실시간 상태(location, info) <maum_1> 감지 기록 조회(event_type, time_range, review_status, location) '
     '<maum_2> 근거 장면 열기(event_ref) <maum_3> 판단 근거 설명(event_ref) <maum_4> 사용 안내() <maum_5> 거절·재질문(reason)'
 )
+BASE_EXAMPLES = (
+    '\n예시) 지금 일층 복도에 사람 몇 명이야 -> <maum_0>(location=일층 복도, info=1)<maum_end>'
+    '\n예시) 오늘 검토 안 한 낙상 후보 보여줘 -> <maum_1>(event_type=1, time_range=2, review_status=1, location=-1)<maum_end>'
+    '\n예시) 이 알림 왜 떴어 -> <maum_3>(event_ref=1)<maum_end>')
 
 
 def render(token, **args):

@@ -2,32 +2,39 @@
 
 python evaluate.py --adapter adapter --sets eval boundary eval_new_location
 python evaluate.py --base   (학습 전 기본 모델, 기능 설명이 긴 프롬프트 사용)
+python evaluate.py --model merged   (merge_lora.py로 병합한 모델 폴더, 마음AI 업로드 전 확인용)
 결과: results/<이름>/summary.json, incorrect_results.json, predictions.jsonl
 """
 import argparse
 import json
 import time
 from collections import Counter, defaultdict
+from pathlib import Path
 
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-import spec
-from prompting import BASE_MODEL, BASE_SYSTEM, ROOT, TRAIN_SYSTEM, load_finetuned, load_jsonl, prompt
+from prompting import BASE_MODEL, BASE_SYSTEM, ROOT, TRAIN_SYSTEM, load_finetuned, load_jsonl, prompt, spec
 
 p = argparse.ArgumentParser()
 p.add_argument('--adapter', default='')
 p.add_argument('--base', action='store_true')
-p.add_argument('--sets', nargs='+', default=['eval', 'boundary', 'eval_new_location'])
+p.add_argument('--model', default='', help='병합한 모델 폴더 (ROOT 기준 상대 경로 또는 절대 경로)')
+p.add_argument('--sets', nargs='+', default=['eval', 'boundary', 'eval_new_location'], help='help_request는 eval boundary')
 p.add_argument('--batch', type=int, default=16)
 p.add_argument('--name', default='')
 p.add_argument('--limit', type=int, default=0)
 args = p.parse_args()
 
-name = args.name or ('base' if args.base else args.adapter)
+name = args.name or ('base' if args.base else Path(args.model).name if args.model else args.adapter)
 out = ROOT / 'results' / name; out.mkdir(parents=True, exist_ok=True)
 
-if args.adapter:
+if args.model:
+    merged = ROOT / args.model
+    tok = AutoTokenizer.from_pretrained(merged)
+    model = AutoModelForCausalLM.from_pretrained(merged, dtype=torch.float32)
+    system = TRAIN_SYSTEM
+elif args.adapter:
     tok, model = load_finetuned(ROOT / args.adapter)
     system = TRAIN_SYSTEM
 else:

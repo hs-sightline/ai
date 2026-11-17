@@ -1,11 +1,15 @@
 """학습·평가가 같이 쓰는 프롬프트 형식과 토크나이저 준비."""
+import importlib
 import json
+import os
 from pathlib import Path
 
-import spec
-
-ROOT = Path(__file__).resolve().parent
-BASE_MODEL = ROOT.parent / 'models' / 'llama-3.2-1b-instruct'
+LLM_DIR = Path(__file__).resolve().parent
+# SIGHTLINE_TASK=help_request 이면 llm/help_request/ 의 명세(spec.py)와 dataset/ 으로 학습·평가한다.
+TASK = os.environ.get('SIGHTLINE_TASK', '')
+spec = importlib.import_module(f'{TASK}.spec' if TASK else 'spec')
+ROOT = LLM_DIR / TASK if TASK else LLM_DIR
+BASE_MODEL = LLM_DIR.parent / 'models' / 'llama-3.2-1b-instruct'
 NEW_TOKENS = spec.TOKENS + [spec.END]
 
 # 마음AI 특강2 p8-11의 chat template(octopusv2) 지시문을 그대로 쓴다.
@@ -15,10 +19,7 @@ TRAIN_SYSTEM = ''
 # 학습 전 기본 모델은 기능 설명과 예시를 모두 줘야 형식이라도 맞출 수 있다.
 BASE_SYSTEM = spec.SYSTEM_PROMPT + '\n출력 형식: <maum_N>(인자=값, ...)<maum_end> 한 줄만 쓴다. 언급 없는 값은 -1.\n' + '\n'.join(
     f"{f['token']} {f['name']}: {f['summary']}. 인자: " + '; '.join(f'{k} = {v}' for k, v in f['args'].items())
-    for f in spec.FUNCTIONS) + (
-    '\n예시) 지금 일층 복도에 사람 몇 명이야 -> <maum_0>(location=일층 복도, info=1)<maum_end>'
-    '\n예시) 오늘 검토 안 한 낙상 후보 보여줘 -> <maum_1>(event_type=1, time_range=2, review_status=1, location=-1)<maum_end>'
-    '\n예시) 이 알림 왜 떴어 -> <maum_3>(event_ref=1)<maum_end>')
+    for f in spec.FUNCTIONS) + spec.BASE_EXAMPLES
 
 
 def prompt(query, system=TRAIN_SYSTEM):
