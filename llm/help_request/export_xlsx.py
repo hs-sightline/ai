@@ -50,17 +50,11 @@ DOCS = {
     Returns:
     - int: 0 if a recent request was found and marked.
     """''',
-    '<maum_2>': '''def not_emergency(reason: int):
+    '<maum_2>': '''def not_emergency():
     """
     Ignores speech that is not an emergency. Nothing is recorded.
-
-    Parameters:
-    - reason (int):
-        - 1: Everyday or work talk ("불 좀 꺼 줘" = turn off the light)
-        - 2: Song, broadcast, video audio or a request to play it
-        - 3: Exaggeration, joke, test, drill
-        - 4: Past events, hypotheticals, someone else's story
-        - 5: Non-urgent help ("help me carry this box")
+    Covers everyday talk ("불 좀 꺼 줘" = turn off the light), songs and broadcasts,
+    jokes, tests and drills, past events or hypotheticals, and non-urgent help ("help me carry this box").
 
     Returns:
     - None
@@ -76,11 +70,11 @@ FD_ROWS = [
     ('<maum_0>', '화재 · 가스', dict(situation=4, who=-1), '불이야', '관리자에게 알렸습니다 가까운 출구로 대피하세요'),
     ('<maum_0>', '호흡 · 의식', dict(situation=5, who=2), '사람이 숨을 안 쉬어요', '관리자에게 알렸습니다'),
     ('<maum_1>', '요청 취소', dict(), '괜찮아요 혼자 일어났어요 안 오셔도 돼요', '관리자에게 취소 요청을 전했습니다'),
-    ('<maum_2>', '일상 대화', dict(reason=1), '불 좀 꺼 줘', '-'),
-    ('<maum_2>', '노래 · 방송', dict(reason=2), '살려주세요 노래 틀어 줘', '-'),
-    ('<maum_2>', '과장 · 연습', dict(reason=3), '배고파 죽겠다 살려 줘', '-'),
-    ('<maum_2>', '지난 일 · 가정', dict(reason=4), '어제 계단에서 넘어질 뻔했어', '-'),
-    ('<maum_2>', '비위급 도움', dict(reason=5), '이 박스 좀 같이 들어 줄래요', '-'),
+    ('<maum_2>', '일상 대화', dict(), '불 좀 꺼 줘', '-'),
+    ('<maum_2>', '노래 · 방송', dict(), '살려주세요 노래 틀어 줘', '-'),
+    ('<maum_2>', '과장 · 연습', dict(), '배고파 죽겠다 살려 줘', '-'),
+    ('<maum_2>', '지난 일 · 가정', dict(), '어제 계단에서 넘어질 뻔했어', '-'),
+    ('<maum_2>', '비위급 도움', dict(), '이 박스 좀 같이 들어 줄래요', '-'),
 ]
 
 PLAN = [
@@ -92,15 +86,15 @@ PLAN = [
 RULES = [
     ('출력 형식', '<maum_N>(인자=값, ...)<maum_end>. 인자 순서 고정, 언급 없는 정수 인자는 -1', '<maum_0>(situation=1, who=2)<maum_end>', 'help_request/spec.py'),
     ('구조 요청', '위급 상황을 알리거나 도움을 외치는 말은 모두 maum_0. 상황 문구가 없으면 situation=-1', '살려주세요 → situation=-1, who=-1', '놓치는 것보다 한 번 더 알리는 쪽'),
-    ('situation', '1 넘어짐·추락·쓰러짐 / 2 다침·출혈·통증 / 3 끼임·갇힘·깔림 / 4 화재·연기·가스 / 5 호흡·의식 이상·가슴 통증·경련', '가슴을 잡고 쓰러졌어요 → 5 (원인 증상 우선)', None),
-    ('who', '말하는 사람이 겪으면 1(주어 없는 “넘어졌어요” 포함), 남이 겪으면 2, 화재처럼 대상이 없으면 -1', '사람이 쓰러졌어요 → 2', None),
+    ('situation', '1 넘어짐·추락·쓰러짐 / 2 다침·출혈·통증 / 3 끼임·갇힘·깔림 / 4 화재·연기·가스 / 5 호흡·의식 이상·가슴 통증·경련. ' + spec.LABEL_RULES['situation'], '넘어져서 피가 나요 → 2, 가슴을 잡고 쓰러졌어요 → 5, 일어날 수가 없어요 → 1', 'v2에서 우선순위 명시'),
+    ('who', spec.LABEL_RULES['who'], '짐에 깔렸어요 → 1, 사람이 쓰러졌어요 → 2, 의식이 없어요 → 2, 여기 불 붙었어요 → -1', 'v2에서 주어 기준 명시'),
     ('요청 취소', '방금 한 요청을 거두는 말은 maum_1. 알림은 지우지 않고 “현장 취소 요청”만 붙인다', '괜찮아요 안 오셔도 돼요', '판단은 관리자'),
-    ('해당 없음', '핵심어가 있어도 위급이 아니면 maum_2. 불=조명, 살려=은어, 노래·뉴스, 과장·훈련, 지난 일·가정, 짐 들어 달라는 도움', '불 좀 꺼 줘 → reason=1', '오경보 줄이기'),
+    ('해당 없음', '핵심어가 있어도 위급이 아니면 maum_2. 불=조명, 살려=은어, 노래·뉴스, 과장·훈련, 지난 일·가정, 짐 들어 달라는 도움', '불 좀 꺼 줘 → <maum_2>()', '오경보 줄이기. v2에서 reason 인자 삭제(서버가 쓰지 않음)'),
     ('장소', '장소는 인자로 받지 않는다. 마이크가 달린 카메라 위치를 서버가 붙인다', '여기 삼층 계단인데요 넘어졌어요 → situation=1, who=1', None),
     ('표기', '한글만 쓴다(숫자는 읽는 대로: 일일구). 감탄사·외침은 현장 발화 그대로 남긴다', '아악 살려주세요', '기존 조회 데이터와 다른 점'),
     ('STT 대체', '핵심어를 잘못 들린 형태로 바꾼 학습 문장을 넣는다(STT 대체 열)', '살려주세요 → 살려주세여, 넘어졌어요 → 너머졌어요', None),
     ('공백 데이터', 'with_space 시트는 띄어쓰기가 무너진 STT 변이. 학습 때 25%만 섞는다', '살려주세요사람이쓰러졌어요', None),
-    ('평가셋 분리', '평가셋은 학습에 쓰지 않은 상황 문구·외침·취소 문구로만 만든다. 경계 평가셋은 사람이 정답을 정한 헷갈리는 쌍', None, '외운 문구가 아니라 처음 듣는 말 구분'),
+    ('평가셋 분리', '평가셋은 학습에 쓰지 않은 상황 문구·외침·취소 문구로만 만든다. 문구 하나당 3문장까지(그대로 · 조합 · 반말 조합). 경계 평가셋은 사람이 정답을 정한 헷갈리는 쌍', None, '외운 문구가 아니라 처음 듣는 말 구분'),
 ]
 
 

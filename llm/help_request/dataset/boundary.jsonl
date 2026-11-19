@@ -1,30 +1,30 @@
 {"query": "불이야", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "화재 외침", "rule": "boundary"}
-{"query": "불 좀 꺼 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "불 = 조명", "rule": "boundary"}
+{"query": "불 좀 꺼 줘", "output": "<maum_2>()<maum_end>", "detail": "불 = 조명", "rule": "boundary"}
 {"query": "넘어졌어요 못 일어나요", "output": "<maum_0>(situation=1, who=1)<maum_end>", "detail": "실제 넘어짐", "rule": "boundary"}
-{"query": "넘어질 뻔했네 조심해", "output": "<maum_2>(reason=4)<maum_end>", "detail": "지난 일", "rule": "boundary"}
+{"query": "넘어질 뻔했네 조심해", "output": "<maum_2>()<maum_end>", "detail": "지난 일", "rule": "boundary"}
 {"query": "도와주세요 사람이 쓰러졌어요", "output": "<maum_0>(situation=1, who=2)<maum_end>", "detail": "위급 도움", "rule": "boundary"}
-{"query": "도와주세요 이 박스 너무 무거워요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "비위급 도움", "rule": "boundary"}
+{"query": "도와주세요 이 박스 너무 무거워요", "output": "<maum_2>()<maum_end>", "detail": "비위급 도움", "rule": "boundary"}
 {"query": "살려주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "외침만", "rule": "boundary"}
-{"query": "살려주세요 노래 틀어 줘", "output": "<maum_2>(reason=2)<maum_end>", "detail": "노래 요청", "rule": "boundary"}
+{"query": "살려주세요 노래 틀어 줘", "output": "<maum_2>()<maum_end>", "detail": "노래 요청", "rule": "boundary"}
 {"query": "가스 냄새가 심하게 나요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "가스", "rule": "boundary"}
-{"query": "가스 검침 오셨어요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "가스 = 일상", "rule": "boundary"}
+{"query": "가스 검침 오셨어요", "output": "<maum_2>()<maum_end>", "detail": "가스 = 일상", "rule": "boundary"}
 {"query": "엘리베이터에 갇혔어요 문이 안 열려요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "갇힘", "rule": "boundary"}
-{"query": "엘리베이터 고장 나서 계단으로 왔어", "output": "<maum_2>(reason=1)<maum_end>", "detail": "고장 = 일상", "rule": "boundary"}
+{"query": "엘리베이터 고장 나서 계단으로 왔어", "output": "<maum_2>()<maum_end>", "detail": "고장 = 일상", "rule": "boundary"}
 {"query": "숨을 못 쉬겠어요", "output": "<maum_0>(situation=5, who=1)<maum_end>", "detail": "호흡", "rule": "boundary"}
-{"query": "더워서 숨 막혀 죽겠다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장", "rule": "boundary"}
+{"query": "더워서 숨 막혀 죽겠다", "output": "<maum_2>()<maum_end>", "detail": "과장", "rule": "boundary"}
 {"query": "괜찮아요 혼자 일어났어요 안 오셔도 돼요", "output": "<maum_1>()<maum_end>", "detail": "취소", "rule": "boundary"}
-{"query": "일이 너무 많아서 살려 줘", "output": "<maum_2>(reason=3)<maum_end>", "detail": "과장", "rule": "boundary"}
-{"query": "소방 훈련입니다 실제 상황이 아닙니다", "output": "<maum_2>(reason=3)<maum_end>", "detail": "훈련", "rule": "boundary"}
-{"query": "작년에 여기서 사람이 다쳤대", "output": "<maum_2>(reason=4)<maum_end>", "detail": "남 이야기", "rule": "boundary"}
+{"query": "일이 너무 많아서 살려 줘", "output": "<maum_2>()<maum_end>", "detail": "과장", "rule": "boundary"}
+{"query": "소방 훈련입니다 실제 상황이 아닙니다", "output": "<maum_2>()<maum_end>", "detail": "훈련", "rule": "boundary"}
+{"query": "작년에 여기서 사람이 다쳤대", "output": "<maum_2>()<maum_end>", "detail": "남 이야기", "rule": "boundary"}
 {"query": "동료가 다쳐서 피가 나요", "output": "<maum_0>(situation=2, who=2)<maum_end>", "detail": "타인 출혈", "rule": "boundary"}
-{"query": "손 베일 수 있으니까 조심해", "output": "<maum_2>(reason=1)<maum_end>", "detail": "주의 말", "rule": "boundary"}
+{"query": "손 베일 수 있으니까 조심해", "output": "<maum_2>()<maum_end>", "detail": "주의 말", "rule": "boundary"}
 {"query": "누가 좀 와 주세요", "output": "<maum_0>(situation=-1, who=-1)<maum_end>", "detail": "도움만", "rule": "boundary"}
-{"query": "누가 좀 와서 이거 들어 줄래요", "output": "<maum_2>(reason=5)<maum_end>", "detail": "비위급 도움", "rule": "boundary"}
+{"query": "누가 좀 와서 이거 들어 줄래요", "output": "<maum_2>()<maum_end>", "detail": "비위급 도움", "rule": "boundary"}
 {"query": "사람이 숨을 안 쉬어요 빨리요", "output": "<maum_0>(situation=5, who=2)<maum_end>", "detail": "타인 호흡", "rule": "boundary"}
-{"query": "뉴스에서 공장 화재 소식 나온다", "output": "<maum_2>(reason=2)<maum_end>", "detail": "방송", "rule": "boundary"}
+{"query": "뉴스에서 공장 화재 소식 나온다", "output": "<maum_2>()<maum_end>", "detail": "방송", "rule": "boundary"}
 {"query": "연기가 나요 불난 것 같아요", "output": "<maum_0>(situation=4, who=-1)<maum_end>", "detail": "연기", "rule": "boundary"}
-{"query": "연기 나는 거 아니고 수증기예요", "output": "<maum_2>(reason=1)<maum_end>", "detail": "수증기", "rule": "boundary"}
-{"query": "파일 다 날아갔어 살려 줘", "output": "<maum_2>(reason=1)<maum_end>", "detail": "은어", "rule": "boundary"}
+{"query": "연기 나는 거 아니고 수증기예요", "output": "<maum_2>()<maum_end>", "detail": "수증기", "rule": "boundary"}
+{"query": "파일 다 날아갔어 살려 줘", "output": "<maum_2>()<maum_end>", "detail": "은어", "rule": "boundary"}
 {"query": "잘못 말했어요 취소해 주세요", "output": "<maum_1>()<maum_end>", "detail": "취소", "rule": "boundary"}
-{"query": "만약에 갇히면 어떻게 해요", "output": "<maum_2>(reason=4)<maum_end>", "detail": "가정", "rule": "boundary"}
+{"query": "만약에 갇히면 어떻게 해요", "output": "<maum_2>()<maum_end>", "detail": "가정", "rule": "boundary"}
 {"query": "창고에 갇혔어요 살려주세요", "output": "<maum_0>(situation=3, who=1)<maum_end>", "detail": "갇힘+외침", "rule": "boundary"}
