@@ -52,3 +52,14 @@ def test_windows_pad_short_videos():
     row = {'falls': [(0.0, 2.0)]}
     result = windows(row, [i / 10 for i in range(5)], [[pose(0.5)]] * 5)
     assert len(result) == 1 and result[0][0].shape == (FRAMES, FEATURES)
+
+
+def test_shipped_model_loads_and_needs_a_sustained_high_probability():
+    from fall.infer import MODEL, FallClassifier
+    if not MODEL.is_file():
+        pytest.skip('model not trained yet')
+    clf = FallClassifier()
+    probs = [clf.update([pose(0.5)], i / 10) for i in range(20)]
+    assert probs[13] is None and 0 <= probs[-1] <= 1
+    assert not clf.is_fall(0.99, 0.0) and not clf.is_fall(0.99, 0.5) and clf.is_fall(0.99, 0.8)
+    assert not clf.is_fall(0.5, 0.9) and not clf.is_fall(0.99, 1.0)
