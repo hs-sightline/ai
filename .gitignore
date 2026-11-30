@@ -34,3 +34,6 @@ mobile/android/local.properties
 # LLM training outputs recreated locally
 llm/colab_result/
 llm/train_stdout.log
+
+# Fall classifier: downloaded dataset and extracted poses (fall/README.md)
+fall/data/

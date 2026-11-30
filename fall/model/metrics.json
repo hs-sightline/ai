@@ -1,0 +1,172 @@
+{
+ "dataset": "GMDCSA24 (4 subjects, 160 videos: 79 Fall, 81 ADL), acted falls",
+ "evaluation": "leave-one-subject-out, threshold 0.5 fixed in advance",
+ "window": {
+  "seconds": 1.5,
+  "fps": 10,
+  "auc": 0.922201927445099,
+  "precision": 0.705,
+  "recall": 0.793,
+  "windows": 5163,
+  "fall_windows": 1384
+ },
+ "video": {
+  "classifier": {
+   "fall_videos_detected": {
+    "count": "78/79",
+    "rate": 0.987
+   },
+   "adl_videos_false_alarm": {
+    "count": "35/81",
+    "rate": 0.432
+   }
+  },
+  "rules": {
+   "fall_videos_detected": {
+    "count": "50/79",
+    "rate": 0.633
+   },
+   "adl_videos_false_alarm": {
+    "count": "11/81",
+    "rate": 0.136
+   }
+  }
+ },
+ "folds": [
+  {
+   "held_out_subject": 1,
+   "train_windows": 4403,
+   "train_fall_windows": 1127,
+   "classifier": {
+    "fall_videos_detected": {
+     "count": "16/16",
+     "rate": 1.0
+    },
+    "adl_videos_false_alarm": {
+     "count": "5/16",
+     "rate": 0.312
+    }
+   },
+   "rules": {
+    "fall_videos_detected": {
+     "count": "10/16",
+     "rate": 0.625
+    },
+    "adl_videos_false_alarm": {
+     "count": "1/16",
+     "rate": 0.062
+    }
+   }
+  },
+  {
+   "held_out_subject": 2,
+   "train_windows": 3287,
+   "train_fall_windows": 882,
+   "classifier": {
+    "fall_videos_detected": {
+     "count": "25/25",
+     "rate": 1.0
+    },
+    "adl_videos_false_alarm": {
+     "count": "11/23",
+     "rate": 0.478
+    }
+   },
+   "rules": {
+    "fall_videos_detected": {
+     "count": "18/25",
+     "rate": 0.72
+    },
+    "adl_videos_false_alarm": {
+     "count": "3/23",
+     "rate": 0.13
+    }
+   }
+  },
+  {
+   "held_out_subject": 3,
+   "train_windows": 3790,
+   "train_fall_windows": 986,
+   "classifier": {
+    "fall_videos_detected": {
+     "count": "20/21",
+     "rate": 0.952
+    },
+    "adl_videos_false_alarm": {
+     "count": "8/22",
+     "rate": 0.364
+    }
+   },
+   "rules": {
+    "fall_videos_detected": {
+     "count": "13/21",
+     "rate": 0.619
+    },
+    "adl_videos_false_alarm": {
+     "count": "3/22",
+     "rate": 0.136
+    }
+   }
+  },
+  {
+   "held_out_subject": 4,
+   "train_windows": 4009,
+   "train_fall_windows": 1157,
+   "classifier": {
+    "fall_videos_detected": {
+     "count": "17/17",
+     "rate": 1.0
+    },
+    "adl_videos_false_alarm": {
+     "count": "11/20",
+     "rate": 0.55
+    }
+   },
+   "rules": {
+    "fall_videos_detected": {
+     "count": "9/17",
+     "rate": 0.529
+    },
+    "adl_videos_false_alarm": {
+     "count": "4/20",
+     "rate": 0.2
+    }
+   }
+  }
+ ],
+ "decision": {
+  "rule": "fall when probability >= 0.95 for 5 consecutive windows (window stride 0.2 s, about 0.8 s)",
+  "chosen_on": "the same leave-one-subject-out predictions (cv_predictions.json); picked to match the rules' false-alarm level, so these numbers are optimistic",
+  "classifier": {
+   "fall_videos_detected": {
+    "count": "68/79",
+    "rate": 0.861
+   },
+   "adl_videos_false_alarm": {
+    "count": "11/81",
+    "rate": 0.136
+   }
+  },
+  "rules": {
+   "fall_videos_detected": {
+    "count": "50/79",
+    "rate": 0.633
+   },
+   "adl_videos_false_alarm": {
+    "count": "11/81",
+    "rate": 0.136
+   }
+  },
+  "false_alarm_videos": [
+   "S2_ADL_12 bed, lying face down",
+   "S2_ADL_15 sitting on bed reading",
+   "S2_ADL_18 walking, standing at window",
+   "S2_ADL_22 push-ups",
+   "S3_ADL_08 sitting to lying on floor",
+   "S4_ADL_05/06/07 push-ups",
+   "S4_ADL_10 lying on bed",
+   "S4_ADL_16 sitting to lying on bed",
+   "S4_ADL_19 sitting on bed eating"
+  ]
+ }
+}
