@@ -15,14 +15,14 @@ OUT = ROOT / 'colab'
 OUT.mkdir(exist_ok=True)
 
 cells = [
-    ('markdown', '# Sightline 구조 요청 기능 호출 LoRA 학습 · 병합 (Colab GPU)\n\n'
+    ('markdown', '# Sightline 구조 요청 기능 호출 LoRA 학습 · 병합 v2.1 (Colab GPU)\n\n'
                  'LoRA로 학습하고, 마음AI 양자화용으로 LoRA를 원본 모델에 병합한 모델 폴더까지 만듭니다.\n\n'
                  '1. 메뉴 **런타임 → 런타임 유형 변경 → T4 GPU** 선택\n'
                  '2. 위에서부터 셀을 차례로 실행 (두 번째 셀에서 `sightline_help_colab.zip` 업로드)\n'
                  '3. 병합 셀이 `help_request/merged/`를 만들고, 병합본을 다시 채점해 어댑터와 점수가 같은지 확인\n'
                  '4. 구글 드라이브 셀에서 `UPLOAD_DIR`을 팀 업로드 폴더로 바꾼 뒤 실행하면 병합본이 공유드라이브로 복사됨\n'
                  '5. 마지막 셀이 `sightline_help_result.zip`(엑셀 + LoRA 가중치 + 채점 결과)을 내려받음\n\n'
-                 'T4 기준 학습 약 5~10분, 채점 약 3분, 병합 · 재채점 약 3분.'),
+                 'T4 기준 학습 약 25분, 채점 약 3분, 병합 · 재채점 약 3분.'),
     ('code', '!nvidia-smi --query-gpu=name,memory.total --format=csv'),
     ('code', "from google.colab import files\nimport zipfile, os\nup = files.upload()  # sightline_help_colab.zip 선택\n"
              "zipfile.ZipFile(next(iter(up))).extractall('/content')\nos.listdir('/content/llm/help_request')"),
@@ -30,7 +30,7 @@ cells = [
              "from huggingface_hub import snapshot_download\n"
              "# 공식 meta-llama 저장소는 승인이 필요해 같은 가중치의 공개 미러를 받는다 (Llama 3.2 Community License)\n"
              "snapshot_download('unsloth/Llama-3.2-1B-Instruct', local_dir='/content/models/llama-3.2-1b-instruct', allow_patterns=['*.json', '*.safetensors'])"),
-    ('code', "%cd /content/llm\n%env SIGHTLINE_TASK=help_request\n!python train_lora.py --epochs 2 --batch 8 --out adapter  # 결과: help_request/adapter"),
+    ('code', "%cd /content/llm\n%env SIGHTLINE_TASK=help_request\n!python train_lora.py --epochs 3 --batch 8 --out adapter  # 결과: help_request/adapter"),
     ('code', "# 학습 전(기본 모델) / 학습 후 채점 → help_request/results/base, help_request/results/adapter\n"
              "!python evaluate.py --base --batch 32 --sets eval boundary\n!python evaluate.py --adapter adapter --batch 32 --sets eval boundary"),
     ('code', "!python help_request/export_xlsx.py\nimport json\nfor n in ['base', 'adapter']:\n"
@@ -48,7 +48,7 @@ cells = [
              "from google.colab import drive\nimport shutil\ndrive.mount('/content/drive')\n"
              "!ls '/content/drive/Shared drives'  # 공유드라이브 이름 확인\n"
              "UPLOAD_DIR = '/content/drive/Shared drives/<공유드라이브 이름>/<팀 폴더>'\n"
-             "dst = os.path.join(UPLOAD_DIR, '7-7_멋쟁이토마토_sightline_help_request_llama3.2-1b_merged')\n"
+             "dst = os.path.join(UPLOAD_DIR, '7-7_멋쟁이토마토_sightline_help_request_v2.1_llama3.2-1b_merged')\n"
              "shutil.copytree('/content/llm/help_request/merged', dst, dirs_exist_ok=True)\n"
              "print(dst); print(os.listdir(dst))"),
     ('code', "%cd /content/llm/help_request\n!zip -qr /content/sightline_help_result.zip Sightline_구조요청_데이터셋.xlsx adapter results\n"
